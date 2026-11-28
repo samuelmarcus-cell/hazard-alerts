@@ -1363,3 +1363,4 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-28T14:26:20Z,new,GDACS,gdacs:FL:1104285,Green,Flood — Croatia,45.1934345,13.9150536,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104285,no
 2026-11-28T14:26:20Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-28T14:41:20Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-28T14:56:20Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
