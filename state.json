@@ -474,7 +474,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Scenic Rim, Southern Downs, Toowoomba and Lockyer Valley Council Areas.",
+    "title": "Severe Thunderstorm Warning - Southeast Queensland for Scenic Rim, Southern Downs, Toowoomba and Lockyer Valley Council Areas.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml": {
@@ -927,9 +927,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T16:26:20.902380+00:00",
+    "first_seen": "2026-11-28T16:41:21.313096+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 03:26"
+     "Australia + overseas · 29 Nov 03:41"
     ],
     "key": "concurrent:global",
     "lat": null,
