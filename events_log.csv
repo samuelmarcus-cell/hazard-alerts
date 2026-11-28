@@ -1405,3 +1405,4 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-28T21:56:52Z,ended,VicEmergency,VicEmergency:43765,Emergency Warning,EMERGENCY WARNING: Emergency Warning,-38.345064016320535,144.93771799408768,,yes
 2026-11-28T21:56:52Z,new,Guardian World,Guardian World:https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region,Hazard news,Rivers overflow in Peru and Ecuador as powerful El Niño drenches region,,,https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region,no
 2026-11-28T21:56:52Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-28T22:11:52Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
