@@ -1390,3 +1390,4 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-28T19:11:52Z,new,ABC News,abc:https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732,Hazard news,"Scientists don't know why a WA town has had 2,500 earthquakes",,,https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732,no
 2026-11-28T19:11:52Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-28T19:26:53Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-28T19:41:52Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
