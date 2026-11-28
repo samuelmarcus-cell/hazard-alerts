@@ -926,9 +926,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T13:56:20.453564+00:00",
+    "first_seen": "2026-11-28T14:11:21.214290+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 00:56"
+     "Australia + overseas · 29 Nov 01:11"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1197,24 +1197,6 @@
     "notify": false,
     "rank": 0,
     "title": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria",
-    "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/us-news/2026/nov/27/heavy-rain-wind-flooding-us-thanksgiving": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-27T16:24:15.493297+00:00",
-    "history": [
-     "Hazard news · 28 Nov 03:24"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/nov/27/heavy-rain-wind-flooding-us-thanksgiving",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/nov/27/heavy-rain-wind-flooding-us-thanksgiving",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Thousands still without power after storms that snarled Thanksgiving travel",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket": {
