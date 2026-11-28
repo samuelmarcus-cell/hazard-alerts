@@ -891,9 +891,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T18:41:53.019022+00:00",
+    "first_seen": "2026-11-28T18:56:53.036665+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 05:41"
+     "Australia + overseas · 29 Nov 05:56"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1234,24 +1234,6 @@
     "notify": false,
     "rank": 0,
     "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
-    "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-25T08:48:54.238560+00:00",
-    "history": [
-     "Hazard news · 25 Nov 19:48"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "All hostages rescued after Colombian security forces storm supermarket, police say",
     "track_end": false
    }
   },
