@@ -1398,3 +1398,4 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-28T20:41:52Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-28T20:56:52Z,new,TasALERT,"TasALERT:Flood|Deloraine, Exton, Westbury, Selbourne and surrounding low-lying areas",Watch and Act,Watch and Act: Flood Watch and Act - Deloraine to Strathbridge - Monitor conditions as they are changing,-41.49887,146.83818,https://alert.tas.gov.au/?id=f2773243-b4c5-41a9-85bc-33457a877824,no
 2026-11-28T20:56:52Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-28T21:11:53Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
