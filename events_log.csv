@@ -1410,3 +1410,8 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-28T22:41:52Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-28T22:56:52Z,new,ABC News,abc:https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490,Hazard news,"Tasmanians dealing with too much rain, or not enough",,,https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490,no
 2026-11-28T22:56:52Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-28T23:11:53Z,ended,GDACS,gdacs:FL:1104295,Green,Flood — Ireland,51.6797696,-9.4523603,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104295,no
+2026-11-28T23:11:53Z,ended,GDACS,gdacs:FL:1104298,Green,Flood — Portugal,39.6036596,-8.4150492,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104298,no
+2026-11-28T23:11:53Z,ended,GDACS,gdacs:FL:1104299,Green,Flood — Uganda,0.1310412,30.0047968,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104299,no
+2026-11-28T23:11:53Z,ended,GDACS,gdacs:TC:1001352,Green,Tropical cyclone,-9.35,78.29,http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001352,no
+2026-11-28T23:11:53Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes

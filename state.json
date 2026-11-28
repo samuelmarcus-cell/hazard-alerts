@@ -931,9 +931,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T22:56:52.565346+00:00",
+    "first_seen": "2026-11-28T23:11:53.379861+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 09:56"
+     "Australia + overseas · 29 Nov 10:11"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1094,24 +1094,6 @@
     "title": "Flood — United States",
     "track_end": true
    },
-   "gdacs:FL:1104295": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-23T12:29:30.993265+00:00",
-    "history": [
-     "Green · 23 Nov 23:29"
-    ],
-    "key": "gdacs:FL:1104295",
-    "lat": 51.6797696,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104295",
-    "lon": -9.4523603,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Ireland",
-    "track_end": true
-   },
    "gdacs:FL:1104297": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -1128,42 +1110,6 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Thailand",
-    "track_end": true
-   },
-   "gdacs:FL:1104298": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-24T12:16:36.350269+00:00",
-    "history": [
-     "Green · 24 Nov 23:16"
-    ],
-    "key": "gdacs:FL:1104298",
-    "lat": 39.6036596,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104298",
-    "lon": -8.4150492,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Portugal",
-    "track_end": true
-   },
-   "gdacs:FL:1104299": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-25T07:33:54.098691+00:00",
-    "history": [
-     "Green · 25 Nov 18:33"
-    ],
-    "key": "gdacs:FL:1104299",
-    "lat": 0.1310412,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104299",
-    "lon": 30.0047968,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Uganda",
     "track_end": true
    },
    "gdacs:FL:1104303": {
@@ -1200,24 +1146,6 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Slovenia",
-    "track_end": true
-   },
-   "gdacs:TC:1001352": {
-    "colour": 4431943,
-    "emoji": "🌀",
-    "first_seen": "2026-11-24T07:16:05.967002+00:00",
-    "history": [
-     "Green · 24 Nov 18:16"
-    ],
-    "key": "gdacs:TC:1001352",
-    "lat": -9.35,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001352",
-    "lon": 78.29,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Tropical cyclone",
     "track_end": true
    }
   },
