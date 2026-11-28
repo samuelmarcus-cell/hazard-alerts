@@ -376,10 +376,29 @@
   "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
   "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
   "https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732",
-  "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+  "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+  "https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490"
  ],
  "sources": {
   "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-11-28T22:56:52.565346+00:00",
+    "history": [
+     "Hazard news · 29 Nov 09:56"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Tasmanians dealing with too much rain, or not enough",
+    "track_end": false
+   },
    "abc:https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732": {
     "colour": 2001125,
     "emoji": "📰",
@@ -912,9 +931,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T22:41:52.670750+00:00",
+    "first_seen": "2026-11-28T22:56:52.565346+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 09:41"
+     "Australia + overseas · 29 Nov 09:56"
     ],
     "key": "concurrent:global",
     "lat": null,
