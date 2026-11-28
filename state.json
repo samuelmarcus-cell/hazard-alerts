@@ -434,7 +434,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Northern Rivers, Mid North Coast and Northern Tablelands Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Northern Rivers and Northern Tablelands Forecast Districts.",
     "track_end": true
    }
   },
@@ -455,7 +455,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Central Highlands and Coalfields, Darling Downs and Granite Belt and Southeast Coast Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Central Highlands and Coalfields, Wide Bay and Burnett, Darling Downs and Granite Belt and Southeast Coast Forecast Districts.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/products/IDQ21035.shtml": {
@@ -926,9 +926,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T15:11:20.749284+00:00",
+    "first_seen": "2026-11-28T15:26:21.219331+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 02:11"
+     "Australia + overseas · 29 Nov 02:26"
     ],
     "key": "concurrent:global",
     "lat": null,
