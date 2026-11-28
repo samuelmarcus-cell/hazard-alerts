@@ -375,7 +375,8 @@
   "https://www.theguardian.com/business/2026/nov/28/sprouts-smaller-than-usual-heatwaves-drought-festive-vegetable",
   "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
   "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-  "https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732"
+  "https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732",
+  "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
  ],
  "sources": {
   "ABC News": {
@@ -911,9 +912,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T21:41:52.925201+00:00",
+    "first_seen": "2026-11-28T21:56:52.972880+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 08:41"
+     "Australia + overseas · 29 Nov 08:56"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -956,10 +957,10 @@
      "Green · 27 Nov 00:06"
     ],
     "key": "gdacs:FL:1104220",
-    "lat": 40.8358846,
+    "lat": 41.492925,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104220",
-    "lon": 14.2487679,
+    "lon": 14.590729,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1254,6 +1255,24 @@
     "notify": false,
     "rank": 0,
     "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
+    "track_end": false
+   },
+   "Guardian World:https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-11-28T21:56:52.972880+00:00",
+    "history": [
+     "Hazard news · 29 Nov 08:56"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
     "track_end": false
    }
   },
@@ -1554,8 +1573,8 @@
     "title": "Watch and Act: Watch & Act",
     "track_end": true
    },
-   "VicEmergency:43765": {
-    "attachment_id": "1576091650076311602",
+   "VicEmergency:43773": {
+    "attachment_id": "1576356290609811566",
     "colour": 13840175,
     "embed": {
      "color": 13840175,
@@ -1570,20 +1589,20 @@
      "footer": {
       "text": "VicEmergency"
      },
-     "timestamp": "2026-11-28T04:25:29.835376+00:00",
+     "timestamp": "2026-11-28T21:57:06.390717+00:00",
      "title": "🔥 EMERGENCY WARNING: Emergency Warning"
     },
     "emoji": "🔥",
-    "first_seen": "2026-11-28T04:25:15.656853+00:00",
+    "first_seen": "2026-11-28T21:56:52.972880+00:00",
     "history": [
-     "Emergency Warning · 28 Nov 15:25"
+     "Emergency Warning · 29 Nov 08:56"
     ],
-    "key": "VicEmergency:43765",
+    "key": "VicEmergency:43773",
     "lat": -38.345064016320535,
     "level": "Emergency Warning",
     "link": "",
     "lon": 144.93771799408768,
-    "message_id": "1576091650437025854",
+    "message_id": "1576356290828177610",
     "news": false,
     "notify": true,
     "rank": 1,
