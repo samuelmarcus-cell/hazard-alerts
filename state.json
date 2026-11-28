@@ -374,10 +374,30 @@
   "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
   "https://www.theguardian.com/business/2026/nov/28/sprouts-smaller-than-usual-heatwaves-drought-festive-vegetable",
   "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
-  "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake"
+  "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+  "https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-11-28T19:11:52.722209+00:00",
+    "history": [
+     "Hazard news · 29 Nov 06:11"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Scientists don't know why a WA town has had 2,500 earthquakes",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
@@ -891,9 +911,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T18:56:53.036665+00:00",
+    "first_seen": "2026-11-28T19:11:52.722209+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 05:56"
+     "Australia + overseas · 29 Nov 06:11"
     ],
     "key": "concurrent:global",
     "lat": null,
