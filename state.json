@@ -911,9 +911,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T20:41:52.866826+00:00",
+    "first_seen": "2026-11-28T20:56:52.967139+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 07:41"
+     "Australia + overseas · 29 Nov 07:56"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1389,6 +1389,24 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: Flood Watch and Act - Meander River - Deloraine & Surrounds - Monitor conditions as they are changing",
+    "track_end": true
+   },
+   "TasALERT:Flood|Deloraine, Exton, Westbury, Selbourne and surrounding low-lying areas": {
+    "colour": 16361509,
+    "emoji": "⚠️",
+    "first_seen": "2026-11-28T20:56:52.967139+00:00",
+    "history": [
+     "Watch and Act · 29 Nov 07:56"
+    ],
+    "key": "TasALERT:Flood|Deloraine, Exton, Westbury, Selbourne and surrounding low-lying areas",
+    "lat": -41.49887,
+    "level": "Watch and Act",
+    "link": "https://alert.tas.gov.au/?id=f2773243-b4c5-41a9-85bc-33457a877824",
+    "lon": 146.83818,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Flood Watch and Act - Deloraine to Strathbridge - Monitor conditions as they are changing",
     "track_end": true
    },
    "TasALERT:Flood|Kimberley, Merseylea, Native Plains, Latrobe and Surrounds": {
