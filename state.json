@@ -926,9 +926,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T14:11:21.214290+00:00",
+    "first_seen": "2026-11-28T14:26:20.567441+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 01:11"
+     "Australia + overseas · 29 Nov 01:26"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1033,6 +1033,24 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — France",
+    "track_end": true
+   },
+   "gdacs:FL:1104285": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-11-28T14:26:20.567441+00:00",
+    "history": [
+     "Green · 29 Nov 01:26"
+    ],
+    "key": "gdacs:FL:1104285",
+    "lat": 45.1934345,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104285",
+    "lon": 13.9150536,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Croatia",
     "track_end": true
    },
    "gdacs:FL:1104286": {
@@ -1159,6 +1177,24 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Bolivia",
+    "track_end": true
+   },
+   "gdacs:FL:1104304": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-11-28T14:26:20.567441+00:00",
+    "history": [
+     "Green · 29 Nov 01:26"
+    ],
+    "key": "gdacs:FL:1104304",
+    "lat": 45.5257647,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104304",
+    "lon": 13.5729306,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Slovenia",
     "track_end": true
    },
    "gdacs:TC:1001352": {
