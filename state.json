@@ -933,9 +933,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T23:42:22.441614+00:00",
+    "first_seen": "2026-11-28T23:57:22.101535+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 10:42"
+     "Australia + overseas · 29 Nov 10:57"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1152,24 +1152,6 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-28T03:10:15.287933+00:00",
-    "history": [
-     "Hazard news · 28 Nov 14:10"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake": {
     "colour": 2001125,
     "emoji": "📰",
