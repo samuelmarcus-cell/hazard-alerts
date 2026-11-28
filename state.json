@@ -377,7 +377,8 @@
   "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
   "https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732",
   "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-  "https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490"
+  "https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490",
+  "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -420,7 +421,26 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {},
+  "Al Jazeera": {
+   "Al Jazeera:https://www.aljazeera.com/?t=1795899710": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-11-28T23:26:53.130935+00:00",
+    "history": [
+     "Hazard news · 29 Nov 10:26"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1795899710",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+    "track_end": false
+   }
+  },
   "BBC Asia": {},
   "BBC World": {
    "BBC World:https://www.bbc.co.uk/news/videos/ckvg20y511p4o#2": {
@@ -931,9 +951,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T23:11:53.379861+00:00",
+    "first_seen": "2026-11-28T23:26:53.130935+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 10:11"
+     "Australia + overseas · 29 Nov 10:26"
     ],
     "key": "concurrent:global",
     "lat": null,

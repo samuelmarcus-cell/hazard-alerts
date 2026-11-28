@@ -1415,3 +1415,5 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-28T23:11:53Z,ended,GDACS,gdacs:FL:1104299,Green,Flood — Uganda,0.1310412,30.0047968,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104299,no
 2026-11-28T23:11:53Z,ended,GDACS,gdacs:TC:1001352,Green,Tropical cyclone,-9.35,78.29,http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001352,no
 2026-11-28T23:11:53Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-28T23:26:53Z,new,Al Jazeera,Al Jazeera:https://www.aljazeera.com/?t=1795899710,Hazard news,"El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",,,https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss,no
+2026-11-28T23:26:53Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
