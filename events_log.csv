@@ -1368,3 +1368,4 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-28T15:26:21Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-28T15:41:20Z,new,Guardian World,Guardian World:https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york,Hazard news,Storms clear for first ever postponed Macy’s Thanksgiving Day parade,,,https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york,no
 2026-11-28T15:41:20Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-28T15:56:21Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
