@@ -1374,3 +1374,6 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-28T16:41:21Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-28T16:56:21Z,new,BoM TAS,bom:https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20609.html,Warning,Moderate Flood Warning for the Meander River,,,https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20609.html,no
 2026-11-28T16:56:21Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-28T17:11:20Z,ended,BoM NSW/ACT,bom:http://reg.bom.gov.au/products/IDN21033.shtml,Warning,Severe Thunderstorm Warning for parts of Northern Rivers and Northern Tablelands Forecast Districts.,,,http://reg.bom.gov.au/products/IDN21033.shtml,no
+2026-11-28T17:11:20Z,ended,BoM QLD,bom:http://reg.bom.gov.au/products/IDQ21035.shtml,Warning,"Severe Thunderstorm Warning - Southeast Queensland for Scenic Rim, Southern Downs, Toowoomba and Lockyer Valley Council Areas.",,,http://reg.bom.gov.au/products/IDQ21035.shtml,no
+2026-11-28T17:11:20Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
