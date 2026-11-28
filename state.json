@@ -516,6 +516,24 @@
     "title": "Moderate Flood Warning for the Mersey River",
     "track_end": true
    },
+   "bom:https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20609.html": {
+    "colour": 16088064,
+    "emoji": "🌊",
+    "first_seen": "2026-11-28T16:56:21.071461+00:00",
+    "history": [
+     "Warning · 29 Nov 03:56"
+    ],
+    "key": "bom:https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20609.html",
+    "lat": null,
+    "level": "Warning",
+    "link": "https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20609.html",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Moderate Flood Warning for the Meander River",
+    "track_end": true
+   },
    "bom:https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20612.html": {
     "colour": 16088064,
     "emoji": "🌊",
@@ -927,9 +945,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T16:41:21.313096+00:00",
+    "first_seen": "2026-11-28T16:56:21.071461+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 03:41"
+     "Australia + overseas · 29 Nov 03:56"
     ],
     "key": "concurrent:global",
     "lat": null,
