@@ -911,9 +911,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T20:26:53.158861+00:00",
+    "first_seen": "2026-11-28T20:41:52.866826+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 07:26"
+     "Australia + overseas · 29 Nov 07:41"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1353,6 +1353,24 @@
     "notify": true,
     "rank": 1,
     "title": "Watch and Act: Bushfire Watch and Act - Pine Scrub, Leeka & Mount Tanner (Flinders Island) - Not safe to return",
+    "track_end": true
+   },
+   "TasALERT:Flood|Cressy and Surrounding Low Lying Areas": {
+    "colour": 16361509,
+    "emoji": "⚠️",
+    "first_seen": "2026-11-28T20:41:52.866826+00:00",
+    "history": [
+     "Watch and Act · 29 Nov 07:41"
+    ],
+    "key": "TasALERT:Flood|Cressy and Surrounding Low Lying Areas",
+    "lat": -41.69711,
+    "level": "Watch and Act",
+    "link": "https://alert.tas.gov.au/?id=a256cfc6-ee2e-4831-81c5-db28fc14917f",
+    "lon": 147.10636,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Flood Watch and Act - Macquarie River - Cressy & Surrounds - Monitor conditions as they are changing",
     "track_end": true
    },
    "TasALERT:Flood|Deloraine and surrounding low-lying areas": {

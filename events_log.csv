@@ -1394,3 +1394,5 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-28T19:56:53Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-28T20:11:53Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-28T20:26:53Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-28T20:41:52Z,new,TasALERT,TasALERT:Flood|Cressy and Surrounding Low Lying Areas,Watch and Act,Watch and Act: Flood Watch and Act - Macquarie River - Cressy & Surrounds - Monitor conditions as they are changing,-41.69711,147.10636,https://alert.tas.gov.au/?id=a256cfc6-ee2e-4831-81c5-db28fc14917f,no
+2026-11-28T20:41:52Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
