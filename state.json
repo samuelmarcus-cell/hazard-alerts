@@ -399,24 +399,6 @@
     "rank": 0,
     "title": "Tasmanians dealing with too much rain, or not enough",
     "track_end": false
-   },
-   "abc:https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-28T19:11:52.722209+00:00",
-    "history": [
-     "Hazard news · 29 Nov 06:11"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Scientists don't know why a WA town has had 2,500 earthquakes",
-    "track_end": false
    }
   },
   "ACT ESA": {},
@@ -951,9 +933,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T23:26:53.130935+00:00",
+    "first_seen": "2026-11-28T23:41:53.001926+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 10:26"
+     "Australia + overseas · 29 Nov 10:41"
     ],
     "key": "concurrent:global",
     "lat": null,
