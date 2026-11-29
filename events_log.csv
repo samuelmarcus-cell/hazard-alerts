@@ -1461,3 +1461,4 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-29T04:57:21Z,ended,VicEmergency,VicEmergency:43773,Emergency Warning,EMERGENCY WARNING: Emergency Warning,-38.345064016320535,144.93771799408768,,yes
 2026-11-29T04:57:21Z,ended,TasALERT,"TasALERT:Flood|Kimberley, Merseylea, Native Plains, Latrobe and Surrounds",Watch and Act,Watch and Act: Flood Watch and Act - Mersey River – Kimberley to Latrobe - Monitor conditions as they are changing,-41.29628,146.4355,https://alert.tas.gov.au/?id=f253111b-c853-4664-b7c2-99c836848dbf,no
 2026-11-29T04:57:21Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-29T04:57:59Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
