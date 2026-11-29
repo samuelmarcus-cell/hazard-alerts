@@ -1495,3 +1495,6 @@ commencing Saturday and may last until Tuesday 1 December.",Watch and Act,"Watch
 2026-11-29T09:38:05Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-29T09:53:05Z,seen_at_start,Concurrent events,concurrent:australia,3 jurisdictions,Major events in 3 states and territories at once,,,,yes
 2026-11-29T09:53:05Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-29T10:08:06Z,ended,WA DFES,WA DFES:833207,Watch and Act,Watch and Act: Bushfire Watch and Act LEAVE NOW IF YOU ARE NOT PREPARED - GREENOUGH AND SOUTH GREENOUGH,-28.97157223863028,114.75335632224213,https://emergency.wa.gov.au/warnings/6b0bd648c9d7b239c943c622,no
+2026-11-29T10:08:06Z,seen_at_start,Concurrent events,concurrent:australia,3 jurisdictions,Major events in 3 states and territories at once,,,,yes
+2026-11-29T10:08:06Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes

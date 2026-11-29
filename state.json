@@ -1015,9 +1015,9 @@
    "concurrent:australia": {
     "colour": 9315498,
     "emoji": "🧭",
-    "first_seen": "2026-11-29T09:53:05.719806+00:00",
+    "first_seen": "2026-11-29T10:08:06.080780+00:00",
     "history": [
-     "3 jurisdictions · 29 Nov 20:53"
+     "3 jurisdictions · 29 Nov 21:08"
     ],
     "key": "concurrent:australia",
     "lat": null,
@@ -1033,9 +1033,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T09:53:05.719806+00:00",
+    "first_seen": "2026-11-29T10:08:06.080780+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 20:53"
+     "Australia + overseas · 29 Nov 21:08"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1640,24 +1640,6 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - EIGHTY MILE BEACH",
-    "track_end": true
-   },
-   "WA DFES:833207": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-11-29T07:53:05.681400+00:00",
-    "history": [
-     "Watch and Act · 29 Nov 18:53"
-    ],
-    "key": "WA DFES:833207",
-    "lat": -28.97157223863028,
-    "level": "Watch and Act",
-    "link": "https://emergency.wa.gov.au/warnings/6b0bd648c9d7b239c943c622",
-    "lon": 114.75335632224213,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act LEAVE NOW IF YOU ARE NOT PREPARED - GREENOUGH AND SOUTH GREENOUGH",
     "track_end": true
    },
    "WA DFES:Extreme Heat|Severe to extreme heatwave conditions are forecast in this warning area,\ncommencing Saturday and may last until Tuesday 1 December.": {
