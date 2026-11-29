@@ -934,9 +934,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T00:57:21.713753+00:00",
+    "first_seen": "2026-11-29T01:12:21.673044+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 11:57"
+     "Australia + overseas · 29 Nov 12:12"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1322,24 +1322,6 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: Flood Watch and Act - Macquarie River - Cressy & Surrounds - Monitor conditions as they are changing",
-    "track_end": true
-   },
-   "TasALERT:Flood|Deloraine and surrounding low-lying areas": {
-    "colour": 16361509,
-    "emoji": "⚠️",
-    "first_seen": "2026-11-28T05:55:15.847664+00:00",
-    "history": [
-     "Watch and Act · 28 Nov 16:55"
-    ],
-    "key": "TasALERT:Flood|Deloraine and surrounding low-lying areas",
-    "lat": -41.52434,
-    "level": "Watch and Act",
-    "link": "https://alert.tas.gov.au/?id=f8a352ce-fac7-48b8-ac6d-2319bd744460",
-    "lon": 146.66036,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Flood Watch and Act - Meander River - Deloraine & Surrounds - Monitor conditions as they are changing",
     "track_end": true
    },
    "TasALERT:Flood|Deloraine, Exton, Westbury, Selbourne and surrounding low-lying areas": {
