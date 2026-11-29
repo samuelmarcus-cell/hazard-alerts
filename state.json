@@ -599,24 +599,6 @@
     "rank": 0,
     "title": "Moderate Flood Warning for the Meander River",
     "track_end": true
-   },
-   "bom:https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20612.html": {
-    "colour": 16088064,
-    "emoji": "🌊",
-    "first_seen": "2026-11-28T05:55:15.847664+00:00",
-    "history": [
-     "Warning · 28 Nov 16:55"
-    ],
-    "key": "bom:https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20612.html",
-    "lat": null,
-    "level": "Warning",
-    "link": "https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20612.html",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Initial Minor to Moderate Flood Warning for the Macquarie River",
-    "track_end": true
    }
   },
   "BoM VIC": {
@@ -1011,9 +993,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T03:57:21.712590+00:00",
+    "first_seen": "2026-11-29T04:12:21.681937+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 14:57"
+     "Australia + overseas · 29 Nov 15:12"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1583,7 +1565,26 @@
     "track_end": true
    }
   },
-  "WA DFES": {}
+  "WA DFES": {
+   "WA DFES:830949": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-11-29T04:12:21.681937+00:00",
+    "history": [
+     "Watch and Act · 29 Nov 15:12"
+    ],
+    "key": "WA DFES:830949",
+    "lat": -19.10481358123907,
+    "level": "Watch and Act",
+    "link": "https://emergency.wa.gov.au/warnings/6b0b662281abce2f64571af6",
+    "lon": 121.64731513540579,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - EIGHTY MILE BEACH",
+    "track_end": true
+   }
+  }
  },
  "version": 2
 }

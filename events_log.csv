@@ -1452,3 +1452,6 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-29T03:42:21Z,new,BBC World,BBC World:https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo#2,Hazard news,Watch: Flight aborts landing at LAX due to earthquake,,,https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss,no
 2026-11-29T03:42:21Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-29T03:57:21Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-29T04:12:21Z,ended,BoM TAS,bom:https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20612.html,Warning,Initial Minor to Moderate Flood Warning for the Macquarie River,,,https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20612.html,no
+2026-11-29T04:12:21Z,new,WA DFES,WA DFES:830949,Watch and Act,Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - EIGHTY MILE BEACH,-19.10481358123907,121.64731513540579,https://emergency.wa.gov.au/warnings/6b0b662281abce2f64571af6,no
+2026-11-29T04:12:21Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
