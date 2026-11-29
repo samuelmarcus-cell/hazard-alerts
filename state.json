@@ -495,7 +495,7 @@
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "Major Flood Warning for the Warrill Creek",
+    "title": "Moderate Flood Warning for the Warrill Creek and Initial Minor Flood Warning for the Bremer River",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml": {
@@ -977,9 +977,9 @@
    "concurrent:australia": {
     "colour": 9315498,
     "emoji": "🧭",
-    "first_seen": "2026-11-29T11:23:06.040849+00:00",
+    "first_seen": "2026-11-29T11:38:06.317701+00:00",
     "history": [
-     "3 jurisdictions · 29 Nov 22:23"
+     "3 jurisdictions · 29 Nov 22:38"
     ],
     "key": "concurrent:australia",
     "lat": null,
@@ -995,9 +995,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T11:23:06.040849+00:00",
+    "first_seen": "2026-11-29T11:38:06.317701+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 22:23"
+     "Australia + overseas · 29 Nov 22:38"
     ],
     "key": "concurrent:global",
     "lat": null,
