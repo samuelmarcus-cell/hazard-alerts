@@ -389,26 +389,7 @@
   "https://www.abc.net.au/news/2026-11-30/nepal-floods-lead-to-child-trafficking-fears/107431930"
  ],
  "sources": {
-  "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-11-30/nepal-floods-lead-to-child-trafficking-fears/107431930": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-29T19:24:05.910761+00:00",
-    "history": [
-     "Hazard news · 30 Nov 06:24"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-11-30/nepal-floods-lead-to-child-trafficking-fears/107431930",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-11-30/nepal-floods-lead-to-child-trafficking-fears/107431930",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Soon after Nepal's floods, children began to disappear",
-    "track_end": false
-   }
-  },
+  "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
@@ -980,9 +961,9 @@
    "concurrent:australia": {
     "colour": 9315498,
     "emoji": "🧭",
-    "first_seen": "2026-11-29T21:39:05.345073+00:00",
+    "first_seen": "2026-11-29T21:54:06.189747+00:00",
     "history": [
-     "3 jurisdictions · 30 Nov 08:39"
+     "3 jurisdictions · 30 Nov 08:54"
     ],
     "key": "concurrent:australia",
     "lat": null,
@@ -998,9 +979,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T21:39:05.345073+00:00",
+    "first_seen": "2026-11-29T21:54:06.189747+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 08:39"
+     "Australia + overseas · 30 Nov 08:54"
     ],
     "key": "concurrent:global",
     "lat": null,
