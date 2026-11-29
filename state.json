@@ -558,7 +558,7 @@
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "Moderate Flood Warning for the Avoca River",
+    "title": "Major Flood Warning for the Avoca River",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml": {
@@ -934,9 +934,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T23:39:30.531372+00:00",
+    "first_seen": "2026-11-29T23:54:31.322115+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 10:39"
+     "Australia + overseas · 30 Nov 10:54"
     ],
     "key": "concurrent:global",
     "lat": null,
