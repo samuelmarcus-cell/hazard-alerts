@@ -980,9 +980,9 @@
    "concurrent:australia": {
     "colour": 9315498,
     "emoji": "🧭",
-    "first_seen": "2026-11-29T21:24:05.769997+00:00",
+    "first_seen": "2026-11-29T21:39:05.345073+00:00",
     "history": [
-     "3 jurisdictions · 30 Nov 08:24"
+     "3 jurisdictions · 30 Nov 08:39"
     ],
     "key": "concurrent:australia",
     "lat": null,
@@ -998,9 +998,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T21:24:05.769997+00:00",
+    "first_seen": "2026-11-29T21:39:05.345073+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 08:24"
+     "Australia + overseas · 30 Nov 08:39"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1479,42 +1479,6 @@
     "title": "Watch and Act: Watch & Act",
     "track_end": true
    },
-   "VicEmergency:43805": {
-    "attachment_id": "1576462122370465932",
-    "colour": 13840175,
-    "embed": {
-     "color": 13840175,
-     "description": "VicEmergency: Emergency Warning current.",
-     "fields": [
-      {
-       "inline": false,
-       "name": "Map",
-       "value": "[Open map](https://www.openstreetmap.org/?mlat=-38.3450&mlon=144.9373#map=8/-38.3450/144.9373)"
-      }
-     ],
-     "footer": {
-      "text": "VicEmergency"
-     },
-     "timestamp": "2026-11-29T04:57:38.643564+00:00",
-     "title": "🔥 EMERGENCY WARNING: Emergency Warning"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-11-29T04:57:21.951589+00:00",
-    "history": [
-     "Emergency Warning · 29 Nov 15:57"
-    ],
-    "key": "VicEmergency:43805",
-    "lat": -38.34501468727378,
-    "level": "Emergency Warning",
-    "link": "",
-    "lon": 144.93730976187084,
-    "message_id": "1576462122219475217",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "EMERGENCY WARNING: Emergency Warning",
-    "track_end": true
-   },
    "VicEmergency:43819": {
     "colour": 16361509,
     "emoji": "🔥",
@@ -1549,6 +1513,42 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: Watch & Act",
+    "track_end": true
+   },
+   "VicEmergency:43822": {
+    "attachment_id": "1576714198178726118",
+    "colour": 13840175,
+    "embed": {
+     "color": 13840175,
+     "description": "VicEmergency: Emergency Warning current.",
+     "fields": [
+      {
+       "inline": false,
+       "name": "Map",
+       "value": "[Open map](https://www.openstreetmap.org/?mlat=-38.3450&mlon=144.9373#map=8/-38.3450/144.9373)"
+      }
+     ],
+     "footer": {
+      "text": "VicEmergency"
+     },
+     "timestamp": "2026-11-29T21:39:17.711649+00:00",
+     "title": "🔥 EMERGENCY WARNING: Emergency Warning"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-11-29T21:39:05.345073+00:00",
+    "history": [
+     "Emergency Warning · 30 Nov 08:39"
+    ],
+    "key": "VicEmergency:43822",
+    "lat": -38.34501468727378,
+    "level": "Emergency Warning",
+    "link": "",
+    "lon": 144.93730976187084,
+    "message_id": "1576714198086455408",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "EMERGENCY WARNING: Emergency Warning",
     "track_end": true
    }
   },

@@ -1610,3 +1610,7 @@ commencing Saturday and may last until Tuesday 1 December.",Watch and Act,"Watch
 2026-11-29T21:09:05Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-29T21:24:05Z,seen_at_start,Concurrent events,concurrent:australia,3 jurisdictions,Major events in 3 states and territories at once,,,,yes
 2026-11-29T21:24:05Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-29T21:39:05Z,new,VicEmergency,VicEmergency:43822,Emergency Warning,EMERGENCY WARNING: Emergency Warning,-38.34501468727378,144.93730976187084,,yes
+2026-11-29T21:39:05Z,ended,VicEmergency,VicEmergency:43805,Emergency Warning,EMERGENCY WARNING: Emergency Warning,-38.34501468727378,144.93730976187084,,yes
+2026-11-29T21:39:05Z,seen_at_start,Concurrent events,concurrent:australia,3 jurisdictions,Major events in 3 states and territories at once,,,,yes
+2026-11-29T21:39:05Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
