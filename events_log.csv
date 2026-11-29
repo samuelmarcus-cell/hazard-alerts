@@ -1620,3 +1620,5 @@ commencing Saturday and may last until Tuesday 1 December.",Watch and Act,"Watch
 2026-11-29T22:09:05Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-29T22:24:05Z,seen_at_start,Concurrent events,concurrent:australia,3 jurisdictions,Major events in 3 states and territories at once,,,,yes
 2026-11-29T22:24:05Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-29T22:39:05Z,ended,BoM QLD,bom:http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml,Major warning,Moderate Flood Warning for the Warrill Creek and Initial Minor Flood Warning for the Bremer River,,,http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml,yes
+2026-11-29T22:39:05Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes

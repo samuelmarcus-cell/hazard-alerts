@@ -453,53 +453,6 @@
   "BoM NSW/ACT": {},
   "BoM NT": {},
   "BoM QLD": {
-   "bom:http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml": {
-    "attachment_id": null,
-    "colour": 16088064,
-    "embed": {
-     "color": 16088064,
-     "fields": [
-      {
-       "inline": true,
-       "name": "Region",
-       "value": "QLD"
-      },
-      {
-       "inline": true,
-       "name": "Issued",
-       "value": "29/18:08 EST"
-      },
-      {
-       "inline": false,
-       "name": "History",
-       "value": "Warning · 29 Nov 12:27\nMajor warning · 29 Nov 19:23"
-      }
-     ],
-     "footer": {
-      "text": "Bureau of Meteorology"
-     },
-     "timestamp": "2026-11-29T08:23:19.378871+00:00",
-     "title": "🌊 Major Flood Warning for the Warrill Creek",
-     "url": "http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml"
-    },
-    "emoji": "🌊",
-    "first_seen": "2026-11-29T01:27:22.028570+00:00",
-    "history": [
-     "Warning · 29 Nov 12:27",
-     "Major warning · 29 Nov 19:23"
-    ],
-    "key": "bom:http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml",
-    "lat": null,
-    "level": "Major warning",
-    "link": "http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml",
-    "lon": null,
-    "message_id": "1576513881596108871",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Moderate Flood Warning for the Warrill Creek and Initial Minor Flood Warning for the Bremer River",
-    "track_end": true
-   },
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml": {
     "colour": 16088064,
     "emoji": "🌊",
@@ -958,30 +911,12 @@
    }
   },
   "Concurrent events": {
-   "concurrent:australia": {
-    "colour": 9315498,
-    "emoji": "🧭",
-    "first_seen": "2026-11-29T22:24:05.652239+00:00",
-    "history": [
-     "3 jurisdictions · 30 Nov 09:24"
-    ],
-    "key": "concurrent:australia",
-    "lat": null,
-    "level": "3 jurisdictions",
-    "link": "",
-    "lon": null,
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Major events in 3 states and territories at once",
-    "track_end": true
-   },
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T22:24:05.652239+00:00",
+    "first_seen": "2026-11-29T22:39:05.772682+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 09:24"
+     "Australia + overseas · 30 Nov 09:39"
     ],
     "key": "concurrent:global",
     "lat": null,
