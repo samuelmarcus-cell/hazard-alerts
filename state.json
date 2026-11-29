@@ -408,26 +408,7 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1795912004": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-29T02:27:22.212039+00:00",
-    "history": [
-     "Hazard news · 29 Nov 13:27"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1795912004",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {},
   "BBC World": {
    "BBC World:https://www.bbc.co.uk/news/videos/ckvg20y511p4o#2": {
@@ -467,26 +448,7 @@
     "track_end": false
    }
   },
-  "BoM NSW/ACT": {
-   "bom:http://reg.bom.gov.au/products/IDN21033.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-11-29T07:38:05.482097+00:00",
-    "history": [
-     "Warning · 29 Nov 18:38"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDN21033.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDN21033.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Northern Rivers Forecast District.",
-    "track_end": true
-   }
-  },
+  "BoM NSW/ACT": {},
   "BoM NT": {},
   "BoM QLD": {
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml": {
@@ -1015,9 +977,9 @@
    "concurrent:australia": {
     "colour": 9315498,
     "emoji": "🧭",
-    "first_seen": "2026-11-29T10:38:05.442427+00:00",
+    "first_seen": "2026-11-29T10:53:06.120575+00:00",
     "history": [
-     "3 jurisdictions · 29 Nov 21:38"
+     "3 jurisdictions · 29 Nov 21:53"
     ],
     "key": "concurrent:australia",
     "lat": null,
@@ -1033,9 +995,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T10:38:05.442427+00:00",
+    "first_seen": "2026-11-29T10:53:06.120575+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 21:38"
+     "Australia + overseas · 29 Nov 21:53"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1568,14 +1530,14 @@
     "title": "EMERGENCY WARNING: Emergency Warning",
     "track_end": true
    },
-   "VicEmergency:43814": {
+   "VicEmergency:43817": {
     "colour": 16361509,
     "emoji": "🔥",
-    "first_seen": "2026-11-29T07:08:06.057663+00:00",
+    "first_seen": "2026-11-29T10:53:06.120575+00:00",
     "history": [
-     "Watch and Act · 29 Nov 18:08"
+     "Watch and Act · 29 Nov 21:53"
     ],
-    "key": "VicEmergency:43814",
+    "key": "VicEmergency:43817",
     "lat": -36.77250000000001,
     "level": "Watch and Act",
     "link": "",
@@ -1586,14 +1548,14 @@
     "title": "Watch and Act: Watch & Act",
     "track_end": true
    },
-   "VicEmergency:43815": {
+   "VicEmergency:43818": {
     "colour": 16361509,
     "emoji": "🔥",
-    "first_seen": "2026-11-29T07:08:06.057663+00:00",
+    "first_seen": "2026-11-29T10:53:06.120575+00:00",
     "history": [
-     "Watch and Act · 29 Nov 18:08"
+     "Watch and Act · 29 Nov 21:53"
     ],
-    "key": "VicEmergency:43815",
+    "key": "VicEmergency:43818",
     "lat": -36.06,
     "level": "Watch and Act",
     "link": "",
@@ -1606,24 +1568,6 @@
    }
   },
   "WA DFES": {
-   "WA DFES:830949": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-11-29T04:12:21.681937+00:00",
-    "history": [
-     "Watch and Act · 29 Nov 15:12"
-    ],
-    "key": "WA DFES:830949",
-    "lat": -19.10481358123907,
-    "level": "Watch and Act",
-    "link": "https://emergency.wa.gov.au/warnings/6b0b662281abce2f64571af6",
-    "lon": 121.64731513540579,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - EIGHTY MILE BEACH",
-    "track_end": true
-   },
    "WA DFES:Extreme Heat|Severe to extreme heatwave conditions are forecast in this warning area,\ncommencing Saturday and may last until Tuesday 1 December.": {
     "colour": 16361509,
     "emoji": "⚠️",

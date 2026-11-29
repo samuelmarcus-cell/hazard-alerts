@@ -1503,3 +1503,11 @@ commencing Saturday and may last until Tuesday 1 December.",Watch and Act,"Watch
 2026-11-29T10:23:05Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-29T10:38:05Z,seen_at_start,Concurrent events,concurrent:australia,3 jurisdictions,Major events in 3 states and territories at once,,,,yes
 2026-11-29T10:38:05Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-29T10:53:06Z,ended,BoM NSW/ACT,bom:http://reg.bom.gov.au/products/IDN21033.shtml,Warning,Severe Thunderstorm Warning for parts of Northern Rivers Forecast District.,,,http://reg.bom.gov.au/products/IDN21033.shtml,no
+2026-11-29T10:53:06Z,new,VicEmergency,VicEmergency:43817,Watch and Act,Watch and Act: Watch & Act,-36.77250000000001,143.45375,,no
+2026-11-29T10:53:06Z,new,VicEmergency,VicEmergency:43818,Watch and Act,Watch and Act: Watch & Act,-36.06,143.54500000000002,,no
+2026-11-29T10:53:06Z,ended,VicEmergency,VicEmergency:43814,Watch and Act,Watch and Act: Watch & Act,-36.77250000000001,143.45375,,no
+2026-11-29T10:53:06Z,ended,VicEmergency,VicEmergency:43815,Watch and Act,Watch and Act: Watch & Act,-36.06,143.54500000000002,,no
+2026-11-29T10:53:06Z,ended,WA DFES,WA DFES:830949,Watch and Act,Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - EIGHTY MILE BEACH,-19.10481358123907,121.64731513540579,https://emergency.wa.gov.au/warnings/6b0b662281abce2f64571af6,no
+2026-11-29T10:53:06Z,seen_at_start,Concurrent events,concurrent:australia,3 jurisdictions,Major events in 3 states and territories at once,,,,yes
+2026-11-29T10:53:06Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
