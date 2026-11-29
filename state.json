@@ -933,9 +933,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-28T23:57:22.101535+00:00",
+    "first_seen": "2026-11-29T00:12:21.634684+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 10:57"
+     "Australia + overseas · 29 Nov 11:12"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1376,24 +1376,6 @@
     "rank": 0,
     "title": "Watch and Act: Flood Watch and Act - Mersey River – Kimberley to Latrobe - Monitor conditions as they are changing",
     "track_end": true
-   },
-   "TasALERT:Flood|Lake River - Cressy & Surrounds": {
-    "colour": 16361509,
-    "emoji": "⚠️",
-    "first_seen": "2026-11-28T06:25:15.963297+00:00",
-    "history": [
-     "Watch and Act · 28 Nov 17:25"
-    ],
-    "key": "TasALERT:Flood|Lake River - Cressy & Surrounds",
-    "lat": -41.77809,
-    "level": "Watch and Act",
-    "link": "https://alert.tas.gov.au/?id=269ab285-923c-452e-b3b1-f25863ab389f",
-    "lon": 147.10251,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Flood Watch and Act - Lake River - Cressy & Surrounds - Monitor conditions as they are changing",
-    "track_end": true
    }
   },
   "US fires": {
@@ -1450,24 +1432,6 @@
    }
   },
   "VicEmergency": {
-   "VicEmergency:43748": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-11-28T02:09:48.315914+00:00",
-    "history": [
-     "Watch and Act · 28 Nov 13:09"
-    ],
-    "key": "VicEmergency:43748",
-    "lat": -36.77250000000001,
-    "level": "Watch and Act",
-    "link": "",
-    "lon": 143.45375,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch & Act",
-    "track_end": true
-   },
    "VicEmergency:43755": {
     "colour": 16361509,
     "emoji": "🔥",
@@ -1538,6 +1502,24 @@
     "notify": true,
     "rank": 1,
     "title": "EMERGENCY WARNING: Emergency Warning",
+    "track_end": true
+   },
+   "VicEmergency:43784": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-11-29T00:12:21.634684+00:00",
+    "history": [
+     "Watch and Act · 29 Nov 11:12"
+    ],
+    "key": "VicEmergency:43784",
+    "lat": -36.77250000000001,
+    "level": "Watch and Act",
+    "link": "",
+    "lon": 143.45375,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch & Act",
     "track_end": true
    }
   },
