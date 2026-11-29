@@ -484,6 +484,24 @@
   "BoM NSW/ACT": {},
   "BoM NT": {},
   "BoM QLD": {
+   "bom:http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml": {
+    "colour": 16088064,
+    "emoji": "🌊",
+    "first_seen": "2026-11-29T01:27:22.028570+00:00",
+    "history": [
+     "Warning · 29 Nov 12:27"
+    ],
+    "key": "bom:http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Moderate Flood Warning for the Warrill Creek",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml": {
     "colour": 16088064,
     "emoji": "🌊",
@@ -934,9 +952,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T01:12:21.673044+00:00",
+    "first_seen": "2026-11-29T01:27:22.028570+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 12:12"
+     "Australia + overseas · 29 Nov 12:27"
     ],
     "key": "concurrent:global",
     "lat": null,
