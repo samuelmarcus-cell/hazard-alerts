@@ -378,7 +378,8 @@
   "https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732",
   "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
   "https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490",
-  "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -420,6 +421,24 @@
     "notify": false,
     "rank": 0,
     "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1795911454": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-11-29T00:57:21.713753+00:00",
+    "history": [
+     "Hazard news · 29 Nov 11:57"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1795911454",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Pilot ordered to abort landing as earthquake shakes LAX",
     "track_end": false
    }
   },
@@ -486,24 +505,6 @@
   },
   "BoM SA": {},
   "BoM TAS": {
-   "bom:https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20605.html": {
-    "colour": 16088064,
-    "emoji": "🌊",
-    "first_seen": "2026-11-28T10:40:50.379514+00:00",
-    "history": [
-     "Warning · 28 Nov 21:40"
-    ],
-    "key": "bom:https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20605.html",
-    "lat": null,
-    "level": "Warning",
-    "link": "https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20605.html",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Moderate Flood Warning for the Mersey River",
-    "track_end": true
-   },
    "bom:https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20609.html": {
     "colour": 16088064,
     "emoji": "🌊",
@@ -933,9 +934,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T00:42:22.043481+00:00",
+    "first_seen": "2026-11-29T00:57:21.713753+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 11:42"
+     "Australia + overseas · 29 Nov 11:57"
     ],
     "key": "concurrent:global",
     "lat": null,
