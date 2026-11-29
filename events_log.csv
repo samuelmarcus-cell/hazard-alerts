@@ -1463,3 +1463,5 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-29T04:57:21Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-29T04:57:59Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-29T05:12:59Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-29T05:27:59Z,escalated,BoM VIC,bom:http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml,Major warning,Major Flood Warning for the Avoca River,,,http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml,yes
+2026-11-29T05:27:59Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes

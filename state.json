@@ -603,21 +603,50 @@
   },
   "BoM VIC": {
    "bom:http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml": {
+    "attachment_id": null,
     "colour": 16088064,
+    "embed": {
+     "color": 16088064,
+     "fields": [
+      {
+       "inline": true,
+       "name": "Region",
+       "value": "VIC"
+      },
+      {
+       "inline": true,
+       "name": "Issued",
+       "value": "29/16:13 EDT"
+      },
+      {
+       "inline": false,
+       "name": "History",
+       "value": "Warning · 28 Nov 06:54\nMajor warning · 29 Nov 16:27"
+      }
+     ],
+     "footer": {
+      "text": "Bureau of Meteorology"
+     },
+     "timestamp": "2026-11-29T05:28:14.788411+00:00",
+     "title": "🌊 Major Flood Warning for the Avoca River",
+     "url": "http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml"
+    },
     "emoji": "🌊",
     "first_seen": "2026-11-27T19:54:15.763320+00:00",
     "history": [
-     "Warning · 28 Nov 06:54"
+     "Warning · 28 Nov 06:54",
+     "Major warning · 29 Nov 16:27"
     ],
     "key": "bom:http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml",
     "lat": null,
-    "level": "Warning",
+    "level": "Major warning",
     "link": "http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml",
     "lon": null,
+    "message_id": "1576469821888004118",
     "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Moderate Flood Warning for the Avoca River",
+    "notify": true,
+    "rank": 1,
+    "title": "Major Flood Warning for the Avoca River",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml": {
@@ -993,9 +1022,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T05:12:59.290077+00:00",
+    "first_seen": "2026-11-29T05:27:59.010197+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 16:12"
+     "Australia + overseas · 29 Nov 16:27"
     ],
     "key": "concurrent:global",
     "lat": null,
