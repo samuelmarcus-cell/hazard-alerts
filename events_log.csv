@@ -1436,3 +1436,9 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-29T01:42:22Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-29T01:57:21Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-29T02:12:21Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-29T02:27:22Z,new,VicEmergency,VicEmergency:43776,Watch and Act,Watch and Act: Watch & Act,-37.1125,143.87625000000003,,no
+2026-11-29T02:27:22Z,new,VicEmergency,VicEmergency:43785,Watch and Act,Watch and Act: Watch & Act,-36.6275,143.87874999999997,,no
+2026-11-29T02:27:22Z,ended,VicEmergency,VicEmergency:43755,Watch and Act,Watch and Act: Watch & Act,-37.1125,143.87625000000003,,no
+2026-11-29T02:27:22Z,ended,VicEmergency,VicEmergency:43760,Watch and Act,Watch and Act: Watch & Act,-36.6275,143.87874999999997,,no
+2026-11-29T02:27:22Z,new,Al Jazeera,Al Jazeera:https://www.aljazeera.com/?t=1795912004,Hazard news,Australia’s Labor suffers landslide defeat in Victoria state election,,,https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss,no
+2026-11-29T02:27:22Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes

@@ -379,7 +379,8 @@
   "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
   "https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490",
   "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-  "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -439,6 +440,24 @@
     "notify": false,
     "rank": 0,
     "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1795912004": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-11-29T02:27:22.212039+00:00",
+    "history": [
+     "Hazard news · 29 Nov 13:27"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1795912004",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
     "track_end": false
    }
   },
@@ -952,9 +971,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T02:12:21.703415+00:00",
+    "first_seen": "2026-11-29T02:27:22.212039+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 13:12"
+     "Australia + overseas · 29 Nov 13:27"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1433,42 +1452,6 @@
    }
   },
   "VicEmergency": {
-   "VicEmergency:43755": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-11-28T03:10:15.287933+00:00",
-    "history": [
-     "Watch and Act · 28 Nov 14:10"
-    ],
-    "key": "VicEmergency:43755",
-    "lat": -37.1125,
-    "level": "Watch and Act",
-    "link": "",
-    "lon": 143.87625000000003,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch & Act",
-    "track_end": true
-   },
-   "VicEmergency:43760": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-11-28T03:10:15.287933+00:00",
-    "history": [
-     "Watch and Act · 28 Nov 14:10"
-    ],
-    "key": "VicEmergency:43760",
-    "lat": -36.6275,
-    "level": "Watch and Act",
-    "link": "",
-    "lon": 143.87874999999997,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch & Act",
-    "track_end": true
-   },
    "VicEmergency:43773": {
     "attachment_id": "1576356290609811566",
     "colour": 13840175,
@@ -1505,6 +1488,24 @@
     "title": "EMERGENCY WARNING: Emergency Warning",
     "track_end": true
    },
+   "VicEmergency:43776": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-11-29T02:27:22.212039+00:00",
+    "history": [
+     "Watch and Act · 29 Nov 13:27"
+    ],
+    "key": "VicEmergency:43776",
+    "lat": -37.1125,
+    "level": "Watch and Act",
+    "link": "",
+    "lon": 143.87625000000003,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch & Act",
+    "track_end": true
+   },
    "VicEmergency:43784": {
     "colour": 16361509,
     "emoji": "🔥",
@@ -1517,6 +1518,24 @@
     "level": "Watch and Act",
     "link": "",
     "lon": 143.45375,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch & Act",
+    "track_end": true
+   },
+   "VicEmergency:43785": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-11-29T02:27:22.212039+00:00",
+    "history": [
+     "Watch and Act · 29 Nov 13:27"
+    ],
+    "key": "VicEmergency:43785",
+    "lat": -36.6275,
+    "level": "Watch and Act",
+    "link": "",
+    "lon": 143.87874999999997,
     "news": false,
     "notify": false,
     "rank": 0,
