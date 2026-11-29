@@ -1451,3 +1451,4 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-29T03:42:21Z,new,ABC News,abc:https://www.abc.net.au/news/2026-11-29/warrnambool-teenager-drowning-loddon-river-bridgewater/107439888,Hazard news,Teenager drowns in Loddon River after heavy rain across Victoria,,,https://www.abc.net.au/news/2026-11-29/warrnambool-teenager-drowning-loddon-river-bridgewater/107439888,no
 2026-11-29T03:42:21Z,new,BBC World,BBC World:https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo#2,Hazard news,Watch: Flight aborts landing at LAX due to earthquake,,,https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss,no
 2026-11-29T03:42:21Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-29T03:57:21Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
