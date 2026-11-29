@@ -521,26 +521,7 @@
     "track_end": false
    }
   },
-  "BoM NSW/ACT": {
-   "bom:http://reg.bom.gov.au/products/IDN21033.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-11-29T03:42:21.901924+00:00",
-    "history": [
-     "Warning · 29 Nov 14:42"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDN21033.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDN21033.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Mid North Coast Forecast District.",
-    "track_end": true
-   }
-  },
+  "BoM NSW/ACT": {},
   "BoM NT": {},
   "BoM QLD": {
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml": {
@@ -685,6 +666,24 @@
     "notify": false,
     "rank": 0,
     "title": "Fire Weather Warning for Mid West, North Midlands and Swan Inland North fire weather districts",
+    "track_end": true
+   },
+   "bom:http://reg.bom.gov.au/wa/warnings/fire2.shtml": {
+    "colour": 16088064,
+    "emoji": "🔥",
+    "first_seen": "2026-11-29T07:08:06.057663+00:00",
+    "history": [
+     "Warning · 29 Nov 18:08"
+    ],
+    "key": "bom:http://reg.bom.gov.au/wa/warnings/fire2.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/wa/warnings/fire2.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Fire Weather Warning for Watheroo and Swan Inland North fire weather districts",
     "track_end": true
    }
   },
@@ -1022,9 +1021,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T05:27:59.010197+00:00",
+    "first_seen": "2026-11-29T07:08:06.057663+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 16:27"
+     "Australia + overseas · 29 Nov 18:08"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1503,24 +1502,6 @@
     "title": "Watch and Act: Watch & Act",
     "track_end": true
    },
-   "VicEmergency:43784": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-11-29T00:12:21.634684+00:00",
-    "history": [
-     "Watch and Act · 29 Nov 11:12"
-    ],
-    "key": "VicEmergency:43784",
-    "lat": -36.77250000000001,
-    "level": "Watch and Act",
-    "link": "",
-    "lon": 143.45375,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch & Act",
-    "track_end": true
-   },
    "VicEmergency:43785": {
     "colour": 16361509,
     "emoji": "🔥",
@@ -1574,6 +1555,42 @@
     "rank": 1,
     "title": "EMERGENCY WARNING: Emergency Warning",
     "track_end": true
+   },
+   "VicEmergency:43814": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-11-29T07:08:06.057663+00:00",
+    "history": [
+     "Watch and Act · 29 Nov 18:08"
+    ],
+    "key": "VicEmergency:43814",
+    "lat": -36.77250000000001,
+    "level": "Watch and Act",
+    "link": "",
+    "lon": 143.45375,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch & Act",
+    "track_end": true
+   },
+   "VicEmergency:43815": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-11-29T07:08:06.057663+00:00",
+    "history": [
+     "Watch and Act · 29 Nov 18:08"
+    ],
+    "key": "VicEmergency:43815",
+    "lat": -36.06,
+    "level": "Watch and Act",
+    "link": "",
+    "lon": 143.54500000000002,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch & Act",
+    "track_end": true
    }
   },
   "WA DFES": {
@@ -1593,6 +1610,24 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - EIGHTY MILE BEACH",
+    "track_end": true
+   },
+   "WA DFES:Extreme Heat|Severe to extreme heatwave conditions are forecast in this warning area,\ncommencing Saturday and may last until Tuesday 1 December.": {
+    "colour": 16361509,
+    "emoji": "⚠️",
+    "first_seen": "2026-11-29T07:08:06.057663+00:00",
+    "history": [
+     "Watch and Act · 29 Nov 18:08"
+    ],
+    "key": "WA DFES:Extreme Heat|Severe to extreme heatwave conditions are forecast in this warning area,\ncommencing Saturday and may last until Tuesday 1 December.",
+    "lat": -18.246278779727746,
+    "level": "Watch and Act",
+    "link": "https://emergency.wa.gov.au/warnings/6b0b8ce69f1d8b8ebcf566a8",
+    "lon": 122.41679309983951,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Heatwave Watch and Act MONITOR CONDITIONS - DAMPIER PENINSULA TO WALLAL, INCLUDING BIDYADANGA, BROOME AND DERBY",
     "track_end": true
    }
   }

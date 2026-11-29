@@ -1465,3 +1465,11 @@ time_utc,change,source,key,level,title,lat,lon,link,major
 2026-11-29T05:12:59Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-29T05:27:59Z,escalated,BoM VIC,bom:http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml,Major warning,Major Flood Warning for the Avoca River,,,http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml,yes
 2026-11-29T05:27:59Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-29T07:08:06Z,ended,BoM NSW/ACT,bom:http://reg.bom.gov.au/products/IDN21033.shtml,Warning,Severe Thunderstorm Warning for parts of Mid North Coast Forecast District.,,,http://reg.bom.gov.au/products/IDN21033.shtml,no
+2026-11-29T07:08:06Z,new,BoM WA,bom:http://reg.bom.gov.au/wa/warnings/fire2.shtml,Warning,Fire Weather Warning for Watheroo and Swan Inland North fire weather districts,,,http://reg.bom.gov.au/wa/warnings/fire2.shtml,no
+2026-11-29T07:08:06Z,new,VicEmergency,VicEmergency:43814,Watch and Act,Watch and Act: Watch & Act,-36.77250000000001,143.45375,,no
+2026-11-29T07:08:06Z,new,VicEmergency,VicEmergency:43815,Watch and Act,Watch and Act: Watch & Act,-36.06,143.54500000000002,,no
+2026-11-29T07:08:06Z,ended,VicEmergency,VicEmergency:43784,Watch and Act,Watch and Act: Watch & Act,-36.77250000000001,143.45375,,no
+2026-11-29T07:08:06Z,new,WA DFES,"WA DFES:Extreme Heat|Severe to extreme heatwave conditions are forecast in this warning area,
+commencing Saturday and may last until Tuesday 1 December.",Watch and Act,"Watch and Act: Heatwave Watch and Act MONITOR CONDITIONS - DAMPIER PENINSULA TO WALLAL, INCLUDING BIDYADANGA, BROOME AND DERBY",-18.246278779727746,122.41679309983951,https://emergency.wa.gov.au/warnings/6b0b8ce69f1d8b8ebcf566a8,no
+2026-11-29T07:08:06Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
