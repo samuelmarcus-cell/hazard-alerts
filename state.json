@@ -387,24 +387,6 @@
  ],
  "sources": {
   "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-28T22:56:52.565346+00:00",
-    "history": [
-     "Hazard news · 29 Nov 09:56"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Tasmanians dealing with too much rain, or not enough",
-    "track_end": false
-   },
    "abc:https://www.abc.net.au/news/2026-11-29/warrnambool-teenager-drowning-loddon-river-bridgewater/107439888": {
     "colour": 2001125,
     "emoji": "📰",
@@ -427,24 +409,6 @@
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1795899710": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-28T23:26:53.130935+00:00",
-    "history": [
-     "Hazard news · 29 Nov 10:26"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1795899710",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-    "track_end": false
-   },
    "Al Jazeera:https://www.aljazeera.com/?t=1795911454": {
     "colour": 2001125,
     "emoji": "📰",
@@ -1069,9 +1033,9 @@
    "concurrent:australia": {
     "colour": 9315498,
     "emoji": "🧭",
-    "first_seen": "2026-11-29T08:38:05.916469+00:00",
+    "first_seen": "2026-11-29T08:53:06.029521+00:00",
     "history": [
-     "3 jurisdictions · 29 Nov 19:38"
+     "3 jurisdictions · 29 Nov 19:53"
     ],
     "key": "concurrent:australia",
     "lat": null,
@@ -1087,9 +1051,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T08:38:05.916469+00:00",
+    "first_seen": "2026-11-29T08:53:06.029521+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 19:38"
+     "Australia + overseas · 29 Nov 19:53"
     ],
     "key": "concurrent:global",
     "lat": null,
