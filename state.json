@@ -383,7 +383,8 @@
   "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
   "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
   "https://www.abc.net.au/news/2026-11-29/warrnambool-teenager-drowning-loddon-river-bridgewater/107439888",
-  "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss"
  ],
  "sources": {
   "ABC News": {
@@ -411,6 +412,24 @@
   "Al Jazeera": {},
   "BBC Asia": {},
   "BBC World": {
+   "BBC World:https://www.bbc.co.uk/news/articles/cr8684v6p73wo#0": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-11-29T14:23:36.885576+00:00",
+    "history": [
+     "Hazard news · 30 Nov 01:23"
+    ],
+    "key": "BBC World:https://www.bbc.co.uk/news/articles/cr8684v6p73wo#0",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+    "track_end": false
+   },
    "BBC World:https://www.bbc.co.uk/news/videos/ckvg20y511p4o#2": {
     "colour": 2001125,
     "emoji": "📰",
@@ -959,9 +978,9 @@
    "concurrent:australia": {
     "colour": 9315498,
     "emoji": "🧭",
-    "first_seen": "2026-11-29T14:08:37.230224+00:00",
+    "first_seen": "2026-11-29T14:23:36.885576+00:00",
     "history": [
-     "3 jurisdictions · 30 Nov 01:08"
+     "3 jurisdictions · 30 Nov 01:23"
     ],
     "key": "concurrent:australia",
     "lat": null,
@@ -977,9 +996,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T14:08:37.230224+00:00",
+    "first_seen": "2026-11-29T14:23:36.885576+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 01:08"
+     "Australia + overseas · 30 Nov 01:23"
     ],
     "key": "concurrent:global",
     "lat": null,
