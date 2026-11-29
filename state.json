@@ -409,24 +409,6 @@
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1795911454": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-29T00:57:21.713753+00:00",
-    "history": [
-     "Hazard news · 29 Nov 11:57"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1795911454",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-    "track_end": false
-   },
    "Al Jazeera:https://www.aljazeera.com/?t=1795912004": {
     "colour": 2001125,
     "emoji": "📰",
@@ -1033,9 +1015,9 @@
    "concurrent:australia": {
     "colour": 9315498,
     "emoji": "🧭",
-    "first_seen": "2026-11-29T09:38:05.746380+00:00",
+    "first_seen": "2026-11-29T09:53:05.719806+00:00",
     "history": [
-     "3 jurisdictions · 29 Nov 20:38"
+     "3 jurisdictions · 29 Nov 20:53"
     ],
     "key": "concurrent:australia",
     "lat": null,
@@ -1051,9 +1033,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T09:38:05.746380+00:00",
+    "first_seen": "2026-11-29T09:53:05.719806+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 20:38"
+     "Australia + overseas · 29 Nov 20:53"
     ],
     "key": "concurrent:global",
     "lat": null,
