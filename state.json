@@ -59,7 +59,7 @@
    "warned": false
   },
   "Canada fires": {
-   "failing_since": "2026-11-29T09:08:05.478312+00:00",
+   "failing_since": null,
    "warned": false
   },
   "Fire danger (NSW)": {
@@ -1033,9 +1033,9 @@
    "concurrent:australia": {
     "colour": 9315498,
     "emoji": "🧭",
-    "first_seen": "2026-11-29T09:08:05.478312+00:00",
+    "first_seen": "2026-11-29T09:23:06.062516+00:00",
     "history": [
-     "3 jurisdictions · 29 Nov 20:08"
+     "3 jurisdictions · 29 Nov 20:23"
     ],
     "key": "concurrent:australia",
     "lat": null,
@@ -1051,9 +1051,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T09:08:05.478312+00:00",
+    "first_seen": "2026-11-29T09:23:06.062516+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 20:08"
+     "Australia + overseas · 29 Nov 20:23"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1078,10 +1078,10 @@
      "Green · 25 Nov 18:48"
     ],
     "key": "gdacs:FL:1104216",
-    "lat": -28.6592237,
+    "lat": -18.6041453,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
-    "lon": -56.0044295,
+    "lon": -46.5096698,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1266,6 +1266,24 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Slovenia",
+    "track_end": true
+   },
+   "gdacs:FL:1104305": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-11-29T09:23:06.062516+00:00",
+    "history": [
+     "Green · 29 Nov 20:23"
+    ],
+    "key": "gdacs:FL:1104305",
+    "lat": -30.7054363,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
+    "lon": -69.1988222,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Argentina",
     "track_end": true
    }
   },
