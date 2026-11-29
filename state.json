@@ -980,9 +980,9 @@
    "concurrent:australia": {
     "colour": 9315498,
     "emoji": "🧭",
-    "first_seen": "2026-11-29T19:39:06.133539+00:00",
+    "first_seen": "2026-11-29T19:54:05.477429+00:00",
     "history": [
-     "3 jurisdictions · 30 Nov 06:39"
+     "3 jurisdictions · 30 Nov 06:54"
     ],
     "key": "concurrent:australia",
     "lat": null,
@@ -998,9 +998,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T19:39:06.133539+00:00",
+    "first_seen": "2026-11-29T19:54:05.477429+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 06:39"
+     "Australia + overseas · 30 Nov 06:54"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1533,14 +1533,14 @@
     "title": "Watch and Act: Watch & Act",
     "track_end": true
    },
-   "VicEmergency:43820": {
+   "VicEmergency:43821": {
     "colour": 16361509,
     "emoji": "🔥",
-    "first_seen": "2026-11-29T19:24:05.910761+00:00",
+    "first_seen": "2026-11-29T19:54:05.477429+00:00",
     "history": [
-     "Watch and Act · 30 Nov 06:24"
+     "Watch and Act · 30 Nov 06:54"
     ],
-    "key": "VicEmergency:43820",
+    "key": "VicEmergency:43821",
     "lat": -36.77250000000001,
     "level": "Watch and Act",
     "link": "",
