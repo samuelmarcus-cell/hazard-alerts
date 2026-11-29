@@ -977,9 +977,9 @@
    "concurrent:australia": {
     "colour": 9315498,
     "emoji": "🧭",
-    "first_seen": "2026-11-29T10:53:06.120575+00:00",
+    "first_seen": "2026-11-29T11:08:06.157503+00:00",
     "history": [
-     "3 jurisdictions · 29 Nov 21:53"
+     "3 jurisdictions · 29 Nov 22:08"
     ],
     "key": "concurrent:australia",
     "lat": null,
@@ -995,9 +995,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T10:53:06.120575+00:00",
+    "first_seen": "2026-11-29T11:08:06.157503+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 21:53"
+     "Australia + overseas · 29 Nov 22:08"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1248,24 +1248,6 @@
     "notify": false,
     "rank": 0,
     "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-    "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-28T15:41:20.536273+00:00",
-    "history": [
-     "Hazard news · 29 Nov 02:41"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region": {
