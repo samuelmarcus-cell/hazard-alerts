@@ -59,7 +59,7 @@
    "warned": false
   },
   "Canada fires": {
-   "failing_since": null,
+   "failing_since": "2026-11-29T09:08:05.478312+00:00",
    "warned": false
   },
   "Fire danger (NSW)": {
@@ -1033,9 +1033,9 @@
    "concurrent:australia": {
     "colour": 9315498,
     "emoji": "🧭",
-    "first_seen": "2026-11-29T08:53:06.029521+00:00",
+    "first_seen": "2026-11-29T09:08:05.478312+00:00",
     "history": [
-     "3 jurisdictions · 29 Nov 19:53"
+     "3 jurisdictions · 29 Nov 20:08"
     ],
     "key": "concurrent:australia",
     "lat": null,
@@ -1051,9 +1051,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T08:53:06.029521+00:00",
+    "first_seen": "2026-11-29T09:08:05.478312+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 19:53"
+     "Australia + overseas · 29 Nov 20:08"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1078,10 +1078,10 @@
      "Green · 25 Nov 18:48"
     ],
     "key": "gdacs:FL:1104216",
-    "lat": -19.5852564,
+    "lat": -28.6592237,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
-    "lon": -54.4794731,
+    "lon": -56.0044295,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1204,10 +1204,10 @@
      "Green · 28 Nov 19:55"
     ],
     "key": "gdacs:FL:1104290",
-    "lat": 40.739203,
+    "lat": 44.9169861,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "lon": -124.2180001,
+    "lon": -124.0174454,
     "news": false,
     "notify": false,
     "rank": 0,
