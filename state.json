@@ -544,21 +544,50 @@
   "BoM NT": {},
   "BoM QLD": {
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml": {
+    "attachment_id": null,
     "colour": 16088064,
+    "embed": {
+     "color": 16088064,
+     "fields": [
+      {
+       "inline": true,
+       "name": "Region",
+       "value": "QLD"
+      },
+      {
+       "inline": true,
+       "name": "Issued",
+       "value": "29/18:08 EST"
+      },
+      {
+       "inline": false,
+       "name": "History",
+       "value": "Warning · 29 Nov 12:27\nMajor warning · 29 Nov 19:23"
+      }
+     ],
+     "footer": {
+      "text": "Bureau of Meteorology"
+     },
+     "timestamp": "2026-11-29T08:23:19.378871+00:00",
+     "title": "🌊 Major Flood Warning for the Warrill Creek",
+     "url": "http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml"
+    },
     "emoji": "🌊",
     "first_seen": "2026-11-29T01:27:22.028570+00:00",
     "history": [
-     "Warning · 29 Nov 12:27"
+     "Warning · 29 Nov 12:27",
+     "Major warning · 29 Nov 19:23"
     ],
     "key": "bom:http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml",
     "lat": null,
-    "level": "Warning",
+    "level": "Major warning",
     "link": "http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml",
     "lon": null,
+    "message_id": "1576513881596108871",
     "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Moderate Flood Warning for the Warrill Creek",
+    "notify": true,
+    "rank": 1,
+    "title": "Major Flood Warning for the Warrill Creek",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml": {
@@ -1037,12 +1066,30 @@
    }
   },
   "Concurrent events": {
+   "concurrent:australia": {
+    "colour": 9315498,
+    "emoji": "🧭",
+    "first_seen": "2026-11-29T08:23:05.368740+00:00",
+    "history": [
+     "3 jurisdictions · 29 Nov 19:23"
+    ],
+    "key": "concurrent:australia",
+    "lat": null,
+    "level": "3 jurisdictions",
+    "link": "",
+    "lon": null,
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "Major events in 3 states and territories at once",
+    "track_end": true
+   },
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T08:08:05.819600+00:00",
+    "first_seen": "2026-11-29T08:23:05.368740+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 19:08"
+     "Australia + overseas · 29 Nov 19:23"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1067,10 +1114,10 @@
      "Green · 25 Nov 18:48"
     ],
     "key": "gdacs:FL:1104216",
-    "lat": -19.5687682,
+    "lat": -19.5852564,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
-    "lon": -40.1721991,
+    "lon": -54.4794731,
     "news": false,
     "notify": false,
     "rank": 0,
