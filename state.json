@@ -977,9 +977,9 @@
    "concurrent:australia": {
     "colour": 9315498,
     "emoji": "🧭",
-    "first_seen": "2026-11-29T12:53:37.069497+00:00",
+    "first_seen": "2026-11-29T13:08:36.645574+00:00",
     "history": [
-     "3 jurisdictions · 29 Nov 23:53"
+     "3 jurisdictions · 30 Nov 00:08"
     ],
     "key": "concurrent:australia",
     "lat": null,
@@ -995,9 +995,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T12:53:37.069497+00:00",
+    "first_seen": "2026-11-29T13:08:36.645574+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 23:53"
+     "Australia + overseas · 30 Nov 00:08"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1232,24 +1232,6 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-28T18:41:53.019022+00:00",
-    "history": [
-     "Hazard news · 29 Nov 05:41"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region": {
     "colour": 2001125,
     "emoji": "📰",
