@@ -386,10 +386,30 @@
   "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
-  "https://www.abc.net.au/news/2026-11-30/nepal-floods-lead-to-child-trafficking-fears/107431930"
+  "https://www.abc.net.au/news/2026-11-30/nepal-floods-lead-to-child-trafficking-fears/107431930",
+  "https://www.abc.net.au/news/2026-11-30/tas-flinders-island-fire-latest-volunteers/107440962"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-11-30/tas-flinders-island-fire-latest-volunteers/107440962": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-11-29T23:39:30.531372+00:00",
+    "history": [
+     "Hazard news · 30 Nov 10:39"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-11-30/tas-flinders-island-fire-latest-volunteers/107440962",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-11-30/tas-flinders-island-fire-latest-volunteers/107440962",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Crews bring most of Flinders Island bushfire perimeter under control",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
@@ -914,9 +934,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T23:24:30.604461+00:00",
+    "first_seen": "2026-11-29T23:39:30.531372+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 10:24"
+     "Australia + overseas · 30 Nov 10:39"
     ],
     "key": "concurrent:global",
     "lat": null,
