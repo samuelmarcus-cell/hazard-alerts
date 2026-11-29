@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1576118079773999125",
-  "map_hash": "62512642fa9d",
+  "attachment_id": "1576462139424505896",
+  "map_hash": "a0205dfa2ec8",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -993,9 +993,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-29T04:42:21.776007+00:00",
+    "first_seen": "2026-11-29T04:57:21.951589+00:00",
     "history": [
-     "Australia + overseas · 29 Nov 15:42"
+     "Australia + overseas · 29 Nov 15:57"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1400,24 +1400,6 @@
     "rank": 0,
     "title": "Watch and Act: Flood Watch and Act - Deloraine to Strathbridge - Monitor conditions as they are changing",
     "track_end": true
-   },
-   "TasALERT:Flood|Kimberley, Merseylea, Native Plains, Latrobe and Surrounds": {
-    "colour": 16361509,
-    "emoji": "⚠️",
-    "first_seen": "2026-11-28T11:10:49.521123+00:00",
-    "history": [
-     "Watch and Act · 28 Nov 22:10"
-    ],
-    "key": "TasALERT:Flood|Kimberley, Merseylea, Native Plains, Latrobe and Surrounds",
-    "lat": -41.29628,
-    "level": "Watch and Act",
-    "link": "https://alert.tas.gov.au/?id=f253111b-c853-4664-b7c2-99c836848dbf",
-    "lon": 146.4355,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Flood Watch and Act - Mersey River – Kimberley to Latrobe - Monitor conditions as they are changing",
-    "track_end": true
    }
   },
   "US fires": {
@@ -1474,42 +1456,6 @@
    }
   },
   "VicEmergency": {
-   "VicEmergency:43773": {
-    "attachment_id": "1576356290609811566",
-    "colour": 13840175,
-    "embed": {
-     "color": 13840175,
-     "description": "VicEmergency: Emergency Warning current.",
-     "fields": [
-      {
-       "inline": false,
-       "name": "Map",
-       "value": "[Open map](https://www.openstreetmap.org/?mlat=-38.3451&mlon=144.9377#map=8/-38.3451/144.9377)"
-      }
-     ],
-     "footer": {
-      "text": "VicEmergency"
-     },
-     "timestamp": "2026-11-28T21:57:06.390717+00:00",
-     "title": "🔥 EMERGENCY WARNING: Emergency Warning"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-11-28T21:56:52.972880+00:00",
-    "history": [
-     "Emergency Warning · 29 Nov 08:56"
-    ],
-    "key": "VicEmergency:43773",
-    "lat": -38.345064016320535,
-    "level": "Emergency Warning",
-    "link": "",
-    "lon": 144.93771799408768,
-    "message_id": "1576356290828177610",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "EMERGENCY WARNING: Emergency Warning",
-    "track_end": true
-   },
    "VicEmergency:43776": {
     "colour": 16361509,
     "emoji": "🔥",
@@ -1562,6 +1508,42 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: Watch & Act",
+    "track_end": true
+   },
+   "VicEmergency:43805": {
+    "attachment_id": "1576462122370465932",
+    "colour": 13840175,
+    "embed": {
+     "color": 13840175,
+     "description": "VicEmergency: Emergency Warning current.",
+     "fields": [
+      {
+       "inline": false,
+       "name": "Map",
+       "value": "[Open map](https://www.openstreetmap.org/?mlat=-38.3450&mlon=144.9373#map=8/-38.3450/144.9373)"
+      }
+     ],
+     "footer": {
+      "text": "VicEmergency"
+     },
+     "timestamp": "2026-11-29T04:57:38.643564+00:00",
+     "title": "🔥 EMERGENCY WARNING: Emergency Warning"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-11-29T04:57:21.951589+00:00",
+    "history": [
+     "Emergency Warning · 29 Nov 15:57"
+    ],
+    "key": "VicEmergency:43805",
+    "lat": -38.34501468727378,
+    "level": "Emergency Warning",
+    "link": "",
+    "lon": 144.93730976187084,
+    "message_id": "1576462122219475217",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "EMERGENCY WARNING: Emergency Warning",
     "track_end": true
    }
   },
