@@ -897,9 +897,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T07:09:58.898973+00:00",
+    "first_seen": "2026-11-30T07:24:58.762403+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 18:09"
+     "Australia + overseas · 30 Nov 18:24"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1166,6 +1166,24 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Vietnam",
+    "track_end": true
+   },
+   "gdacs:FL:1104307": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-11-30T07:24:58.762403+00:00",
+    "history": [
+     "Green · 30 Nov 18:24"
+    ],
+    "key": "gdacs:FL:1104307",
+    "lat": 32.8392065,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104307",
+    "lon": 13.1530745,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Libya",
     "track_end": true
    }
   },
