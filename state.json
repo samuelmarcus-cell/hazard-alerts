@@ -885,9 +885,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T15:56:12.416636+00:00",
+    "first_seen": "2026-11-30T16:11:12.300242+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 02:56"
+     "Australia + overseas · 1 Dec 03:11"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1192,24 +1192,6 @@
     "notify": false,
     "rank": 0,
     "title": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
-    "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-30T14:25:33.572360+00:00",
-    "history": [
-     "Hazard news · 1 Dec 01:25"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Magnitude 7.4 earthquake in Bering Sea prompts tsunami warning in Alaska",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance": {
