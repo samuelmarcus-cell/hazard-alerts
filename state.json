@@ -897,9 +897,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T05:24:59.258550+00:00",
+    "first_seen": "2026-11-30T05:39:58.644288+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 16:24"
+     "Australia + overseas · 30 Nov 16:39"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1434,14 +1434,14 @@
    }
   },
   "WA DFES": {
-   "WA DFES:Extreme Heat|Severe to extreme heatwave conditions are forecast in this warning area,\ncommencing Saturday and may last until Tuesday 1 December.": {
+   "WA DFES:Extreme Heat|Severe to Extreme heatwave conditions are impacting this warning area and may\nlast until Tuesday 1 December.\n\nPeople travelling in this area, including the Great Northern Highway should be\nprepared for extreme heat.": {
     "colour": 16361509,
     "emoji": "⚠️",
-    "first_seen": "2026-11-29T07:08:06.057663+00:00",
+    "first_seen": "2026-11-30T05:39:58.644288+00:00",
     "history": [
-     "Watch and Act · 29 Nov 18:08"
+     "Watch and Act · 30 Nov 16:39"
     ],
-    "key": "WA DFES:Extreme Heat|Severe to extreme heatwave conditions are forecast in this warning area,\ncommencing Saturday and may last until Tuesday 1 December.",
+    "key": "WA DFES:Extreme Heat|Severe to Extreme heatwave conditions are impacting this warning area and may\nlast until Tuesday 1 December.\n\nPeople travelling in this area, including the Great Northern Highway should be\nprepared for extreme heat.",
     "lat": -18.246278779727746,
     "level": "Watch and Act",
     "link": "https://emergency.wa.gov.au/warnings/6b0b8ce69f1d8b8ebcf566a8",
@@ -1449,7 +1449,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Watch and Act: Heatwave Watch and Act MONITOR CONDITIONS - DAMPIER PENINSULA TO WALLAL, INCLUDING BIDYADANGA, BROOME AND DERBY",
+    "title": "Watch and Act: Heatwave Watch and Act PROTECT YOURSELF AGAINST THE IMPACTS OF EXTREME HEAT - DAMPIER PENINSULA TO WALLAL, INCLUDING BIDYADANGA, BROOME AND DERBY",
     "track_end": true
    }
   }

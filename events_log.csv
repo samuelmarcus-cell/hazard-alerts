@@ -1674,3 +1674,11 @@ commencing Saturday and may last until Tuesday 1 December.",Watch and Act,"Watch
 2026-11-30T05:09:59Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-30T05:24:59Z,new,TasALERT,TasALERT:Bushfire|Wingaroo Natural Reserve,Watch and Act,Watch and Act: Bushfire Watch and Act - Wingaroo and surrounds - Monitor conditions as they are changing,-39.87305,148.0494,https://alert.tas.gov.au/?id=3c4f2996-2e87-4b6a-9068-e58e14b9ef6f,no
 2026-11-30T05:24:59Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-30T05:39:58Z,new,WA DFES,"WA DFES:Extreme Heat|Severe to Extreme heatwave conditions are impacting this warning area and may
+last until Tuesday 1 December.
+
+People travelling in this area, including the Great Northern Highway should be
+prepared for extreme heat.",Watch and Act,"Watch and Act: Heatwave Watch and Act PROTECT YOURSELF AGAINST THE IMPACTS OF EXTREME HEAT - DAMPIER PENINSULA TO WALLAL, INCLUDING BIDYADANGA, BROOME AND DERBY",-18.246278779727746,122.41679309983951,https://emergency.wa.gov.au/warnings/6b0b8ce69f1d8b8ebcf566a8,no
+2026-11-30T05:39:58Z,ended,WA DFES,"WA DFES:Extreme Heat|Severe to extreme heatwave conditions are forecast in this warning area,
+commencing Saturday and may last until Tuesday 1 December.",Watch and Act,"Watch and Act: Heatwave Watch and Act MONITOR CONDITIONS - DAMPIER PENINSULA TO WALLAL, INCLUDING BIDYADANGA, BROOME AND DERBY",-18.246278779727746,122.41679309983951,https://emergency.wa.gov.au/warnings/6b0b8ce69f1d8b8ebcf566a8,no
+2026-11-30T05:39:58Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
