@@ -926,9 +926,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T22:56:41.668590+00:00",
+    "first_seen": "2026-11-30T23:11:41.834458+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 09:56"
+     "Australia + overseas · 1 Dec 10:11"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -999,24 +999,6 @@
     "title": "Flood — Italy",
     "track_end": true
    },
-   "gdacs:FL:1104239": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-30T07:09:58.898973+00:00",
-    "history": [
-     "Green · 30 Nov 18:09"
-    ],
-    "key": "gdacs:FL:1104239",
-    "lat": 5.5215002,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104239",
-    "lon": 115.8422295,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Malaysia",
-    "track_end": true
-   },
    "gdacs:FL:1104253": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -1053,24 +1035,6 @@
     "title": "Flood — Peru",
     "track_end": true
    },
-   "gdacs:FL:1104270": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-26T11:51:18.614472+00:00",
-    "history": [
-     "Green · 26 Nov 22:51"
-    ],
-    "key": "gdacs:FL:1104270",
-    "lat": 43.1202573,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104270",
-    "lon": 6.1301614,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — France",
-    "track_end": true
-   },
    "gdacs:FL:1104285": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -1087,24 +1051,6 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Croatia",
-    "track_end": true
-   },
-   "gdacs:FL:1104286": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-28T13:26:21.306877+00:00",
-    "history": [
-     "Green · 29 Nov 00:26"
-    ],
-    "key": "gdacs:FL:1104286",
-    "lat": -26.004472,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104286",
-    "lon": 28.0042447,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — South Africa",
     "track_end": true
    },
    "gdacs:FL:1104290": {
@@ -1479,36 +1425,36 @@
     "title": "Watch and Act: Watch & Act",
     "track_end": true
    },
-   "VicEmergency:43850": {
+   "VicEmergency:43852": {
     "colour": 16361509,
     "emoji": "🔥",
-    "first_seen": "2026-11-30T10:40:33.840801+00:00",
+    "first_seen": "2026-11-30T23:11:41.834458+00:00",
     "history": [
-     "Watch and Act · 30 Nov 21:40"
+     "Watch and Act · 1 Dec 10:11"
     ],
-    "key": "VicEmergency:43850",
-    "lat": -36.06,
+    "key": "VicEmergency:43852",
+    "lat": -36.77250000000001,
     "level": "Watch and Act",
     "link": "",
-    "lon": 143.54500000000002,
+    "lon": 143.45375,
     "news": false,
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: Watch & Act",
     "track_end": true
    },
-   "VicEmergency:43851": {
+   "VicEmergency:43854": {
     "colour": 16361509,
     "emoji": "🔥",
-    "first_seen": "2026-11-30T10:25:33.549714+00:00",
+    "first_seen": "2026-11-30T23:11:41.834458+00:00",
     "history": [
-     "Watch and Act · 30 Nov 21:25"
+     "Watch and Act · 1 Dec 10:11"
     ],
-    "key": "VicEmergency:43851",
-    "lat": -36.77250000000001,
+    "key": "VicEmergency:43854",
+    "lat": -36.06,
     "level": "Watch and Act",
     "link": "",
-    "lon": 143.45375,
+    "lon": 143.54500000000002,
     "news": false,
     "notify": false,
     "rank": 0,
