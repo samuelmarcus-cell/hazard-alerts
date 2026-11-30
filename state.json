@@ -393,7 +393,8 @@
   "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap",
   "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-  "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea"
+  "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
+  "https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance"
  ],
  "sources": {
   "ABC News": {},
@@ -902,9 +903,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T14:56:11.799605+00:00",
+    "first_seen": "2026-11-30T15:11:11.710275+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 01:56"
+     "Australia + overseas · 1 Dec 02:11"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1227,6 +1228,24 @@
     "notify": false,
     "rank": 0,
     "title": "Magnitude 7.4 earthquake in Bering Sea prompts tsunami warning in Alaska",
+    "track_end": false
+   },
+   "Guardian World:https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-11-30T15:11:11.710275+00:00",
+    "history": [
+     "Hazard news · 1 Dec 02:11"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "New California commissioner has bold plan for state-run wildfire insurance",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region": {
