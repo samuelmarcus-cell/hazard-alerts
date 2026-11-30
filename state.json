@@ -544,6 +544,24 @@
    }
   },
   "BoM WA": {
+   "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
+    "colour": 16088064,
+    "emoji": "🔥",
+    "first_seen": "2026-11-30T07:54:58.623658+00:00",
+    "history": [
+     "Warning · 30 Nov 18:54"
+    ],
+    "key": "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/wa/warnings/fire.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Fire Weather Warning for Mortlock fire weather district",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/wa/warnings/fire2.shtml": {
     "colour": 16088064,
     "emoji": "🔥",
@@ -897,9 +915,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T07:39:58.530073+00:00",
+    "first_seen": "2026-11-30T07:54:58.623658+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 18:39"
+     "Australia + overseas · 30 Nov 18:54"
     ],
     "key": "concurrent:global",
     "lat": null,
