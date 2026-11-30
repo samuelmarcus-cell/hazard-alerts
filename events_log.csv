@@ -1633,3 +1633,5 @@ commencing Saturday and may last until Tuesday 1 December.",Watch and Act,"Watch
 2026-11-30T00:09:30Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-30T00:24:30Z,ended,BoM TAS,bom:https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20609.html,Warning,Moderate Flood Warning for the Meander River,,,https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20609.html,no
 2026-11-30T00:24:30Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-30T00:39:30Z,ended,TasALERT,"TasALERT:Flood|Deloraine, Exton, Westbury, Selbourne and surrounding low-lying areas",Watch and Act,Watch and Act: Flood Watch and Act - Deloraine to Strathbridge - Monitor conditions as they are changing,-41.49887,146.83818,https://alert.tas.gov.au/?id=f2773243-b4c5-41a9-85bc-33457a877824,no
+2026-11-30T00:39:30Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
