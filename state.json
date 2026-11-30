@@ -403,24 +403,6 @@
   "Al Jazeera": {},
   "BBC Asia": {},
   "BBC World": {
-   "BBC World:https://www.bbc.co.uk/news/articles/cq39g7dxl293o#1": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-30T10:25:33.549714+00:00",
-    "history": [
-     "Hazard news · 30 Nov 21:25"
-    ],
-    "key": "BBC World:https://www.bbc.co.uk/news/articles/cq39g7dxl293o#1",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Powerful Alaska earthquake prompts brief tsunami warning",
-    "track_end": false
-   },
    "BBC World:https://www.bbc.co.uk/news/articles/cwp835zjx5d8o#0": {
     "colour": 2001125,
     "emoji": "📰",
@@ -903,9 +885,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T15:41:12.405124+00:00",
+    "first_seen": "2026-11-30T15:56:12.416636+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 02:41"
+     "Australia + overseas · 1 Dec 02:56"
     ],
     "key": "concurrent:global",
     "lat": null,
