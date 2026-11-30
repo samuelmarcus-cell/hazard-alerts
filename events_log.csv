@@ -1731,3 +1731,6 @@ commencing Saturday and may last until Tuesday 1 December.",Watch and Act,"Watch
 2026-11-30T13:40:34Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-30T13:55:33Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-11-30T14:10:33Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-11-30T14:25:33Z,ended,BoM WA,bom:http://reg.bom.gov.au/wa/warnings/fire2.shtml,Warning,Fire Weather Warning for Watheroo and Swan Inland North fire weather districts,,,http://reg.bom.gov.au/wa/warnings/fire2.shtml,no
+2026-11-30T14:25:33Z,new,Guardian World,Guardian World:https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea,Hazard news,Magnitude 7.4 earthquake in Bering Sea prompts tsunami warning in Alaska,,,https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea,no
+2026-11-30T14:25:33Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
