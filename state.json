@@ -390,26 +390,7 @@
   "https://www.abc.net.au/news/2026-11-30/tas-flinders-island-fire-latest-volunteers/107440962"
  ],
  "sources": {
-  "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-11-30/tas-flinders-island-fire-latest-volunteers/107440962": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-29T23:39:30.531372+00:00",
-    "history": [
-     "Hazard news · 30 Nov 10:39"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-11-30/tas-flinders-island-fire-latest-volunteers/107440962",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-11-30/tas-flinders-island-fire-latest-volunteers/107440962",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Crews bring most of Flinders Island bushfire perimeter under control",
-    "track_end": false
-   }
-  },
+  "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
@@ -915,9 +896,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T01:54:31.055030+00:00",
+    "first_seen": "2026-11-30T02:09:30.327219+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 12:54"
+     "Australia + overseas · 30 Nov 13:09"
     ],
     "key": "concurrent:global",
     "lat": null,
