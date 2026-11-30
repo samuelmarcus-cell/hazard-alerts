@@ -896,9 +896,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T02:24:30.689753+00:00",
+    "first_seen": "2026-11-30T02:39:30.516553+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 13:24"
+     "Australia + overseas · 30 Nov 13:39"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1305,42 +1305,6 @@
    }
   },
   "VicEmergency": {
-   "VicEmergency:43776": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-11-29T02:27:22.212039+00:00",
-    "history": [
-     "Watch and Act · 29 Nov 13:27"
-    ],
-    "key": "VicEmergency:43776",
-    "lat": -37.1125,
-    "level": "Watch and Act",
-    "link": "",
-    "lon": 143.87625000000003,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch & Act",
-    "track_end": true
-   },
-   "VicEmergency:43785": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-11-29T02:27:22.212039+00:00",
-    "history": [
-     "Watch and Act · 29 Nov 13:27"
-    ],
-    "key": "VicEmergency:43785",
-    "lat": -36.6275,
-    "level": "Watch and Act",
-    "link": "",
-    "lon": 143.87874999999997,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch & Act",
-    "track_end": true
-   },
    "VicEmergency:43822": {
     "attachment_id": "1576714198178726118",
     "colour": 13840175,
@@ -1411,6 +1375,24 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: Watch & Act",
+    "track_end": true
+   },
+   "VicEmergency:43839": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-11-30T02:39:30.516553+00:00",
+    "history": [
+     "Watch and Act · 30 Nov 13:39"
+    ],
+    "key": "VicEmergency:43839",
+    "lat": -37.1125,
+    "level": "Watch and Act",
+    "link": "",
+    "lon": 143.87625000000003,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Advice",
     "track_end": true
    }
   },
