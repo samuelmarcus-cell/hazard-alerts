@@ -493,26 +493,7 @@
    }
   },
   "BoM SA": {},
-  "BoM TAS": {
-   "bom:https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20609.html": {
-    "colour": 16088064,
-    "emoji": "🌊",
-    "first_seen": "2026-11-28T16:56:21.071461+00:00",
-    "history": [
-     "Warning · 29 Nov 03:56"
-    ],
-    "key": "bom:https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20609.html",
-    "lat": null,
-    "level": "Warning",
-    "link": "https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDT20609.html",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Moderate Flood Warning for the Meander River",
-    "track_end": true
-   }
-  },
+  "BoM TAS": {},
   "BoM VIC": {
    "bom:http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml": {
     "attachment_id": null,
@@ -934,9 +915,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T00:09:30.363684+00:00",
+    "first_seen": "2026-11-30T00:24:30.745269+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 11:09"
+     "Australia + overseas · 30 Nov 11:24"
     ],
     "key": "concurrent:global",
     "lat": null,
