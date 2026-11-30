@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1576462139424505896",
-  "map_hash": "a0205dfa2ec8",
+  "attachment_id": "1577111229988864100",
+  "map_hash": "82e10963ad43",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -604,104 +604,6 @@
     "title": "Large wildfire — British Columbia, Canada",
     "track_end": true
    },
-   "ca:2026_NT_FS016-26": {
-    "emoji": "🔥",
-    "first_seen": "2026-10-19T04:25:52.402037+00:00",
-    "history": [
-     "50,000+ ha · 19 Oct 15:25"
-    ],
-    "key": "ca:2026_NT_FS016-26",
-    "lat": 61.77583,
-    "level": "50,000+ ha",
-    "link": "https://cwfis.cfs.nrcan.gc.ca/en/interactive-map",
-    "lon": -121.4275,
-    "rank": 1,
-    "title": "Large wildfire — Northwest Territories, Canada",
-    "track_end": true
-   },
-   "ca:2026_ON_DRY_FIRE_034": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-10-19T04:42:07.759122+00:00",
-    "history": [
-     "10,000+ ha · 19 Oct 15:42"
-    ],
-    "key": "ca:2026_ON_DRY_FIRE_034",
-    "lat": 49.9828,
-    "level": "10,000+ ha",
-    "link": "https://cwfis.cfs.nrcan.gc.ca/en/interactive-map",
-    "lon": -90.1717,
-    "notify": false,
-    "rank": 0,
-    "title": "Large wildfire — Ontario, Canada",
-    "track_end": true
-   },
-   "ca:2026_ON_DRY_FIRE_035": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-10-19T04:42:07.759122+00:00",
-    "history": [
-     "10,000+ ha · 19 Oct 15:42"
-    ],
-    "key": "ca:2026_ON_DRY_FIRE_035",
-    "lat": 49.6301,
-    "level": "10,000+ ha",
-    "link": "https://cwfis.cfs.nrcan.gc.ca/en/interactive-map",
-    "lon": -90.098,
-    "notify": false,
-    "rank": 0,
-    "title": "Large wildfire — Ontario, Canada",
-    "track_end": true
-   },
-   "ca:2026_ON_FOR_FIRE_013": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-10-19T04:42:07.759122+00:00",
-    "history": [
-     "10,000+ ha · 19 Oct 15:42"
-    ],
-    "key": "ca:2026_ON_FOR_FIRE_013",
-    "lat": 48.2768,
-    "level": "10,000+ ha",
-    "link": "https://cwfis.cfs.nrcan.gc.ca/en/interactive-map",
-    "lon": -91.3078,
-    "notify": false,
-    "rank": 0,
-    "title": "Large wildfire — Ontario, Canada",
-    "track_end": true
-   },
-   "ca:2026_ON_FOR_FIRE_014": {
-    "emoji": "🔥",
-    "first_seen": "2026-10-19T04:25:52.402037+00:00",
-    "history": [
-     "50,000+ ha · 19 Oct 15:25"
-    ],
-    "key": "ca:2026_ON_FOR_FIRE_014",
-    "lat": 48.8934,
-    "level": "50,000+ ha",
-    "link": "https://cwfis.cfs.nrcan.gc.ca/en/interactive-map",
-    "lon": -90.9869,
-    "rank": 1,
-    "title": "Large wildfire — Ontario, Canada",
-    "track_end": true
-   },
-   "ca:2026_ON_FOR_FIRE_015": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-10-19T04:42:07.759122+00:00",
-    "history": [
-     "10,000+ ha · 19 Oct 15:42"
-    ],
-    "key": "ca:2026_ON_FOR_FIRE_015",
-    "lat": 48.5429,
-    "level": "10,000+ ha",
-    "link": "https://cwfis.cfs.nrcan.gc.ca/en/interactive-map",
-    "lon": -91.4154,
-    "notify": false,
-    "rank": 0,
-    "title": "Large wildfire — Ontario, Canada",
-    "track_end": true
-   },
    "ca:2026_ON_THU_FIRE_036": {
     "emoji": "🔥",
     "first_seen": "2026-10-19T04:25:52.402037+00:00",
@@ -907,9 +809,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T23:41:42.306709+00:00",
+    "first_seen": "2026-11-30T23:56:41.360241+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 10:41"
+     "Australia + overseas · 1 Dec 10:56"
     ],
     "key": "concurrent:global",
     "lat": null,
