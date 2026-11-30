@@ -897,9 +897,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T05:39:58.644288+00:00",
+    "first_seen": "2026-11-30T05:54:58.866620+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 16:39"
+     "Australia + overseas · 30 Nov 16:54"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1219,7 +1219,7 @@
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "Watch and Act: Bushfire Watch and Act - Killiecrankie, Mt Killiecrankie Recreation Area, Mt Boyes, Carnacs Flat and Surrounds - Not safe to return",
+    "title": "Watch and Act: Bushfire Watch and Act - Killiecrankie, Mt Killiecrankie Recreation Area, Mt Boyes, Carnacs Flat and Surrounds - Monitor conditions as they are changing",
     "track_end": true
    },
    "TasALERT:Bushfire|Pine Scrub, Leeka & Mount Tanner and Surrounding Areas": {
