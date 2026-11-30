@@ -396,7 +396,8 @@
   "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
   "https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance",
   "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
-  "https://www.abc.net.au/news/2026-12-01/rain-latest-blow-vic-farmers-record-harvest-hopes/107442966"
+  "https://www.abc.net.au/news/2026-12-01/rain-latest-blow-vic-farmers-record-harvest-hopes/107442966",
+  "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -421,7 +422,26 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {},
+  "Al Jazeera": {
+   "Al Jazeera:https://www.aljazeera.com/?t=1796062660": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-11-30T19:56:12.415781+00:00",
+    "history": [
+     "Hazard news · 1 Dec 06:56"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796062660",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
+    "track_end": false
+   }
+  },
   "BBC Asia": {},
   "BBC World": {
    "BBC World:https://www.bbc.co.uk/news/articles/cwp835zjx5d8o#1": {
@@ -906,9 +926,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T19:41:12.274619+00:00",
+    "first_seen": "2026-11-30T19:56:12.415781+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 06:41"
+     "Australia + overseas · 1 Dec 06:56"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1197,24 +1217,6 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-30T10:40:33.840801+00:00",
-    "history": [
-     "Hazard news · 30 Nov 21:40"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work": {
     "colour": 2001125,
     "emoji": "📰",
