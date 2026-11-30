@@ -394,7 +394,8 @@
   "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap",
   "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
-  "https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance"
+  "https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance",
+  "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work"
  ],
  "sources": {
   "ABC News": {},
@@ -885,9 +886,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T18:11:11.661769+00:00",
+    "first_seen": "2026-11-30T18:26:11.588798+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 05:11"
+     "Australia + overseas · 1 Dec 05:26"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1192,6 +1193,24 @@
     "notify": false,
     "rank": 0,
     "title": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
+    "track_end": false
+   },
+   "Guardian World:https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-11-30T18:26:11.588798+00:00",
+    "history": [
+     "Hazard news · 1 Dec 05:26"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Los Angeles residents urged to work from home amid ‘life-threatening’ storm",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region": {
