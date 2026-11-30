@@ -919,9 +919,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T11:25:33.689743+00:00",
+    "first_seen": "2026-11-30T11:40:33.988333+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 22:25"
+     "Australia + overseas · 30 Nov 22:40"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1226,42 +1226,6 @@
     "notify": false,
     "rank": 0,
     "title": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
-    "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-30T08:24:58.581734+00:00",
-    "history": [
-     "Hazard news · 30 Nov 19:24"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Train delays and cancellations expected as heavy rain warnings issued across UK",
-    "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-29T16:08:36.632804+00:00",
-    "history": [
-     "Hazard news · 30 Nov 03:08"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region": {
