@@ -395,23 +395,43 @@
   "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
   "https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance",
-  "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work"
+  "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
+  "https://www.abc.net.au/news/2026-12-01/rain-latest-blow-vic-farmers-record-harvest-hopes/107442966"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-01/rain-latest-blow-vic-farmers-record-harvest-hopes/107442966": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-11-30T19:41:12.274619+00:00",
+    "history": [
+     "Hazard news · 1 Dec 06:41"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-01/rain-latest-blow-vic-farmers-record-harvest-hopes/107442966",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-01/rain-latest-blow-vic-farmers-record-harvest-hopes/107442966",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Rain the latest blow to Victorian farmers' record harvest hopes",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
   "BBC Asia": {},
   "BBC World": {
-   "BBC World:https://www.bbc.co.uk/news/articles/cwp835zjx5d8o#0": {
+   "BBC World:https://www.bbc.co.uk/news/articles/cwp835zjx5d8o#1": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-11-30T10:55:34.050219+00:00",
+    "first_seen": "2026-11-30T19:41:12.274619+00:00",
     "history": [
-     "Hazard news · 30 Nov 21:55"
+     "Hazard news · 1 Dec 06:41"
     ],
-    "key": "BBC World:https://www.bbc.co.uk/news/articles/cwp835zjx5d8o#0",
+    "key": "BBC World:https://www.bbc.co.uk/news/articles/cwp835zjx5d8o#1",
     "lat": null,
     "level": "Hazard news",
     "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
@@ -886,9 +906,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T19:26:12.142274+00:00",
+    "first_seen": "2026-11-30T19:41:12.274619+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 06:26"
+     "Australia + overseas · 1 Dec 06:41"
     ],
     "key": "concurrent:global",
     "lat": null,
