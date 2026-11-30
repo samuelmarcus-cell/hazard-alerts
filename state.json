@@ -897,9 +897,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-11-30T06:54:59.220799+00:00",
+    "first_seen": "2026-11-30T07:09:58.898973+00:00",
     "history": [
-     "Australia + overseas · 30 Nov 17:54"
+     "Australia + overseas · 30 Nov 18:09"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -916,6 +916,24 @@
   "Fire danger (NSW)": {},
   "Fire danger (VIC)": {},
   "GDACS": {
+   "gdacs:FL:1104167": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-11-30T07:09:58.898973+00:00",
+    "history": [
+     "Green · 30 Nov 18:09"
+    ],
+    "key": "gdacs:FL:1104167",
+    "lat": -1.5161582,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
+    "lon": -80.0818751,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Ecuador",
+    "track_end": true
+   },
    "gdacs:FL:1104216": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -952,6 +970,24 @@
     "title": "Flood — Italy",
     "track_end": true
    },
+   "gdacs:FL:1104239": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-11-30T07:09:58.898973+00:00",
+    "history": [
+     "Green · 30 Nov 18:09"
+    ],
+    "key": "gdacs:FL:1104239",
+    "lat": 5.5215002,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104239",
+    "lon": 115.8422295,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Malaysia",
+    "track_end": true
+   },
    "gdacs:FL:1104253": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -960,10 +996,10 @@
      "Green · 11 Nov 18:50"
     ],
     "key": "gdacs:FL:1104253",
-    "lat": 2.5367848,
+    "lat": -7.3558733,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "lon": 99.5920577,
+    "lon": 109.6600728,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -978,10 +1014,10 @@
      "Green · 27 Nov 20:08"
     ],
     "key": "gdacs:FL:1104259",
-    "lat": -3.5707875,
+    "lat": -5.0,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104259",
-    "lon": -80.4596454,
+    "lon": -78.0,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1112,6 +1148,24 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Argentina",
+    "track_end": true
+   },
+   "gdacs:FL:1104306": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-11-30T07:09:58.898973+00:00",
+    "history": [
+     "Green · 30 Nov 18:09"
+    ],
+    "key": "gdacs:FL:1104306",
+    "lat": 14.0201373,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104306",
+    "lon": 108.6354524,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Vietnam",
     "track_end": true
    }
   },
