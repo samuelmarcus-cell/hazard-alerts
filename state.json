@@ -397,7 +397,8 @@
   "https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance",
   "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
   "https://www.abc.net.au/news/2026-12-01/rain-latest-blow-vic-farmers-record-harvest-hopes/107442966",
-  "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
  ],
  "sources": {
   "ABC News": {},
@@ -425,6 +426,24 @@
   },
   "BBC Asia": {},
   "BBC World": {
+   "BBC World:https://www.bbc.co.uk/news/articles/cvze760e47ddo#1": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-01T02:57:13.787360+00:00",
+    "history": [
+     "Hazard news · 1 Dec 13:57"
+    ],
+    "key": "BBC World:https://www.bbc.co.uk/news/articles/cvze760e47ddo#1",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+    "track_end": false
+   },
    "BBC World:https://www.bbc.co.uk/news/articles/cwp835zjx5d8o#1": {
     "colour": 2001125,
     "emoji": "📰",
@@ -809,9 +828,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T02:42:13.788623+00:00",
+    "first_seen": "2026-12-01T02:57:13.787360+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 13:42"
+     "Australia + overseas · 1 Dec 13:57"
     ],
     "key": "concurrent:global",
     "lat": null,
