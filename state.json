@@ -837,9 +837,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T23:29:15.021088+00:00",
+    "first_seen": "2026-12-01T23:44:15.019000+00:00",
     "history": [
-     "Australia + overseas · 2 Dec 10:29"
+     "Australia + overseas · 2 Dec 10:44"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1165,7 +1165,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "One person presumed dead in Ventura county as storm causes flooding and prompts rescues throughout southern California – live",
+    "title": "Powerful storm pummels southern California with extreme rainfall and flooding; at least one person presumed dead – live",
     "track_end": false
    }
   },
