@@ -837,9 +837,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T23:14:15.085835+00:00",
+    "first_seen": "2026-12-01T23:29:15.021088+00:00",
     "history": [
-     "Australia + overseas · 2 Dec 10:14"
+     "Australia + overseas · 2 Dec 10:29"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1132,22 +1132,22 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused": {
+   "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-01T23:14:15.085835+00:00",
+    "first_seen": "2026-12-01T23:29:15.021088+00:00",
     "history": [
-     "Hazard news · 2 Dec 10:14"
+     "Hazard news · 2 Dec 10:29"
     ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused",
+    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
     "lat": null,
     "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused",
+    "link": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
     "lon": null,
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Storm battering Los Angeles threatens tens of thousands of unhoused people",
+    "title": "One person missing and many others rescued as powerful storm hits southern California",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates": {
