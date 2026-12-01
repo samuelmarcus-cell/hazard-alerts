@@ -506,6 +506,24 @@
   "BoM SA": {},
   "BoM TAS": {},
   "BoM VIC": {
+   "bom:http://reg.bom.gov.au/vic/warnings/fire.shtml": {
+    "colour": 16088064,
+    "emoji": "🔥",
+    "first_seen": "2026-12-01T05:27:14.332648+00:00",
+    "history": [
+     "Warning · 1 Dec 16:27"
+    ],
+    "key": "bom:http://reg.bom.gov.au/vic/warnings/fire.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/vic/warnings/fire.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Fire Weather Warning for Mallee fire weather district",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml": {
     "attachment_id": null,
     "colour": 16088064,
@@ -828,9 +846,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T05:12:13.953388+00:00",
+    "first_seen": "2026-12-01T05:27:14.332648+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 16:12"
+     "Australia + overseas · 1 Dec 16:27"
     ],
     "key": "concurrent:global",
     "lat": null,
