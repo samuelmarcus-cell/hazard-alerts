@@ -1851,3 +1851,8 @@ prepared for extreme heat.",Watch and Act,"Watch and Act: Heatwave Watch and Act
 2026-12-01T08:12:43Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-12-01T08:27:43Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-12-01T08:42:44Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-12-01T08:57:43Z,new,GDACS,gdacs:FL:1104308,Green,Flood — Lebanon,34.4459369,35.8672569,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104308,no
+2026-12-01T08:57:43Z,new,GDACS,gdacs:FL:1104309,Green,Flood — Australia,-38.3599791,144.9338501,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104309,no
+2026-12-01T08:57:43Z,new,GDACS,gdacs:FL:1104297,Green,Flood — Thailand,8.5311839,98.864936,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104297,no
+2026-12-01T08:57:43Z,new,Guardian World,Guardian World:https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates,Hazard news,UK annual house price growth stalls in November as higher living costs and mortgage rates bite – business live,,,https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates,no
+2026-12-01T08:57:43Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
