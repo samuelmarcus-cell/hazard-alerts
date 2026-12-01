@@ -411,24 +411,6 @@
   "Al Jazeera": {},
   "BBC Asia": {},
   "BBC World": {
-   "BBC World:https://www.bbc.co.uk/news/articles/cvze760e47ddo#1": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-01T16:13:11.482782+00:00",
-    "history": [
-     "Hazard news · 2 Dec 03:13"
-    ],
-    "key": "BBC World:https://www.bbc.co.uk/news/articles/cvze760e47ddo#1",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-    "track_end": false
-   },
    "BBC World:https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo#2": {
     "colour": 2001125,
     "emoji": "📰",
@@ -813,9 +795,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T16:28:12.032138+00:00",
+    "first_seen": "2026-12-01T16:43:11.624904+00:00",
     "history": [
-     "Australia + overseas · 2 Dec 03:28"
+     "Australia + overseas · 2 Dec 03:43"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1198,6 +1180,24 @@
    }
   },
   "Guardian World": {
+   "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-01T16:43:11.624904+00:00",
+    "history": [
+     "Hazard news · 2 Dec 03:43"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Powerful storm threatens ‘significant flooding’ across southern California",
+    "track_end": false
+   },
    "Guardian World:https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates": {
     "colour": 2001125,
     "emoji": "📰",
