@@ -592,6 +592,24 @@
    }
   },
   "BoM WA": {
+   "bom:http://reg.bom.gov.au/products/IDW21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-01T09:12:43.684774+00:00",
+    "history": [
+     "Warning · 1 Dec 20:12"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDW21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDW21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Gascoyne, Goldfields and South Interior districts.",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
     "colour": 16088064,
     "emoji": "🔥",
@@ -847,9 +865,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T08:57:43.495851+00:00",
+    "first_seen": "2026-12-01T09:12:43.684774+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 19:57"
+     "Australia + overseas · 1 Dec 20:12"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1194,24 +1212,6 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-01T08:57:43.495851+00:00",
-    "history": [
-     "Hazard news · 1 Dec 19:57"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "UK annual house price growth stalls in November as higher living costs and mortgage rates bite – business live",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region": {
     "colour": 2001125,
     "emoji": "📰",
