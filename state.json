@@ -831,9 +831,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T12:28:12.288314+00:00",
+    "first_seen": "2026-12-01T12:43:12.022154+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 23:28"
+     "Australia + overseas · 1 Dec 23:43"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1178,24 +1178,6 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/uk-news/2026/dec/01/wildfires-high-risk-third-england-critical-infrastructure-research": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-01T11:27:43.852004+00:00",
-    "history": [
-     "Hazard news · 1 Dec 22:27"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/uk-news/2026/dec/01/wildfires-high-risk-third-england-critical-infrastructure-research",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/01/wildfires-high-risk-third-england-critical-infrastructure-research",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Wildfires pose high risk to a third of England’s critical infrastructure, research shows",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california": {
     "colour": 2001125,
     "emoji": "📰",
