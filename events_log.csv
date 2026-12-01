@@ -1858,3 +1858,5 @@ prepared for extreme heat.",Watch and Act,"Watch and Act: Heatwave Watch and Act
 2026-12-01T08:57:43Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-12-01T09:12:43Z,new,BoM WA,bom:http://reg.bom.gov.au/products/IDW21033.shtml,Warning,"Severe Thunderstorm Warning for parts of Gascoyne, Goldfields and South Interior districts.",,,http://reg.bom.gov.au/products/IDW21033.shtml,no
 2026-12-01T09:12:43Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-12-01T09:27:44Z,ended,BoM QLD,bom:http://reg.bom.gov.au/products/IDQ21033.shtml,Warning,"Severe Thunderstorm Warning for parts of Northern Goldfields and Upper Flinders, Central Coast and Whitsundays, Central Highlands and Coalfields and Herbert and Lower Burdekin Forecast Districts.",,,http://reg.bom.gov.au/products/IDQ21033.shtml,no
+2026-12-01T09:27:44Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes

@@ -448,24 +448,6 @@
   "BoM NSW/ACT": {},
   "BoM NT": {},
   "BoM QLD": {
-   "bom:http://reg.bom.gov.au/products/IDQ21033.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-12-01T07:27:42.526473+00:00",
-    "history": [
-     "Warning · 1 Dec 18:27"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDQ21033.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Northern Goldfields and Upper Flinders, Central Coast and Whitsundays, Central Highlands and Coalfields and Herbert and Lower Burdekin Forecast Districts.",
-    "track_end": true
-   },
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml": {
     "colour": 16088064,
     "emoji": "🌊",
@@ -865,9 +847,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T09:12:43.684774+00:00",
+    "first_seen": "2026-12-01T09:27:44.024591+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 20:12"
+     "Australia + overseas · 1 Dec 20:27"
     ],
     "key": "concurrent:global",
     "lat": null,
