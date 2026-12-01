@@ -828,9 +828,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T04:57:13.644184+00:00",
+    "first_seen": "2026-12-01T05:12:13.953388+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 15:57"
+     "Australia + overseas · 1 Dec 16:12"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -845,7 +845,45 @@
    }
   },
   "Fire danger (NSW)": {},
-  "Fire danger (VIC)": {},
+  "Fire danger (VIC)": {
+   "fdr:VIC:2026-12-02": {
+    "attachment_id": null,
+    "colour": 16088064,
+    "embed": {
+     "color": 16088064,
+     "description": "1 district(s) forecast Extreme or higher.",
+     "fields": [
+      {
+       "inline": true,
+       "name": "Extreme",
+       "value": "Mallee"
+      }
+     ],
+     "footer": {
+      "text": "Fire danger (VIC)"
+     },
+     "timestamp": "2026-12-01T05:12:28.588140+00:00",
+     "title": "🔥 Extreme fire danger forecast — VIC, Wed 2 Dec",
+     "url": "https://emergency.vic.gov.au/respond/"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-12-01T05:12:13.953388+00:00",
+    "history": [
+     "Extreme · 1 Dec 16:12"
+    ],
+    "key": "fdr:VIC:2026-12-02",
+    "lat": null,
+    "level": "Extreme",
+    "link": "https://emergency.vic.gov.au/respond/",
+    "lon": null,
+    "message_id": "1577190628758917125",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "Extreme fire danger forecast — VIC, Wed 2 Dec",
+    "track_end": false
+   }
+  },
   "GDACS": {
    "gdacs:FL:1104167": {
     "colour": 4431943,
