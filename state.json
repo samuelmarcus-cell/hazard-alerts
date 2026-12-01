@@ -401,7 +401,8 @@
   "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
   "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
-  "https://www.theguardian.com/uk-news/2026/dec/01/wildfires-high-risk-third-england-critical-infrastructure-research"
+  "https://www.theguardian.com/uk-news/2026/dec/01/wildfires-high-risk-third-england-critical-infrastructure-research",
+  "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates"
  ],
  "sources": {
   "ABC News": {},
@@ -849,9 +850,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T13:28:11.860880+00:00",
+    "first_seen": "2026-12-01T13:43:12.046971+00:00",
     "history": [
-     "Australia + overseas · 2 Dec 00:28"
+     "Australia + overseas · 2 Dec 00:43"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1234,6 +1235,24 @@
    }
   },
   "Guardian World": {
+   "Guardian World:https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-01T13:43:12.046971+00:00",
+    "history": [
+     "Hazard news · 2 Dec 00:43"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "California weather: people urged to take storm ‘very seriously’ as dangerous flooding expected – live updates",
+    "track_end": false
+   },
    "Guardian World:https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region": {
     "colour": 2001125,
     "emoji": "📰",
