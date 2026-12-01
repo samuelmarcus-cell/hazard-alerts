@@ -1892,3 +1892,5 @@ prepared for extreme heat.",Watch and Act,"Watch and Act: Heatwave Watch and Act
 2026-12-01T15:13:11Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-12-01T15:28:12Z,ended,BoM WA,bom:http://reg.bom.gov.au/wa/warnings/fire.shtml,Warning,Fire Weather Warning for Mortlock fire weather district,,,http://reg.bom.gov.au/wa/warnings/fire.shtml,no
 2026-12-01T15:28:12Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-12-01T15:43:12Z,ended,BoM QLD,bom:http://reg.bom.gov.au/products/IDQ21033.shtml,Warning,Severe Thunderstorm Warning for parts of Central West Forecast District.,,,http://reg.bom.gov.au/products/IDQ21033.shtml,no
+2026-12-01T15:43:12Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
