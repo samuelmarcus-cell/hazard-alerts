@@ -795,9 +795,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T16:43:11.624904+00:00",
+    "first_seen": "2026-12-01T16:58:11.753305+00:00",
     "history": [
-     "Australia + overseas · 2 Dec 03:43"
+     "Australia + overseas · 2 Dec 03:58"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1213,7 +1213,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "California weather: people urged to take storm ‘very seriously’ as dangerous flooding expected – live updates",
+    "title": "California braces for ‘life-threatening’ flash flooding as storm pummels Los Angeles area – live updates",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region": {
