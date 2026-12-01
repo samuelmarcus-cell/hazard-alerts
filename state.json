@@ -828,9 +828,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T06:42:43.107407+00:00",
+    "first_seen": "2026-12-01T06:57:42.483716+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 17:42"
+     "Australia + overseas · 1 Dec 17:57"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -893,10 +893,10 @@
      "Green · 30 Nov 18:09"
     ],
     "key": "gdacs:FL:1104167",
-    "lat": -1.5161582,
+    "lat": -2.0493321,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
-    "lon": -80.0818751,
+    "lon": -78.6426693,
     "news": false,
     "notify": false,
     "rank": 0,
