@@ -411,14 +411,14 @@
   "Al Jazeera": {},
   "BBC Asia": {},
   "BBC World": {
-   "BBC World:https://www.bbc.co.uk/news/articles/cvze760e47ddo#0": {
+   "BBC World:https://www.bbc.co.uk/news/articles/cvze760e47ddo#1": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-01T06:27:13.765543+00:00",
+    "first_seen": "2026-12-01T16:13:11.482782+00:00",
     "history": [
-     "Hazard news · 1 Dec 17:27"
+     "Hazard news · 2 Dec 03:13"
     ],
-    "key": "BBC World:https://www.bbc.co.uk/news/articles/cvze760e47ddo#0",
+    "key": "BBC World:https://www.bbc.co.uk/news/articles/cvze760e47ddo#1",
     "lat": null,
     "level": "Hazard news",
     "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
@@ -813,9 +813,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T15:58:11.965308+00:00",
+    "first_seen": "2026-12-01T16:13:11.482782+00:00",
     "history": [
-     "Australia + overseas · 2 Dec 02:58"
+     "Australia + overseas · 2 Dec 03:13"
     ],
     "key": "concurrent:global",
     "lat": null,
