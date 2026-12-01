@@ -849,9 +849,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T12:58:11.997508+00:00",
+    "first_seen": "2026-12-01T13:13:11.659315+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 23:58"
+     "Australia + overseas · 2 Dec 00:13"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -865,7 +865,45 @@
     "track_end": true
    }
   },
-  "Fire danger (NSW)": {},
+  "Fire danger (NSW)": {
+   "fdr:NSW:2026-12-03": {
+    "attachment_id": null,
+    "colour": 16088064,
+    "embed": {
+     "color": 16088064,
+     "description": "1 district(s) forecast Extreme or higher.",
+     "fields": [
+      {
+       "inline": true,
+       "name": "Extreme",
+       "value": "Southern Riverina"
+      }
+     ],
+     "footer": {
+      "text": "Fire danger (NSW)"
+     },
+     "timestamp": "2026-12-01T13:13:27.181291+00:00",
+     "title": "🔥 Extreme fire danger forecast — NSW, Thu 3 Dec",
+     "url": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-12-01T13:13:11.659315+00:00",
+    "history": [
+     "Extreme · 2 Dec 00:13"
+    ],
+    "key": "fdr:NSW:2026-12-03",
+    "lat": null,
+    "level": "Extreme",
+    "link": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans",
+    "lon": null,
+    "message_id": "1577311670634545163",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "Extreme fire danger forecast — NSW, Thu 3 Dec",
+    "track_end": false
+   }
+  },
   "Fire danger (VIC)": {
    "fdr:VIC:2026-12-02": {
     "attachment_id": null,
