@@ -835,9 +835,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T21:43:45.168444+00:00",
+    "first_seen": "2026-12-01T21:58:44.380319+00:00",
     "history": [
-     "Australia + overseas · 2 Dec 08:43"
+     "Australia + overseas · 2 Dec 08:58"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1235,7 +1235,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "At least two people reportedly stranded amid floodwaters as storms pummel southern California – live",
+    "title": "One person presumed dead in Ventura county as storm causes flooding and prompts rescues throughout southern California – live",
     "track_end": false
    }
   },
