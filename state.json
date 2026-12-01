@@ -849,9 +849,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T13:13:11.659315+00:00",
+    "first_seen": "2026-12-01T13:28:11.860880+00:00",
     "history": [
-     "Australia + overseas · 2 Dec 00:13"
+     "Australia + overseas · 2 Dec 00:28"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1234,24 +1234,6 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-01T11:12:43.851579+00:00",
-    "history": [
-     "Hazard news · 1 Dec 22:12"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Powerful storm threatens ‘significant flooding’ across southern California",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region": {
     "colour": 2001125,
     "emoji": "📰",
