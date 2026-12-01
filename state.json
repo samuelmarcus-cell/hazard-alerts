@@ -795,9 +795,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T17:13:45.207536+00:00",
+    "first_seen": "2026-12-01T17:28:44.869438+00:00",
     "history": [
-     "Australia + overseas · 2 Dec 04:13"
+     "Australia + overseas · 2 Dec 04:28"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1214,24 +1214,6 @@
     "notify": false,
     "rank": 0,
     "title": "California braces for ‘life-threatening’ flash flooding as storm pummels Los Angeles area – live updates",
-    "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-28T21:56:52.972880+00:00",
-    "history": [
-     "Hazard news · 29 Nov 08:56"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
     "track_end": false
    }
   },
