@@ -426,14 +426,14 @@
   },
   "BBC Asia": {},
   "BBC World": {
-   "BBC World:https://www.bbc.co.uk/news/articles/cvze760e47ddo#1": {
+   "BBC World:https://www.bbc.co.uk/news/articles/cvze760e47ddo#0": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-01T02:57:13.787360+00:00",
+    "first_seen": "2026-12-01T06:27:13.765543+00:00",
     "history": [
-     "Hazard news · 1 Dec 13:57"
+     "Hazard news · 1 Dec 17:27"
     ],
-    "key": "BBC World:https://www.bbc.co.uk/news/articles/cvze760e47ddo#1",
+    "key": "BBC World:https://www.bbc.co.uk/news/articles/cvze760e47ddo#0",
     "lat": null,
     "level": "Hazard news",
     "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
@@ -442,24 +442,6 @@
     "notify": false,
     "rank": 0,
     "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-    "track_end": false
-   },
-   "BBC World:https://www.bbc.co.uk/news/articles/cwp835zjx5d8o#1": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-30T19:41:12.274619+00:00",
-    "history": [
-     "Hazard news · 1 Dec 06:41"
-    ],
-    "key": "BBC World:https://www.bbc.co.uk/news/articles/cwp835zjx5d8o#1",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
     "track_end": false
    },
    "BBC World:https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo#2": {
@@ -865,9 +847,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T06:12:14.157878+00:00",
+    "first_seen": "2026-12-01T06:27:13.765543+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 17:12"
+     "Australia + overseas · 1 Dec 17:27"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1254,7 +1236,7 @@
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "Watch and Act: Bushfire Watch and Act - Pine Scrub, Leeka & Mount Tanner (Flinders Island) - Not safe to return",
+    "title": "Watch and Act: Bushfire Watch and Act - Pine Scrub, Leeka & Mount Tanner (Flinders Island) - Monitor conditions as they are changing",
     "track_end": true
    },
    "TasALERT:Bushfire|Wingaroo Natural Reserve": {
@@ -1421,26 +1403,7 @@
     "track_end": true
    }
   },
-  "WA DFES": {
-   "WA DFES:Extreme Heat|Severe to Extreme heatwave conditions are impacting this warning area and may\nlast until Tuesday 1 December.\n\nPeople travelling in this area, including the Great Northern Highway should be\nprepared for extreme heat.": {
-    "colour": 16361509,
-    "emoji": "⚠️",
-    "first_seen": "2026-11-30T05:39:58.644288+00:00",
-    "history": [
-     "Watch and Act · 30 Nov 16:39"
-    ],
-    "key": "WA DFES:Extreme Heat|Severe to Extreme heatwave conditions are impacting this warning area and may\nlast until Tuesday 1 December.\n\nPeople travelling in this area, including the Great Northern Highway should be\nprepared for extreme heat.",
-    "lat": -18.246278779727746,
-    "level": "Watch and Act",
-    "link": "https://emergency.wa.gov.au/warnings/6b0b8ce69f1d8b8ebcf566a8",
-    "lon": 122.41679309983951,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Heatwave Watch and Act PROTECT YOURSELF AGAINST THE IMPACTS OF EXTREME HEAT - DAMPIER PENINSULA TO WALLAL, INCLUDING BIDYADANGA, BROOME AND DERBY",
-    "track_end": true
-   }
-  }
+  "WA DFES": {}
  },
  "version": 2
 }
