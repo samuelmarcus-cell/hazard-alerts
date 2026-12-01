@@ -462,7 +462,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Northern Goldfields and Upper Flinders, Central Coast and Whitsundays, Central Highlands and Coalfields, Darling Downs and Granite Belt, Southeast Coast and Herbert and Lower Burdekin Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Northern Goldfields and Upper Flinders, Central Coast and Whitsundays, Central Highlands and Coalfields and Herbert and Lower Burdekin Forecast Districts.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml": {
@@ -846,9 +846,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T07:27:42.526473+00:00",
+    "first_seen": "2026-12-01T07:42:43.315704+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 18:27"
+     "Australia + overseas · 1 Dec 18:42"
     ],
     "key": "concurrent:global",
     "lat": null,
