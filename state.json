@@ -828,9 +828,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T04:42:14.209870+00:00",
+    "first_seen": "2026-12-01T04:57:13.644184+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 15:42"
+     "Australia + overseas · 1 Dec 15:57"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -1255,42 +1255,6 @@
    }
   },
   "VicEmergency": {
-   "VicEmergency:43852": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-11-30T23:11:41.834458+00:00",
-    "history": [
-     "Watch and Act · 1 Dec 10:11"
-    ],
-    "key": "VicEmergency:43852",
-    "lat": -36.77250000000001,
-    "level": "Watch and Act",
-    "link": "",
-    "lon": 143.45375,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch & Act",
-    "track_end": true
-   },
-   "VicEmergency:43854": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-11-30T23:11:41.834458+00:00",
-    "history": [
-     "Watch and Act · 1 Dec 10:11"
-    ],
-    "key": "VicEmergency:43854",
-    "lat": -36.06,
-    "level": "Watch and Act",
-    "link": "",
-    "lon": 143.54500000000002,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch & Act",
-    "track_end": true
-   },
    "VicEmergency:43855": {
     "attachment_id": "1577107453202534400",
     "colour": 13840175,
@@ -1339,6 +1303,42 @@
     "level": "Watch and Act",
     "link": "",
     "lon": 143.70125000000002,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch & Act",
+    "track_end": true
+   },
+   "VicEmergency:43860": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-01T04:57:13.644184+00:00",
+    "history": [
+     "Watch and Act · 1 Dec 15:57"
+    ],
+    "key": "VicEmergency:43860",
+    "lat": -36.77250000000001,
+    "level": "Watch and Act",
+    "link": "",
+    "lon": 143.45375,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch & Act",
+    "track_end": true
+   },
+   "VicEmergency:43861": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-01T04:57:13.644184+00:00",
+    "history": [
+     "Watch and Act · 1 Dec 15:57"
+    ],
+    "key": "VicEmergency:43861",
+    "lat": -36.06,
+    "level": "Watch and Act",
+    "link": "",
+    "lon": 143.54500000000002,
     "news": false,
     "notify": false,
     "rank": 0,

@@ -1818,3 +1818,8 @@ commencing Saturday and may last until Tuesday 1 December.",Watch and Act,"Watch
 2026-12-01T04:12:13Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-12-01T04:27:14Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-12-01T04:42:14Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-12-01T04:57:13Z,new,VicEmergency,VicEmergency:43860,Watch and Act,Watch and Act: Watch & Act,-36.77250000000001,143.45375,,no
+2026-12-01T04:57:13Z,new,VicEmergency,VicEmergency:43861,Watch and Act,Watch and Act: Watch & Act,-36.06,143.54500000000002,,no
+2026-12-01T04:57:13Z,ended,VicEmergency,VicEmergency:43852,Watch and Act,Watch and Act: Watch & Act,-36.77250000000001,143.45375,,no
+2026-12-01T04:57:13Z,ended,VicEmergency,VicEmergency:43854,Watch and Act,Watch and Act: Watch & Act,-36.06,143.54500000000002,,no
+2026-12-01T04:57:13Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
