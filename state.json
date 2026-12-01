@@ -404,26 +404,7 @@
   "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796062660": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-30T19:56:12.415781+00:00",
-    "history": [
-     "Hazard news · 1 Dec 06:56"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796062660",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {},
   "BBC World": {
    "BBC World:https://www.bbc.co.uk/news/articles/cvze760e47ddo#0": {
@@ -501,7 +482,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Fire Weather Warning for Mid North fire weather district",
+    "title": "Fire Weather Warning for Mid North and Murraylands fire weather districts",
     "track_end": true
    }
   },
@@ -847,9 +828,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T06:27:43.188645+00:00",
+    "first_seen": "2026-12-01T06:42:43.107407+00:00",
     "history": [
-     "Australia + overseas · 1 Dec 17:27"
+     "Australia + overseas · 1 Dec 17:42"
     ],
     "key": "concurrent:global",
     "lat": null,
