@@ -405,7 +405,8 @@
   "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
   "https://www.abc.net.au/news/2026-12-02/severe-summer-heatwave-hot-weather-hits-australia/107447628",
   "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
-  "https://www.abc.net.au/news/2026-12-02/threatened-glossy-black-cockatoo-western-nsw/107446326"
+  "https://www.abc.net.au/news/2026-12-02/threatened-glossy-black-cockatoo-western-nsw/107446326",
+  "https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused"
  ],
  "sources": {
   "ABC News": {
@@ -836,9 +837,9 @@
    "concurrent:global": {
     "colour": 9315498,
     "emoji": "🌏",
-    "first_seen": "2026-12-01T22:59:14.728726+00:00",
+    "first_seen": "2026-12-01T23:14:15.085835+00:00",
     "history": [
-     "Australia + overseas · 2 Dec 09:59"
+     "Australia + overseas · 2 Dec 10:14"
     ],
     "key": "concurrent:global",
     "lat": null,
@@ -931,24 +932,6 @@
    }
   },
   "GDACS": {
-   "gdacs:FL:1104167": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-30T07:09:58.898973+00:00",
-    "history": [
-     "Green · 30 Nov 18:09"
-    ],
-    "key": "gdacs:FL:1104167",
-    "lat": -2.0493321,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
-    "lon": -78.6426693,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Ecuador",
-    "track_end": true
-   },
    "gdacs:FL:1104216": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -965,24 +948,6 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Brazil",
-    "track_end": true
-   },
-   "gdacs:FL:1104220": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-26T13:06:18.560248+00:00",
-    "history": [
-     "Green · 27 Nov 00:06"
-    ],
-    "key": "gdacs:FL:1104220",
-    "lat": 41.492925,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104220",
-    "lon": 14.590729,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Italy",
     "track_end": true
    },
    "gdacs:FL:1104253": {
@@ -1019,24 +984,6 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Peru",
-    "track_end": true
-   },
-   "gdacs:FL:1104285": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-28T14:26:20.567441+00:00",
-    "history": [
-     "Green · 29 Nov 01:26"
-    ],
-    "key": "gdacs:FL:1104285",
-    "lat": 45.1934345,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104285",
-    "lon": 13.9150536,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Croatia",
     "track_end": true
    },
    "gdacs:FL:1104290": {
@@ -1091,42 +1038,6 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Thailand",
-    "track_end": true
-   },
-   "gdacs:FL:1104303": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-28T08:55:49.758911+00:00",
-    "history": [
-     "Green · 28 Nov 19:55"
-    ],
-    "key": "gdacs:FL:1104303",
-    "lat": -17.4012458,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104303",
-    "lon": -66.1675681,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Bolivia",
-    "track_end": true
-   },
-   "gdacs:FL:1104304": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-28T14:26:20.567441+00:00",
-    "history": [
-     "Green · 29 Nov 01:26"
-    ],
-    "key": "gdacs:FL:1104304",
-    "lat": 45.5257647,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104304",
-    "lon": 13.5729306,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Slovenia",
     "track_end": true
    },
    "gdacs:FL:1104305": {
@@ -1221,6 +1132,24 @@
    }
   },
   "Guardian World": {
+   "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-01T23:14:15.085835+00:00",
+    "history": [
+     "Hazard news · 2 Dec 10:14"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Storm battering Los Angeles threatens tens of thousands of unhoused people",
+    "track_end": false
+   },
    "Guardian World:https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates": {
     "colour": 2001125,
     "emoji": "📰",

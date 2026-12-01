@@ -1930,3 +1930,10 @@ prepared for extreme heat.",Watch and Act,"Watch and Act: Heatwave Watch and Act
 2026-12-01T22:29:14Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-12-01T22:44:14Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
 2026-12-01T22:59:14Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
+2026-12-01T23:14:15Z,ended,GDACS,gdacs:FL:1104167,Green,Flood — Ecuador,-2.0493321,-78.6426693,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167,no
+2026-12-01T23:14:15Z,ended,GDACS,gdacs:FL:1104220,Green,Flood — Italy,41.492925,14.590729,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104220,no
+2026-12-01T23:14:15Z,ended,GDACS,gdacs:FL:1104285,Green,Flood — Croatia,45.1934345,13.9150536,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104285,no
+2026-12-01T23:14:15Z,ended,GDACS,gdacs:FL:1104303,Green,Flood — Bolivia,-17.4012458,-66.1675681,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104303,no
+2026-12-01T23:14:15Z,ended,GDACS,gdacs:FL:1104304,Green,Flood — Slovenia,45.5257647,13.5729306,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104304,no
+2026-12-01T23:14:15Z,new,Guardian World,Guardian World:https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused,Hazard news,Storm battering Los Angeles threatens tens of thousands of unhoused people,,,https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused,no
+2026-12-01T23:14:15Z,seen_at_start,Concurrent events,concurrent:global,Australia + overseas,Major Australian events overlapping a top-level disaster overseas,,,,yes
