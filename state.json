@@ -1098,6 +1098,24 @@
    }
   },
   "Guardian World": {
+   "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-02T01:44:14.867612+00:00",
+    "history": [
+     "Hazard news · 2 Dec 12:44"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "One person missing and many others rescued as powerful storm hits southern California",
+    "track_end": false
+   },
    "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused": {
     "colour": 2001125,
     "emoji": "📰",
