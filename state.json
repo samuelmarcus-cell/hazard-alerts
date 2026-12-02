@@ -435,26 +435,7 @@
   "ASMC haze": {},
   "Al Jazeera": {},
   "BBC Asia": {},
-  "BBC World": {
-   "BBC World:https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo#2": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-11-29T03:42:21.901924+00:00",
-    "history": [
-     "Hazard news · 29 Nov 14:42"
-    ],
-    "key": "BBC World:https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo#2",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch: Flight aborts landing at LAX due to earthquake",
-    "track_end": false
-   }
-  },
+  "BBC World": {},
   "BoM NSW/ACT": {
    "bom:http://reg.bom.gov.au/nsw/warnings/fire.shtml": {
     "colour": 16088064,
@@ -1472,7 +1453,44 @@
     "track_end": true
    }
   },
-  "WA DFES": {}
+  "WA DFES": {
+   "WA DFES:833684": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-02T06:29:45.206313+00:00",
+    "history": [
+     "Watch and Act · 2 Dec 17:29"
+    ],
+    "key": "WA DFES:833684",
+    "lat": -32.52930402733149,
+    "level": "Watch and Act",
+    "link": "https://emergency.wa.gov.au/warnings/6b0fb851b03209b66eff77ef",
+    "lon": 115.93369909538211,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act PREPARE TO LEAVE - PARTS OF NAMBEELUP AND NORTH DANDALUP",
+    "track_end": true
+   },
+   "WA DFES:833686": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-02T06:29:45.206313+00:00",
+    "history": [
+     "Watch and Act · 2 Dec 17:29"
+    ],
+    "key": "WA DFES:833686",
+    "lat": -31.160329685373007,
+    "level": "Watch and Act",
+    "link": "https://emergency.wa.gov.au/warnings/6b0fb8f4b03209b66eff7811",
+    "lon": 116.15608778311505,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act PREPARE TO LEAVE - WANNAMAL",
+    "track_end": true
+   }
+  }
  },
  "version": 2
 }
