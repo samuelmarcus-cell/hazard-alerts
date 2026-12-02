@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1577557469557948496",
-  "map_hash": "ebac9f37a781",
+  "attachment_id": "1577580087526826057",
+  "map_hash": "4c9457b263bb",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -1380,72 +1380,18 @@
     "title": "Watch and Act: Watch & Act",
     "track_end": true
    },
-   "VicEmergency:43876": {
+   "VicEmergency:43885": {
     "colour": 16361509,
     "emoji": "🔥",
-    "first_seen": "2026-12-02T05:29:44.618670+00:00",
+    "first_seen": "2026-12-02T06:59:45.076979+00:00",
     "history": [
-     "Watch and Act · 2 Dec 16:29"
+     "Watch and Act · 2 Dec 17:59"
     ],
-    "key": "VicEmergency:43876",
-    "lat": -36.08710905613478,
+    "key": "VicEmergency:43885",
+    "lat": -36.08894905817277,
     "level": "Watch and Act",
     "link": "",
-    "lon": 141.57889838809967,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch & Act",
-    "track_end": true
-   },
-   "VicEmergency:43878": {
-    "attachment_id": "1577557435613188126",
-    "colour": 13840175,
-    "embed": {
-     "color": 13840175,
-     "description": "VicEmergency: Emergency Warning current.",
-     "fields": [
-      {
-       "inline": false,
-       "name": "Map",
-       "value": "[Open map](https://www.openstreetmap.org/?mlat=-36.1065&mlon=141.6572#map=8/-36.1065/141.6572)"
-      }
-     ],
-     "footer": {
-      "text": "VicEmergency"
-     },
-     "timestamp": "2026-12-02T05:30:01.586298+00:00",
-     "title": "🔥 EMERGENCY WARNING: Emergency Warning"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-12-02T05:29:44.618670+00:00",
-    "history": [
-     "Emergency Warning · 2 Dec 16:29"
-    ],
-    "key": "VicEmergency:43878",
-    "lat": -36.10645944637683,
-    "level": "Emergency Warning",
-    "link": "",
-    "lon": 141.65721889133397,
-    "message_id": "1577557435491549257",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "EMERGENCY WARNING: Emergency Warning",
-    "track_end": true
-   },
-   "VicEmergency:43879": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-02T05:29:44.618670+00:00",
-    "history": [
-     "Watch and Act · 2 Dec 16:29"
-    ],
-    "key": "VicEmergency:43879",
-    "lat": -36.075940603511086,
-    "level": "Watch and Act",
-    "link": "",
-    "lon": 141.66206832524017,
+    "lon": 141.61821313493263,
     "news": false,
     "notify": false,
     "rank": 0,
