@@ -1116,24 +1116,6 @@
     "title": "One person missing and many others rescued as powerful storm hits southern California",
     "track_end": false
    },
-   "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-02T00:44:15.262797+00:00",
-    "history": [
-     "Hazard news · 2 Dec 11:44"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Storm battering Los Angeles threatens tens of thousands of unhoused people",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates": {
     "colour": 2001125,
     "emoji": "📰",
