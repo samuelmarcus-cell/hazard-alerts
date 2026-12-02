@@ -515,53 +515,6 @@
     "title": "Fire Weather Warning for Mallee fire weather district",
     "track_end": true
    },
-   "bom:http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml": {
-    "attachment_id": null,
-    "colour": 16088064,
-    "embed": {
-     "color": 16088064,
-     "fields": [
-      {
-       "inline": true,
-       "name": "Region",
-       "value": "VIC"
-      },
-      {
-       "inline": true,
-       "name": "Issued",
-       "value": "29/16:13 EDT"
-      },
-      {
-       "inline": false,
-       "name": "History",
-       "value": "Warning · 28 Nov 06:54\nMajor warning · 29 Nov 16:27"
-      }
-     ],
-     "footer": {
-      "text": "Bureau of Meteorology"
-     },
-     "timestamp": "2026-11-29T05:28:14.788411+00:00",
-     "title": "🌊 Major Flood Warning for the Avoca River",
-     "url": "http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml"
-    },
-    "emoji": "🌊",
-    "first_seen": "2026-11-27T19:54:15.763320+00:00",
-    "history": [
-     "Warning · 28 Nov 06:54",
-     "Major warning · 29 Nov 16:27"
-    ],
-    "key": "bom:http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml",
-    "lat": null,
-    "level": "Major warning",
-    "link": "http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml",
-    "lon": null,
-    "message_id": "1576469821888004118",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Moderate Flood Warning for the Avoca River",
-    "track_end": true
-   },
    "bom:http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml": {
     "colour": 16088064,
     "emoji": "🌊",
@@ -1130,7 +1083,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Powerful storm pummels southern California with extreme rainfall and flooding; at least one person presumed dead – live",
+    "title": "Powerful storm pummels southern California with extreme rainfall and flooding– as it happened",
     "track_end": false
    }
   },
@@ -1305,24 +1258,6 @@
    }
   },
   "VicEmergency": {
-   "VicEmergency:43857": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-01T03:12:13.571223+00:00",
-    "history": [
-     "Watch and Act · 1 Dec 14:12"
-    ],
-    "key": "VicEmergency:43857",
-    "lat": -36.08375000000001,
-    "level": "Watch and Act",
-    "link": "",
-    "lon": 143.70125000000002,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch & Act",
-    "track_end": true
-   },
    "VicEmergency:43860": {
     "colour": 16361509,
     "emoji": "🔥",
@@ -1353,6 +1288,24 @@
     "level": "Watch and Act",
     "link": "",
     "lon": 143.54500000000002,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch & Act",
+    "track_end": true
+   },
+   "VicEmergency:43869": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-02T03:44:44.977097+00:00",
+    "history": [
+     "Watch and Act · 2 Dec 14:44"
+    ],
+    "key": "VicEmergency:43869",
+    "lat": -36.08375000000001,
+    "level": "Watch and Act",
+    "link": "",
+    "lon": 143.70125000000002,
     "news": false,
     "notify": false,
     "rank": 0,
