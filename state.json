@@ -413,26 +413,7 @@
   "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796157729": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-01T20:58:45.081707+00:00",
-    "history": [
-     "Hazard news · 2 Dec 07:58"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796157729",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Heavy rain pummels California in US as millions face flood risk",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {},
   "BBC World": {
    "BBC World:https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo#2": {
