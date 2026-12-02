@@ -1954,3 +1954,5 @@ prepared for extreme heat.",Watch and Act,"Watch and Act: Heatwave Watch and Act
 2026-12-02T04:29:45Z,ended,VicEmergency,VicEmergency:43861,Watch and Act,Watch and Act: Watch & Act,-36.06,143.54500000000002,,no
 2026-12-02T04:29:45Z,ended,VicEmergency,VicEmergency:43874,Watch and Act,Watch and Act: Watch & Act,-36.10626763489498,141.5677833139572,,no
 2026-12-02T04:59:44Z,new,BoM NSW/ACT,bom:http://reg.bom.gov.au/nsw/warnings/fire.shtml,Warning,Fire Weather Warning for Eastern Riverina and Southern Riverina fire weather districts,,,http://reg.bom.gov.au/nsw/warnings/fire.shtml,no
+2026-12-02T05:14:45Z,escalated,TasALERT,TasALERT:Bushfire|Wingaroo Natural Reserve,Emergency Warning,EMERGENCY WARNING: Bushfire Emergency Warning - Wingaroo and surrounds - Leave immediately,-39.87305,148.0494,https://alert.tas.gov.au/?id=3c4f2996-2e87-4b6a-9068-e58e14b9ef6f,yes
+2026-12-02T05:14:45Z,new,Fire danger (VIC),fdr:VIC:2026-12-03,Extreme,"Extreme fire danger forecast — VIC, Thu 3 Dec",,,https://emergency.vic.gov.au/respond/,yes
