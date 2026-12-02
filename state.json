@@ -473,6 +473,24 @@
     "rank": 0,
     "title": "Moderate Flood Warning for the Bulloo River",
     "track_end": true
+   },
+   "bom:http://reg.bom.gov.au/qld/warnings/flood/paroo-river.shtml": {
+    "colour": 16088064,
+    "emoji": "🌊",
+    "first_seen": "2026-12-02T02:29:14.949654+00:00",
+    "history": [
+     "Warning · 2 Dec 13:29"
+    ],
+    "key": "bom:http://reg.bom.gov.au/qld/warnings/flood/paroo-river.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/qld/warnings/flood/paroo-river.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Moderate Flood Warning for the Paroo River (QLD)",
+    "track_end": true
    }
   },
   "BoM SA": {
