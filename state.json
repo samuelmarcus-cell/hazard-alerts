@@ -421,26 +421,7 @@
   "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss"
  ],
  "sources": {
-  "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-02/grassfire-burning-near-netherby/107453500": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-02T07:14:44.525508+00:00",
-    "history": [
-     "Hazard news · 2 Dec 18:14"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-02/grassfire-burning-near-netherby/107453500",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-02/grassfire-burning-near-netherby/107453500",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Grassfire near western Victorian town likely sparked during harvest operations",
-    "track_end": false
-   }
-  },
+  "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
