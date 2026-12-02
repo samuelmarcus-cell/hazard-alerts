@@ -411,7 +411,8 @@
   "https://www.abc.net.au/news/2026-12-02/drier-weather-sees-bushfire-threat-return-on-flinders-island/107453192",
   "https://www.abc.net.au/news/2026-12-02/grassfire-burning-near-netherby/107453500",
   "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -471,6 +472,24 @@
     "notify": false,
     "rank": 0,
     "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1796198968": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-02T10:30:17.561850+00:00",
+    "history": [
+     "Hazard news · 2 Dec 21:30"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796198968",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
     "track_end": false
    },
    "Al Jazeera:https://www.aljazeera.com/?t=1796200223": {
@@ -1483,24 +1502,6 @@
    }
   },
   "WA DFES": {
-   "WA DFES:833684": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-02T06:29:45.206313+00:00",
-    "history": [
-     "Watch and Act · 2 Dec 17:29"
-    ],
-    "key": "WA DFES:833684",
-    "lat": -32.52930402733149,
-    "level": "Watch and Act",
-    "link": "https://emergency.wa.gov.au/warnings/6b0fb851b03209b66eff77ef",
-    "lon": 115.93369909538211,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act PREPARE TO LEAVE - PARTS OF NAMBEELUP AND NORTH DANDALUP",
-    "track_end": true
-   },
    "WA DFES:833686": {
     "colour": 16361509,
     "emoji": "🔥",
