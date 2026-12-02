@@ -417,7 +417,8 @@
   "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage",
   "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
   "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss",
-  "https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall"
+  "https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall",
+  "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -461,24 +462,6 @@
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796196214": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-02T07:59:45.173340+00:00",
-    "history": [
-     "Hazard news · 2 Dec 18:59"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796196214",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Gaza storm live: 20,000 tents flooded, 2,000 buildings at risk of collapse",
-    "track_end": false
-   },
    "Al Jazeera:https://www.aljazeera.com/?t=1796198968": {
     "colour": 2001125,
     "emoji": "📰",
@@ -549,6 +532,24 @@
     "notify": false,
     "rank": 0,
     "title": "Floods in Gaza leave families facing harsh tent conditions",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1796219734": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-02T15:00:48.143296+00:00",
+    "history": [
+     "Hazard news · 3 Dec 02:00"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796219734",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Photos: Winter storm, flooding brings misery to millions in besieged Gaza",
     "track_end": false
    }
   },
@@ -1332,24 +1333,6 @@
     "notify": false,
     "rank": 0,
     "title": "Burnham accuses Badenoch of ranting, after she claims Labour’s education reforms ‘evil’ – UK politics live",
-    "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-02T12:45:17.916559+00:00",
-    "history": [
-     "Hazard news · 2 Dec 23:45"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Monster storm leaves Los Angeles and Ventura assessing damage after flooding",
     "track_end": false
    }
   },
