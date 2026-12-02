@@ -413,7 +413,8 @@
   "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
-  "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates"
+  "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
+  "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage"
  ],
  "sources": {
   "ABC News": {
@@ -1274,6 +1275,24 @@
     "rank": 0,
     "title": "Burnham and Badenoch clash over schools at PMQs – UK politics live",
     "track_end": false
+   },
+   "Guardian World:https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-02T12:45:17.916559+00:00",
+    "history": [
+     "Hazard news · 2 Dec 23:45"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Monster rainstorm leaves Los Angeles assessing damage after trail of flooding",
+    "track_end": false
    }
   },
   "NSW RFS": {},
@@ -1484,26 +1503,7 @@
     "track_end": true
    }
   },
-  "WA DFES": {
-   "WA DFES:833686": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-02T06:29:45.206313+00:00",
-    "history": [
-     "Watch and Act · 2 Dec 17:29"
-    ],
-    "key": "WA DFES:833686",
-    "lat": -31.160329685373007,
-    "level": "Watch and Act",
-    "link": "https://emergency.wa.gov.au/warnings/6b0fb8f4b03209b66eff7811",
-    "lon": 116.15608778311505,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - WANNAMAL",
-    "track_end": true
-   }
-  }
+  "WA DFES": {}
  },
  "version": 2
 }
