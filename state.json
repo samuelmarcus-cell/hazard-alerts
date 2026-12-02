@@ -425,6 +425,42 @@
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
+   "Al Jazeera:https://www.aljazeera.com/?t=1796204577": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-02T19:16:34.130370+00:00",
+    "history": [
+     "Hazard news · 3 Dec 06:16"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796204577",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Displaced families seek shelter from another storm as flooding hits Gaza",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1796215319": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-02T19:16:34.130370+00:00",
+    "history": [
+     "Hazard news · 3 Dec 06:16"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796215319",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Floods in Gaza leave families facing harsh tent conditions",
+    "track_end": false
+   },
    "Al Jazeera:https://www.aljazeera.com/?t=1796219734": {
     "colour": 2001125,
     "emoji": "📰",
