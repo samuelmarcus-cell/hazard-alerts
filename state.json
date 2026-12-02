@@ -410,7 +410,8 @@
   "https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning",
   "https://www.abc.net.au/news/2026-12-02/drier-weather-sees-bushfire-threat-return-on-flinders-island/107453192",
   "https://www.abc.net.au/news/2026-12-02/grassfire-burning-near-netherby/107453500",
-  "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss"
+  "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -470,6 +471,24 @@
     "notify": false,
     "rank": 0,
     "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1796200223": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-02T09:00:18.150972+00:00",
+    "history": [
+     "Hazard news · 2 Dec 20:00"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796200223",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Deadly floods across southern California and northern Mexico",
     "track_end": false
    }
   },
