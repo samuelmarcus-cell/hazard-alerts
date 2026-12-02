@@ -954,10 +954,10 @@
      "Green · 25 Nov 18:48"
     ],
     "key": "gdacs:FL:1104216",
-    "lat": -21.2542739,
+    "lat": -22.0534699,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
-    "lon": -50.6440083,
+    "lon": -43.2511049,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -972,10 +972,10 @@
      "Green · 11 Nov 18:50"
     ],
     "key": "gdacs:FL:1104253",
-    "lat": -2.7624508,
+    "lat": -6.9490586,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "lon": 114.6740932,
+    "lon": 106.4491781,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1018,6 +1018,24 @@
     "title": "Flood — United States",
     "track_end": true
    },
+   "gdacs:FL:1104292": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-02T08:29:44.459216+00:00",
+    "history": [
+     "Green · 2 Dec 19:29"
+    ],
+    "key": "gdacs:FL:1104292",
+    "lat": 41.392712,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104292",
+    "lon": 28.453407,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Türkiye",
+    "track_end": true
+   },
    "gdacs:FL:1104294": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -1026,10 +1044,10 @@
      "Green · 1 Dec 18:57"
     ],
     "key": "gdacs:FL:1104294",
-    "lat": 4.0355786,
+    "lat": 5.6278979,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104294",
-    "lon": -75.2086642,
+    "lon": -72.8268617,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1161,27 +1179,45 @@
     "rank": 0,
     "title": "Flood — Indonesia",
     "track_end": true
+   },
+   "gdacs:FL:1104311": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-02T08:29:44.459216+00:00",
+    "history": [
+     "Green · 2 Dec 19:29"
+    ],
+    "key": "gdacs:FL:1104311",
+    "lat": -24.25,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
+    "lon": -56.5,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Paraguay",
+    "track_end": true
+   },
+   "gdacs:FL:1104312": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-02T08:29:44.459216+00:00",
+    "history": [
+     "Green · 2 Dec 19:29"
+    ],
+    "key": "gdacs:FL:1104312",
+    "lat": 14.3310366,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104312",
+    "lon": 122.4924688,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Philippines",
+    "track_end": true
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-02T03:14:14.946671+00:00",
-    "history": [
-     "Hazard news · 2 Dec 14:14"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Heatwave descends on Australia, with mainland state temperatures to climb as high as 40s",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california": {
     "colour": 2001125,
     "emoji": "📰",
