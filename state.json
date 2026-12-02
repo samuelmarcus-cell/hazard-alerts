@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1577580087526826057",
-  "map_hash": "4c9457b263bb",
+  "attachment_id": "1577621734318673950",
+  "map_hash": "e7132e547021",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -1372,51 +1372,22 @@
     "title": "Watch and Act: Bushfire Watch and Act - Pine Scrub, Leeka & Mount Tanner (Flinders Island) - Monitor conditions as they are changing",
     "track_end": true
    },
-   "TasALERT:Bushfire|Wingaroo Nature Reserve": {
-    "attachment_id": "1577557447265099826",
-    "colour": 13840175,
-    "embed": {
-     "color": 13840175,
-     "description": "Tasmania Fire Service has issued a Bushfire Emergency Warning for Wingaroo and surrounds - Leave immediately .An uncontrolled bushfire at Foochow Conservation Area is travelling towards the Patriarchs Conservation Area and is putting lives in danger and threatening homes.Thick smoke, and showers of embers may cause fires around you.Spot fires may threaten your home before the main fire arrives.Tasmania Fire Service & Tasmania Parks & Wildlife Service are attending. Conditions are expected to be",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Area",
-       "value": "Wingaroo Nature Reserve"
-      },
-      {
-       "inline": true,
-       "name": "Type",
-       "value": "Bushfire"
-      },
-      {
-       "inline": false,
-       "name": "Map",
-       "value": "[Open map](https://www.openstreetmap.org/?mlat=-39.8777&mlon=148.0445#map=8/-39.8777/148.0445)"
-      }
-     ],
-     "footer": {
-      "text": "TasALERT"
-     },
-     "timestamp": "2026-12-02T05:30:04.078739+00:00",
-     "title": "🔥 EMERGENCY WARNING: Bushfire Emergency - Wingaroo and surrounds - Leave immediately",
-     "url": "https://alert.tas.gov.au/?id=12bea53a-02eb-41b7-be69-74cc6f318873"
-    },
+   "TasALERT:Bushfire|Wingaroo, Foochow Conservation area and surrounds": {
+    "colour": 16361509,
     "emoji": "🔥",
-    "first_seen": "2026-12-02T05:29:44.618670+00:00",
+    "first_seen": "2026-12-02T09:45:17.481392+00:00",
     "history": [
-     "Emergency Warning · 2 Dec 16:29"
+     "Watch and Act · 2 Dec 20:45"
     ],
-    "key": "TasALERT:Bushfire|Wingaroo Nature Reserve",
-    "lat": -39.87769,
-    "level": "Emergency Warning",
-    "link": "https://alert.tas.gov.au/?id=12bea53a-02eb-41b7-be69-74cc6f318873",
-    "lon": 148.04452,
-    "message_id": "1577557447483195492",
+    "key": "TasALERT:Bushfire|Wingaroo, Foochow Conservation area and surrounds",
+    "lat": -39.87245,
+    "level": "Watch and Act",
+    "link": "https://alert.tas.gov.au/?id=640e4882-5587-44de-abd3-8e726f4b29cb",
+    "lon": 148.06644,
     "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "EMERGENCY WARNING: Bushfire Emergency - Wingaroo and surrounds - Leave immediately",
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act - Wingaroo, Foochow Conservation Area and surrounds - Not safe to return",
     "track_end": true
    }
   },
