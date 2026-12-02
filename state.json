@@ -422,24 +422,6 @@
  ],
  "sources": {
   "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-02/drier-weather-sees-bushfire-threat-return-on-flinders-island/107453192": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-02T05:59:45.127822+00:00",
-    "history": [
-     "Hazard news · 2 Dec 16:59"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-02/drier-weather-sees-bushfire-threat-return-on-flinders-island/107453192",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-02/drier-weather-sees-bushfire-threat-return-on-flinders-island/107453192",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Drier weather sees bushfire threat return on Flinders Island",
-    "track_end": false
-   },
    "abc:https://www.abc.net.au/news/2026-12-02/grassfire-burning-near-netherby/107453500": {
     "colour": 2001125,
     "emoji": "📰",
