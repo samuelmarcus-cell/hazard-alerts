@@ -1351,24 +1351,6 @@
     "rank": 0,
     "title": "Monster storm leaves Los Angeles and Ventura assessing damage after flooding",
     "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-02T14:00:17.863714+00:00",
-    "history": [
-     "Hazard news · 3 Dec 01:00"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Trump, who has mocked threat of rising seas, now wants a sea wall – for a golf course",
-    "track_end": false
    }
   },
   "NSW RFS": {},
