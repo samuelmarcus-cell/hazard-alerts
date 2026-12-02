@@ -406,7 +406,8 @@
   "https://www.abc.net.au/news/2026-12-02/severe-summer-heatwave-hot-weather-hits-australia/107447628",
   "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-02/threatened-glossy-black-cockatoo-western-nsw/107446326",
-  "https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused"
+  "https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused",
+  "https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning"
  ],
  "sources": {
   "ABC News": {},
@@ -1097,6 +1098,24 @@
    }
   },
   "Guardian World": {
+   "Guardian World:https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-02T03:14:14.946671+00:00",
+    "history": [
+     "Hazard news · 2 Dec 14:14"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Heatwave descends on Australia, with mainland state temperatures to climb as high as 40s",
+    "track_end": false
+   },
    "Guardian World:https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california": {
     "colour": 2001125,
     "emoji": "📰",
