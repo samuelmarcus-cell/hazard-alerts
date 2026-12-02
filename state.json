@@ -407,10 +407,30 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-02/threatened-glossy-black-cockatoo-western-nsw/107446326",
   "https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused",
-  "https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning"
+  "https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning",
+  "https://www.abc.net.au/news/2026-12-02/drier-weather-sees-bushfire-threat-return-on-flinders-island/107453192"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-02/drier-weather-sees-bushfire-threat-return-on-flinders-island/107453192": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-02T05:59:45.127822+00:00",
+    "history": [
+     "Hazard news · 2 Dec 16:59"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-02/drier-weather-sees-bushfire-threat-return-on-flinders-island/107453192",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-02/drier-weather-sees-bushfire-threat-return-on-flinders-island/107453192",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Drier weather sees bushfire threat return on Flinders Island",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
@@ -511,6 +531,24 @@
     "notify": false,
     "rank": 0,
     "title": "Fire Weather Warning for Mid North and Murraylands fire weather districts",
+    "track_end": true
+   },
+   "bom:http://reg.bom.gov.au/sa/warnings/fire2.shtml": {
+    "colour": 16088064,
+    "emoji": "🔥",
+    "first_seen": "2026-12-02T05:59:45.127822+00:00",
+    "history": [
+     "Warning · 2 Dec 16:59"
+    ],
+    "key": "bom:http://reg.bom.gov.au/sa/warnings/fire2.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/sa/warnings/fire2.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Fire Weather Warning for Riverland and Murraylands fire weather districts",
     "track_end": true
    }
   },
