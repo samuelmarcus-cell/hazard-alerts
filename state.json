@@ -424,26 +424,7 @@
   "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796219734": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-02T15:00:48.143296+00:00",
-    "history": [
-     "Hazard news · 3 Dec 02:00"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796219734",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Photos: Winter storm, flooding brings misery to millions in besieged Gaza",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {},
   "BBC World": {},
   "BoM NSW/ACT": {
