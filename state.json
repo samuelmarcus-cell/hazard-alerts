@@ -1226,26 +1226,7 @@
     "track_end": true
    }
   },
-  "Guardian World": {
-   "Guardian World:https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-02T11:30:17.535172+00:00",
-    "history": [
-     "Hazard news · 2 Dec 22:30"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "UK politics: Tories claim Rosebank oilfield delay shows Labour ‘cannot be trusted to deliver energy security’ – as it happened",
-    "track_end": false
-   }
-  },
+  "Guardian World": {},
   "NSW RFS": {},
   "QLD Fire": {},
   "SA CFS": {},
