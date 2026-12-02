@@ -418,10 +418,30 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
   "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss",
   "https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall",
-  "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss"
+  "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss",
+  "https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-02T21:01:33.357263+00:00",
+    "history": [
+     "Hazard news · 3 Dec 08:01"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
@@ -508,6 +528,24 @@
   },
   "BoM TAS": {},
   "BoM VIC": {
+   "bom:http://reg.bom.gov.au/products/IDV21037.shtml": {
+    "colour": 16088064,
+    "emoji": "🌬️",
+    "first_seen": "2026-12-02T21:01:33.357263+00:00",
+    "history": [
+     "Warning · 3 Dec 08:01"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDV21037.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDV21037.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Weather Warning for parts of North East, East Gippsland and West and South Gippsland Forecast Districts.",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/vic/warnings/fire.shtml": {
     "colour": 16088064,
     "emoji": "🔥",
