@@ -419,10 +419,29 @@
   "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss",
   "https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall",
   "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss",
-  "https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798"
+  "https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798",
+  "https://www.abc.net.au/news/2026-12-03/central-australia-flood-funding-delays/107453634"
  ],
  "sources": {
   "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-03/central-australia-flood-funding-delays/107453634": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-02T23:16:33.952555+00:00",
+    "history": [
+     "Hazard news · 3 Dec 10:16"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-03/central-australia-flood-funding-delays/107453634",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-03/central-australia-flood-funding-delays/107453634",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood-hit councils face another wet season without recovery funding",
+    "track_end": false
+   },
    "abc:https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798": {
     "colour": 2001125,
     "emoji": "📰",
@@ -1009,24 +1028,6 @@
     "title": "Flood — Peru",
     "track_end": true
    },
-   "gdacs:FL:1104290": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-28T08:55:49.758911+00:00",
-    "history": [
-     "Green · 28 Nov 19:55"
-    ],
-    "key": "gdacs:FL:1104290",
-    "lat": 44.9169861,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "lon": -124.0174454,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — United States",
-    "track_end": true
-   },
    "gdacs:FL:1104292": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -1079,24 +1080,6 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Thailand",
-    "track_end": true
-   },
-   "gdacs:FL:1104305": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-29T09:23:06.062516+00:00",
-    "history": [
-     "Green · 29 Nov 20:23"
-    ],
-    "key": "gdacs:FL:1104305",
-    "lat": -30.7054363,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
-    "lon": -69.1988222,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Argentina",
     "track_end": true
    },
    "gdacs:FL:1104306": {
