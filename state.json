@@ -480,24 +480,6 @@
     "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
     "track_end": false
    },
-   "Al Jazeera:https://www.aljazeera.com/?t=1796200223": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-02T09:00:18.150972+00:00",
-    "history": [
-     "Hazard news · 2 Dec 20:00"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796200223",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Deadly floods across southern California and northern Mexico",
-    "track_end": false
-   },
    "Al Jazeera:https://www.aljazeera.com/?t=1796204577": {
     "colour": 2001125,
     "emoji": "📰",
