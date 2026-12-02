@@ -414,7 +414,9 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
   "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-  "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage"
+  "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
+  "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -510,6 +512,42 @@
     "notify": false,
     "rank": 0,
     "title": "Deadly floods across southern California and northern Mexico",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1796204577": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-02T13:15:17.577552+00:00",
+    "history": [
+     "Hazard news · 3 Dec 00:15"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796204577",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Displaced families seek shelter from another storm as flooding hits Gaza",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1796215319": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-02T13:15:17.577552+00:00",
+    "history": [
+     "Hazard news · 3 Dec 00:15"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796215319",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Floods in Gaza leave families facing harsh tent conditions",
     "track_end": false
    }
   },
@@ -871,6 +909,43 @@
   },
   "Concurrent events": {},
   "Fire danger (NSW)": {
+   "fdr:NSW:2026-12-03": {
+    "attachment_id": null,
+    "colour": 16088064,
+    "embed": {
+     "color": 16088064,
+     "description": "2 district(s) forecast Extreme or higher.",
+     "fields": [
+      {
+       "inline": true,
+       "name": "Extreme",
+       "value": "Eastern Riverina, Southern Riverina"
+      }
+     ],
+     "footer": {
+      "text": "Fire danger (NSW)"
+     },
+     "timestamp": "2026-12-02T13:15:29.446713+00:00",
+     "title": "🔥 Extreme fire danger forecast — NSW, Thu 3 Dec",
+     "url": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-12-02T13:15:17.577552+00:00",
+    "history": [
+     "Extreme · 3 Dec 00:15"
+    ],
+    "key": "fdr:NSW:2026-12-03",
+    "lat": null,
+    "level": "Extreme",
+    "link": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans",
+    "lon": null,
+    "message_id": "1577674571228643399",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "Extreme fire danger forecast — NSW, Thu 3 Dec",
+    "track_end": false
+   },
    "fdr:NSW:2026-12-04": {
     "attachment_id": null,
     "colour": 16088064,
@@ -1273,7 +1348,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Burnham and Badenoch clash over schools at PMQs – UK politics live",
+    "title": "Burnham accuses Badenoch of ranting, after she claims Labour’s education reforms ‘evil’ – UK politics live",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage": {
