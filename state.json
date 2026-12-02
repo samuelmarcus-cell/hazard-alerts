@@ -462,24 +462,6 @@
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796198968": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-02T10:30:17.561850+00:00",
-    "history": [
-     "Hazard news · 2 Dec 21:30"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796198968",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Gaza winter storm floods 20,000 tents, raises fears of meningitis outbreak",
-    "track_end": false
-   },
    "Al Jazeera:https://www.aljazeera.com/?t=1796204577": {
     "colour": 2001125,
     "emoji": "📰",
