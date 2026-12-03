@@ -422,10 +422,29 @@
   "https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798",
   "https://www.abc.net.au/news/2026-12-03/central-australia-flood-funding-delays/107453634",
   "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
-  "https://www.abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856"
+  "https://www.abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856",
+  "https://www.abc.net.au/news/2026-12-03/port-kembla-beach-rescue-during-nsw-heatwave-balranald-fire/107457034"
  ],
  "sources": {
   "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-03/port-kembla-beach-rescue-during-nsw-heatwave-balranald-fire/107457034": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-03T05:32:10.425490+00:00",
+    "history": [
+     "Hazard news · 3 Dec 16:32"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-03/port-kembla-beach-rescue-during-nsw-heatwave-balranald-fire/107457034",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-03/port-kembla-beach-rescue-during-nsw-heatwave-balranald-fire/107457034",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Bystanders pull two from surf, snack truck sparks fires as heatwave grips NSW",
+    "track_end": false
+   },
    "abc:https://www.abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856": {
     "colour": 2001125,
     "emoji": "📰",
@@ -490,6 +509,24 @@
   },
   "BoM NT": {},
   "BoM QLD": {
+   "bom:http://reg.bom.gov.au/products/IDQ21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-03T05:32:10.425490+00:00",
+    "history": [
+     "Warning · 3 Dec 16:32"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDQ21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Central West, Maranoa and Warrego, Channel Country and Darling Downs and Granite Belt Forecast Districts.",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml": {
     "colour": 16088064,
     "emoji": "🌊",
