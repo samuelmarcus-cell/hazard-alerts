@@ -426,24 +426,6 @@
  ],
  "sources": {
   "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-03/central-australia-flood-funding-delays/107453634": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-02T23:16:33.952555+00:00",
-    "history": [
-     "Hazard news · 3 Dec 10:16"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-03/central-australia-flood-funding-delays/107453634",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-03/central-australia-flood-funding-delays/107453634",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood-hit councils face another wet season without recovery funding",
-    "track_end": false
-   },
    "abc:https://www.abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856": {
     "colour": 2001125,
     "emoji": "📰",
