@@ -890,43 +890,6 @@
   },
   "Concurrent events": {},
   "Fire danger (NSW)": {
-   "fdr:NSW:2026-12-03": {
-    "attachment_id": null,
-    "colour": 16088064,
-    "embed": {
-     "color": 16088064,
-     "description": "2 district(s) forecast Extreme or higher.",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Extreme",
-       "value": "Eastern Riverina, Southern Riverina"
-      }
-     ],
-     "footer": {
-      "text": "Fire danger (NSW)"
-     },
-     "timestamp": "2026-12-02T13:15:29.446713+00:00",
-     "title": "🔥 Extreme fire danger forecast — NSW, Thu 3 Dec",
-     "url": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-12-02T13:15:17.577552+00:00",
-    "history": [
-     "Extreme · 3 Dec 00:15"
-    ],
-    "key": "fdr:NSW:2026-12-03",
-    "lat": null,
-    "level": "Extreme",
-    "link": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans",
-    "lon": null,
-    "message_id": "1577674571228643399",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Extreme fire danger forecast — NSW, Thu 3 Dec",
-    "track_end": false
-   },
    "fdr:NSW:2026-12-04": {
     "attachment_id": null,
     "colour": 16088064,
@@ -963,10 +926,8 @@
     "rank": 1,
     "title": "Extreme fire danger forecast — NSW, Fri 4 Dec",
     "track_end": false
-   }
-  },
-  "Fire danger (VIC)": {
-   "fdr:VIC:2026-12-03": {
+   },
+   "fdr:NSW:2026-12-05": {
     "attachment_id": null,
     "colour": 16088064,
     "embed": {
@@ -976,33 +937,35 @@
       {
        "inline": true,
        "name": "Extreme",
-       "value": "Mallee"
+       "value": "Lower Central West Plains"
       }
      ],
      "footer": {
-      "text": "Fire danger (VIC)"
+      "text": "Fire danger (NSW)"
      },
-     "timestamp": "2026-12-02T05:15:03.516502+00:00",
-     "title": "🔥 Extreme fire danger forecast — VIC, Thu 3 Dec",
-     "url": "https://emergency.vic.gov.au/respond/"
+     "timestamp": "2026-12-03T13:03:26.806782+00:00",
+     "title": "🔥 Extreme fire danger forecast — NSW, Sat 5 Dec",
+     "url": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans"
     },
     "emoji": "🔥",
-    "first_seen": "2026-12-02T05:14:45.167993+00:00",
+    "first_seen": "2026-12-03T13:03:11.693662+00:00",
     "history": [
-     "Extreme · 2 Dec 16:14"
+     "Extreme · 4 Dec 00:03"
     ],
-    "key": "fdr:VIC:2026-12-03",
+    "key": "fdr:NSW:2026-12-05",
     "lat": null,
     "level": "Extreme",
-    "link": "https://emergency.vic.gov.au/respond/",
+    "link": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans",
     "lon": null,
-    "message_id": "1577553666838102138",
+    "message_id": "1578033928080588821",
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "Extreme fire danger forecast — VIC, Thu 3 Dec",
+    "title": "Extreme fire danger forecast — NSW, Sat 5 Dec",
     "track_end": false
-   },
+   }
+  },
+  "Fire danger (VIC)": {
    "fdr:VIC:2026-12-06": {
     "attachment_id": null,
     "colour": 16088064,
