@@ -430,7 +430,8 @@
   "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
   "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
-  "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead"
+  "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+  "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer"
  ],
  "sources": {
   "ABC News": {
@@ -1240,6 +1241,24 @@
    }
   },
   "Guardian World": {
+   "Guardian World:https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-03T13:48:11.625592+00:00",
+    "history": [
+     "Hazard news · 4 Dec 00:48"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Rafter whose ill-fated trip during LA storm prompted huge rescue faces legal threat",
+    "track_end": false
+   },
    "Guardian World:https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
     "colour": 2001125,
     "emoji": "📰",
