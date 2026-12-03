@@ -439,26 +439,7 @@
   "https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370"
  ],
  "sources": {
-  "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave-/107451878": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-03T19:18:55.548099+00:00",
-    "history": [
-     "Hazard news · 4 Dec 06:18"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave-/107451878",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave-/107451878",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Cool kits favoured over ice cream as extreme heatwave in NSW lingers",
-    "track_end": false
-   }
-  },
+  "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
