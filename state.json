@@ -428,7 +428,8 @@
   "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
   "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216",
   "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
-  "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -470,6 +471,24 @@
     "notify": false,
     "rank": 0,
     "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1796284358": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-03T10:32:44.676145+00:00",
+    "history": [
+     "Hazard news · 3 Dec 21:32"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796284358",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Nepal declares dead thousands of people missing after August floods",
     "track_end": false
    }
   },
