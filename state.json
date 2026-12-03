@@ -457,24 +457,6 @@
     "rank": 0,
     "title": "Cool kits favoured over ice cream as extreme heatwave in NSW lingers",
     "track_end": false
-   },
-   "abc:https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-03T20:18:56.290894+00:00",
-    "history": [
-     "Hazard news · 4 Dec 07:18"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "See capital city temperatures live as heatwave sweeps Australia",
-    "track_end": false
    }
   },
   "ACT ESA": {},
