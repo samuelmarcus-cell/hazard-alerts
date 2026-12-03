@@ -433,26 +433,27 @@
   "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
   "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
   "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
+  "https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave-/107451878"
  ],
  "sources": {
   "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216": {
+   "abc:https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave-/107451878": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-03T08:32:44.670289+00:00",
+    "first_seen": "2026-12-03T19:18:55.548099+00:00",
     "history": [
-     "Hazard news · 3 Dec 19:32"
+     "Hazard news · 4 Dec 06:18"
     ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216",
+    "key": "abc:https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave-/107451878",
     "lat": null,
     "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216",
+    "link": "https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave-/107451878",
     "lon": null,
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Nepal declares dead 'thousands' missing since August floods",
+    "title": "Heatwave felt in NSW as people search for ways to keep cool",
     "track_end": false
    }
   },
