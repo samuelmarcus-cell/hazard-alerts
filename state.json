@@ -435,7 +435,8 @@
   "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave-/107451878",
-  "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+  "https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370"
  ],
  "sources": {
   "ABC News": {
@@ -455,6 +456,24 @@
     "notify": false,
     "rank": 0,
     "title": "Heatwave felt in NSW as people search for ways to keep cool",
+    "track_end": false
+   },
+   "abc:https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-03T20:18:56.290894+00:00",
+    "history": [
+     "Hazard news · 4 Dec 07:18"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "See capital city temperatures live as heatwave sweeps Australia",
     "track_end": false
    }
   },
