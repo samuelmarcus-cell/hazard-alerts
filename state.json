@@ -1042,24 +1042,6 @@
     "title": "Flood — Vietnam",
     "track_end": true
    },
-   "gdacs:FL:1104307": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-30T07:24:58.762403+00:00",
-    "history": [
-     "Green · 30 Nov 18:24"
-    ],
-    "key": "gdacs:FL:1104307",
-    "lat": 32.8392065,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104307",
-    "lon": 13.1530745,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Libya",
-    "track_end": true
-   },
    "gdacs:FL:1104308": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -1078,24 +1060,6 @@
     "title": "Flood — Lebanon",
     "track_end": true
    },
-   "gdacs:FL:1104309": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-12-01T08:57:43.495851+00:00",
-    "history": [
-     "Green · 1 Dec 19:57"
-    ],
-    "key": "gdacs:FL:1104309",
-    "lat": -38.3599791,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104309",
-    "lon": 144.9338501,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Australia",
-    "track_end": true
-   },
    "gdacs:FL:1104310": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -1112,24 +1076,6 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Indonesia",
-    "track_end": true
-   },
-   "gdacs:FL:1104311": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-12-02T08:29:44.459216+00:00",
-    "history": [
-     "Green · 2 Dec 19:29"
-    ],
-    "key": "gdacs:FL:1104311",
-    "lat": -24.25,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
-    "lon": -56.5,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Paraguay",
     "track_end": true
    },
    "gdacs:FL:1104312": {
