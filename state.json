@@ -426,7 +426,8 @@
   "https://www.abc.net.au/news/2026-12-03/port-kembla-beach-rescue-during-nsw-heatwave-balranald-fire/107457034",
   "https://www.abc.net.au/news/2026-12-03/black-hawk-joins-flinders-island-bushfire-effort/107457680",
   "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-  "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216"
+  "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216",
+  "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits"
  ],
  "sources": {
   "ABC News": {
@@ -1073,6 +1074,24 @@
     "title": "Flood — Brazil",
     "track_end": true
    },
+   "gdacs:FL:1104239": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-03T08:47:44.667879+00:00",
+    "history": [
+     "Green · 3 Dec 19:47"
+    ],
+    "key": "gdacs:FL:1104239",
+    "lat": 6.1355349,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104239",
+    "lon": 100.3688217,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Malaysia",
+    "track_end": true
+   },
    "gdacs:FL:1104253": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -1081,10 +1100,10 @@
      "Green · 11 Nov 18:50"
     ],
     "key": "gdacs:FL:1104253",
-    "lat": 0.5566449,
+    "lat": -6.3221415,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "lon": 99.1134353,
+    "lon": 107.0182046,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1297,10 +1316,10 @@
      "Green · 2 Dec 19:29"
     ],
     "key": "gdacs:FL:1104312",
-    "lat": 14.3310366,
+    "lat": 14.5517604,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104312",
-    "lon": 122.4924688,
+    "lon": 121.1195199,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1308,7 +1327,26 @@
     "track_end": true
    }
   },
-  "Guardian World": {},
+  "Guardian World": {
+   "Guardian World:https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-03T08:47:44.667879+00:00",
+    "history": [
+     "Hazard news · 3 Dec 19:47"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Thames Water reports rise in serious pollution as heatwaves hit profits",
+    "track_end": false
+   }
+  },
   "NSW RFS": {},
   "QLD Fire": {},
   "SA CFS": {},
@@ -1480,7 +1518,26 @@
    }
   },
   "VicEmergency": {},
-  "WA DFES": {}
+  "WA DFES": {
+   "WA DFES:833857": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-03T08:47:44.667879+00:00",
+    "history": [
+     "Watch and Act · 3 Dec 19:47"
+    ],
+    "key": "WA DFES:833857",
+    "lat": -33.690173944971214,
+    "level": "Watch and Act",
+    "link": "https://emergency.wa.gov.au/warnings/6b1127f9d700a80c9fc754ba",
+    "lon": 115.01043927460773,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS AS THEY ARE CHANGING - YALLINGUP",
+    "track_end": true
+   }
+  }
  },
  "version": 2
 }
