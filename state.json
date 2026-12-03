@@ -421,7 +421,8 @@
   "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798",
   "https://www.abc.net.au/news/2026-12-03/central-australia-flood-funding-delays/107453634",
-  "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw"
+  "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
+  "https://www.abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856"
  ],
  "sources": {
   "ABC News": {
@@ -441,6 +442,24 @@
     "notify": false,
     "rank": 0,
     "title": "Flood-hit councils face another wet season without recovery funding",
+    "track_end": false
+   },
+   "abc:https://www.abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-03T03:02:10.268295+00:00",
+    "history": [
+     "Hazard news · 3 Dec 14:02"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Breaking: 'Scary' 5.3 magnitude earthquake hits 5km off the coast of Mackay",
     "track_end": false
    }
   },
