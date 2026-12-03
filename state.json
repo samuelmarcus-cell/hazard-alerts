@@ -1212,7 +1212,26 @@
     "track_end": false
    }
   },
-  "NSW RFS": {},
+  "NSW RFS": {
+   "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/688338": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-03T02:02:09.601754+00:00",
+    "history": [
+     "Watch and Act · 3 Dec 13:02"
+    ],
+    "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/688338",
+    "lat": -34.650473217999945,
+    "level": "Watch and Act",
+    "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+    "lon": 143.56435775800003,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: STURT HWY, BALRANALD",
+    "track_end": true
+   }
+  },
   "QLD Fire": {},
   "SA CFS": {},
   "TasALERT": {
