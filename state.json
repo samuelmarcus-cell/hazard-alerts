@@ -420,7 +420,8 @@
   "https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall",
   "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798",
-  "https://www.abc.net.au/news/2026-12-03/central-australia-flood-funding-delays/107453634"
+  "https://www.abc.net.au/news/2026-12-03/central-australia-flood-funding-delays/107453634",
+  "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw"
  ],
  "sources": {
   "ABC News": {
@@ -1191,7 +1192,26 @@
     "track_end": true
    }
   },
-  "Guardian World": {},
+  "Guardian World": {
+   "Guardian World:https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-03T01:32:09.825841+00:00",
+    "history": [
+     "Hazard news · 3 Dec 12:32"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Australians urged to limit time outside as all mainland states swelter through first summer heatwave",
+    "track_end": false
+   }
+  },
   "NSW RFS": {},
   "QLD Fire": {},
   "SA CFS": {},
