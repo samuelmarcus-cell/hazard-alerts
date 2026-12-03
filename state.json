@@ -459,7 +459,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Breaking: 'Scary' magnitude-5.3 earthquake hits 5km off the coast of Mackay",
+    "title": "'Scary' magnitude-5.3 earthquake hits 5km off the coast of Mackay",
     "track_end": false
    }
   },
@@ -1240,10 +1240,10 @@
      "Watch and Act · 3 Dec 14:47"
     ],
     "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/688360",
-    "lat": -35.561408995999955,
+    "lat": -35.56195363499995,
     "level": "Watch and Act",
     "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
-    "lon": 145.7363739010001,
+    "lon": 145.71911315900002,
     "news": false,
     "notify": false,
     "rank": 0,
