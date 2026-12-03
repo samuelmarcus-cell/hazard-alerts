@@ -431,7 +431,8 @@
   "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
   "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
-  "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer"
+  "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
+  "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -491,6 +492,24 @@
     "notify": false,
     "rank": 0,
     "title": "Nepal declares dead thousands of people missing after August floods",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1796290635": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-03T14:18:11.674092+00:00",
+    "history": [
+     "Hazard news · 4 Dec 01:18"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796290635",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "‘Tragedy’: Rains flood tents, hospitals in Gaza amid Israeli aid curbs",
     "track_end": false
    }
   },
