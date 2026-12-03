@@ -423,10 +423,29 @@
   "https://www.abc.net.au/news/2026-12-03/central-australia-flood-funding-delays/107453634",
   "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
   "https://www.abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856",
-  "https://www.abc.net.au/news/2026-12-03/port-kembla-beach-rescue-during-nsw-heatwave-balranald-fire/107457034"
+  "https://www.abc.net.au/news/2026-12-03/port-kembla-beach-rescue-during-nsw-heatwave-balranald-fire/107457034",
+  "https://www.abc.net.au/news/2026-12-03/black-hawk-joins-flinders-island-bushfire-effort/107457680"
  ],
  "sources": {
   "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-03/black-hawk-joins-flinders-island-bushfire-effort/107457680": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-03T05:47:10.224043+00:00",
+    "history": [
+     "Hazard news · 3 Dec 16:47"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-03/black-hawk-joins-flinders-island-bushfire-effort/107457680",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-03/black-hawk-joins-flinders-island-bushfire-effort/107457680",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Black Hawk helicopter joins Flinders Island bushfire containment effort",
+    "track_end": false
+   },
    "abc:https://www.abc.net.au/news/2026-12-03/port-kembla-beach-rescue-during-nsw-heatwave-balranald-fire/107457034": {
     "colour": 2001125,
     "emoji": "📰",
