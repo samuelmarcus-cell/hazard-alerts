@@ -480,24 +480,6 @@
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796290635": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-03T14:18:11.674092+00:00",
-    "history": [
-     "Hazard news · 4 Dec 01:18"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796290635",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "‘Tragedy’: Rains flood tents, hospitals in Gaza amid Israeli aid curbs",
-    "track_end": false
-   },
    "Al Jazeera:https://www.aljazeera.com/?t=1796314297": {
     "colour": 2001125,
     "emoji": "📰",
