@@ -582,24 +582,6 @@
     "rank": 0,
     "title": "Fire Weather Warning for Mallee fire weather district",
     "track_end": true
-   },
-   "bom:http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml": {
-    "colour": 16088064,
-    "emoji": "🌊",
-    "first_seen": "2026-11-27T19:09:15.603198+00:00",
-    "history": [
-     "Warning · 28 Nov 06:09"
-    ],
-    "key": "bom:http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Moderate Flood Warning for the Loddon River",
-    "track_end": true
    }
   },
   "BoM WA": {},
