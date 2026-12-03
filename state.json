@@ -431,24 +431,6 @@
  ],
  "sources": {
   "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-03/black-hawk-joins-flinders-island-bushfire-effort/107457680": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-03T05:47:10.224043+00:00",
-    "history": [
-     "Hazard news · 3 Dec 16:47"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-03/black-hawk-joins-flinders-island-bushfire-effort/107457680",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-03/black-hawk-joins-flinders-island-bushfire-effort/107457680",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Black Hawk helicopter joins Flinders Island bushfire containment effort",
-    "track_end": false
-   },
    "abc:https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216": {
     "colour": 2001125,
     "emoji": "📰",
