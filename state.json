@@ -461,26 +461,7 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796314297": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-03T16:48:56.210806+00:00",
-    "history": [
-     "Hazard news · 4 Dec 03:48"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796314297",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {
    "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#0": {
     "colour": 2001125,
@@ -1208,6 +1189,24 @@
    }
   },
   "Guardian World": {
+   "Guardian World:https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-03T22:49:27.926059+00:00",
+    "history": [
+     "Hazard news · 4 Dec 09:49"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Rafter whose ill-fated LA storm trip prompted huge rescue detained by ICE",
+    "track_end": false
+   },
    "Guardian World:https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
     "colour": 2001125,
     "emoji": "📰",
