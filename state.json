@@ -458,24 +458,6 @@
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796281555": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-03T10:02:45.360822+00:00",
-    "history": [
-     "Hazard news · 3 Dec 21:02"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796281555",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
-    "track_end": false
-   },
    "Al Jazeera:https://www.aljazeera.com/?t=1796284358": {
     "colour": 2001125,
     "emoji": "📰",
