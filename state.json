@@ -427,7 +427,8 @@
   "https://www.abc.net.au/news/2026-12-03/black-hawk-joins-flinders-island-bushfire-effort/107457680",
   "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
   "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216",
-  "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits"
+  "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
+  "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -452,7 +453,26 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {},
+  "Al Jazeera": {
+   "Al Jazeera:https://www.aljazeera.com/?t=1796281555": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-03T10:02:45.360822+00:00",
+    "history": [
+     "Hazard news · 3 Dec 21:02"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796281555",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+    "track_end": false
+   }
+  },
   "BBC Asia": {
    "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#0": {
     "colour": 2001125,
@@ -1464,26 +1484,7 @@
    }
   },
   "VicEmergency": {},
-  "WA DFES": {
-   "WA DFES:833857": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-03T08:47:44.667879+00:00",
-    "history": [
-     "Watch and Act · 3 Dec 19:47"
-    ],
-    "key": "WA DFES:833857",
-    "lat": -33.690173944971214,
-    "level": "Watch and Act",
-    "link": "https://emergency.wa.gov.au/warnings/6b1127f9d700a80c9fc754ba",
-    "lon": 115.01043927460773,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS AS THEY ARE CHANGING - YALLINGUP",
-    "track_end": true
-   }
-  }
+  "WA DFES": {}
  },
  "version": 2
 }
