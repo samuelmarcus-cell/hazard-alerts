@@ -549,24 +549,6 @@
   },
   "BoM TAS": {},
   "BoM VIC": {
-   "bom:http://reg.bom.gov.au/products/IDV21037.shtml": {
-    "colour": 16088064,
-    "emoji": "🌬️",
-    "first_seen": "2026-12-02T21:01:33.357263+00:00",
-    "history": [
-     "Warning · 3 Dec 08:01"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDV21037.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDV21037.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe Weather Warning for parts of North East, East Gippsland and West and South Gippsland Forecast Districts.",
-    "track_end": true
-   },
    "bom:http://reg.bom.gov.au/vic/warnings/fire.shtml": {
     "colour": 16088064,
     "emoji": "🔥",
@@ -1230,24 +1212,6 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: STURT HWY, BALRANALD",
-    "track_end": true
-   },
-   "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/688360": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-03T03:47:10.082256+00:00",
-    "history": [
-     "Watch and Act · 3 Dec 14:47"
-    ],
-    "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/688360",
-    "lat": -35.56195363499995,
-    "level": "Watch and Act",
-    "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
-    "lon": 145.71911315900002,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: OAKENFULL RD, BERRIGAN",
     "track_end": true
    }
   },
