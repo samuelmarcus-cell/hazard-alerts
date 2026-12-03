@@ -926,43 +926,6 @@
     "rank": 1,
     "title": "Extreme fire danger forecast — NSW, Fri 4 Dec",
     "track_end": false
-   },
-   "fdr:NSW:2026-12-05": {
-    "attachment_id": null,
-    "colour": 16088064,
-    "embed": {
-     "color": 16088064,
-     "description": "1 district(s) forecast Extreme or higher.",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Extreme",
-       "value": "Lower Central West Plains"
-      }
-     ],
-     "footer": {
-      "text": "Fire danger (NSW)"
-     },
-     "timestamp": "2026-12-03T13:03:26.806782+00:00",
-     "title": "🔥 Extreme fire danger forecast — NSW, Sat 5 Dec",
-     "url": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-12-03T13:03:11.693662+00:00",
-    "history": [
-     "Extreme · 4 Dec 00:03"
-    ],
-    "key": "fdr:NSW:2026-12-05",
-    "lat": null,
-    "level": "Extreme",
-    "link": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans",
-    "lon": null,
-    "message_id": "1578033928080588821",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Extreme fire danger forecast — NSW, Sat 5 Dec",
-    "track_end": false
    }
   },
   "Fire danger (VIC)": {
