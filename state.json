@@ -442,24 +442,6 @@
     "rank": 0,
     "title": "Flood-hit councils face another wet season without recovery funding",
     "track_end": false
-   },
-   "abc:https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-02T21:01:33.357263+00:00",
-    "history": [
-     "Hazard news · 3 Dec 08:01"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Heavy rain floods tents and hospitals in war-battered Gaza",
-    "track_end": false
    }
   },
   "ACT ESA": {},
