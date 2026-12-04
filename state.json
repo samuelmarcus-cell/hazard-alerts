@@ -469,24 +469,6 @@
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796350691": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-04T04:04:59.659215+00:00",
-    "history": [
-     "Hazard news · 4 Dec 15:04"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796350691",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
-    "track_end": false
-   },
    "Al Jazeera:https://www.aljazeera.com/?t=1796363800": {
     "colour": 2001125,
     "emoji": "📰",
