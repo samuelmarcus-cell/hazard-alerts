@@ -442,7 +442,8 @@
   "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
   "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-04/residents-in-kwinana-urged-to-leave-now-bushfire-warning-issued/107463990",
-  "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+  "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides"
  ],
  "sources": {
   "ABC News": {
@@ -1303,6 +1304,24 @@
     "notify": false,
     "rank": 0,
     "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
+    "track_end": false
+   },
+   "Guardian World:https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-04T09:50:50.644623+00:00",
+    "history": [
+     "Hazard news · 4 Dec 20:50"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Record rainfall in California triggers widespread flooding and mudslides",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood": {
