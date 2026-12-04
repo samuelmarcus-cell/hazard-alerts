@@ -444,14 +444,14 @@
   "ASMC haze": {},
   "Al Jazeera": {},
   "BBC Asia": {
-   "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#0": {
+   "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#1": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-03T06:47:45.232285+00:00",
+    "first_seen": "2026-12-04T00:34:27.377719+00:00",
     "history": [
-     "Hazard news · 3 Dec 17:47"
+     "Hazard news · 4 Dec 11:34"
     ],
-    "key": "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#0",
+    "key": "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#1",
     "lat": null,
     "level": "Hazard news",
     "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
