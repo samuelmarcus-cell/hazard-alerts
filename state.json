@@ -443,26 +443,7 @@
   "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss"
  ],
  "sources": {
-  "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-04/heatwave-health-impacts-and-safety-advice/107456208": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-04T02:19:27.484778+00:00",
-    "history": [
-     "Hazard news · 4 Dec 13:19"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-04/heatwave-health-impacts-and-safety-advice/107456208",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-04/heatwave-health-impacts-and-safety-advice/107456208",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "How a heatwave can affect your health and what to do to stay safe",
-    "track_end": false
-   }
-  },
+  "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
@@ -561,24 +542,6 @@
     "rank": 0,
     "title": "Fire Weather Warning for Lower Central West Plains fire weather district",
     "track_end": true
-   },
-   "bom:http://reg.bom.gov.au/products/IDN21035.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-12-04T04:35:00.357247+00:00",
-    "history": [
-     "Warning · 4 Dec 15:35"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDN21035.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDN21035.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Detailed Severe Thunderstorm Warning for parts of Sydney area.",
-    "track_end": true
    }
   },
   "BoM NT": {},
@@ -604,7 +567,26 @@
   },
   "BoM SA": {},
   "BoM TAS": {},
-  "BoM VIC": {},
+  "BoM VIC": {
+   "bom:http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml": {
+    "colour": 16088064,
+    "emoji": "🌊",
+    "first_seen": "2026-12-04T05:34:59.522285+00:00",
+    "history": [
+     "Warning · 4 Dec 16:34"
+    ],
+    "key": "bom:http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/vic/warnings/flood/avocariver.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Moderate Flood Warning for the Avoca River",
+    "track_end": true
+   }
+  },
   "BoM WA": {
    "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
     "colour": 16088064,
@@ -1298,6 +1280,24 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: Bushfire Watch & Act - Salmons Tier to Sandy Flats Hill - Monitor conditions as they are changing",
+    "track_end": true
+   },
+   "TasALERT:Bushfire|North of Triabunna": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-04T05:34:59.522285+00:00",
+    "history": [
+     "Watch and Act · 4 Dec 16:34"
+    ],
+    "key": "TasALERT:Bushfire|North of Triabunna",
+    "lat": -42.46602,
+    "level": "Watch and Act",
+    "link": "https://alert.tas.gov.au/?id=e58a5250-8eb1-4b41-b950-295c843a1d12",
+    "lon": 147.89177,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch & Act - Sandy Flats Hill, Green Hills and Surrounds - Leave now",
     "track_end": true
    },
    "TasALERT:Bushfire|Pine Scrub, Leeka & Mount Tanner and Surrounding Areas": {
