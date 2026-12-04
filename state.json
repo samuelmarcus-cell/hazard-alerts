@@ -605,6 +605,24 @@
     "rank": 0,
     "title": "Fire Weather Warning for North Midlands fire weather district",
     "track_end": true
+   },
+   "bom:http://reg.bom.gov.au/wa/warnings/fire2.shtml": {
+    "colour": 16088064,
+    "emoji": "🔥",
+    "first_seen": "2026-12-04T06:19:59.486720+00:00",
+    "history": [
+     "Warning · 4 Dec 17:19"
+    ],
+    "key": "bom:http://reg.bom.gov.au/wa/warnings/fire2.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/wa/warnings/fire2.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Fire Weather Warning for Watheroo, Lockwood, Mortlock and Avon fire weather districts",
+    "track_end": true
    }
   },
   "Canada fires": {
@@ -1272,14 +1290,14 @@
      "Watch and Act · 4 Dec 16:34"
     ],
     "key": "TasALERT:Bushfire|North of Triabunna",
-    "lat": -42.46602,
+    "lat": -42.43739,
     "level": "Watch and Act",
     "link": "https://alert.tas.gov.au/?id=e58a5250-8eb1-4b41-b950-295c843a1d12",
-    "lon": 147.89177,
+    "lon": 147.88319,
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Watch and Act: Bushfire Watch & Act - Sandy Flats Hill, Green Hills and Surrounds - Leave now",
+    "title": "Watch and Act: Bushfire Watch & Act - Sandy Flats Hill, Green Hills and Surrounds - Leave now if not prepared",
     "track_end": true
    },
    "TasALERT:Bushfire|Pine Scrub, Leeka & Mount Tanner and Surrounding Areas": {
