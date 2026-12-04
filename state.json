@@ -562,24 +562,6 @@
     "title": "Fire Weather Warning for Lower Central West Plains fire weather district",
     "track_end": true
    },
-   "bom:http://reg.bom.gov.au/products/IDN21033.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-12-04T04:35:00.357247+00:00",
-    "history": [
-     "Warning · 4 Dec 15:35"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDN21033.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDN21033.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Hunter Forecast District.",
-    "track_end": true
-   },
    "bom:http://reg.bom.gov.au/products/IDN21035.shtml": {
     "colour": 16088064,
     "emoji": "⛈️",
@@ -595,7 +577,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Detailed Severe Thunderstorm Warning for parts of Maitland/Cessnock and Greater Newcastle areas.",
+    "title": "Detailed Severe Thunderstorm Warning for parts of Sydney area.",
     "track_end": true
    }
   },
