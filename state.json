@@ -1264,24 +1264,6 @@
     "title": "Watch and Act: Bushfire Watch and Act - Killiecrankie, Mt Killiecrankie Recreation Area, Mt Boyes and Surrounds - Monitor conditions as they are changing",
     "track_end": true
    },
-   "TasALERT:Bushfire|North West of Triabunna and Surrounds": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-04T03:49:59.762133+00:00",
-    "history": [
-     "Watch and Act · 4 Dec 14:49"
-    ],
-    "key": "TasALERT:Bushfire|North West of Triabunna and Surrounds",
-    "lat": -42.46032,
-    "level": "Watch and Act",
-    "link": "https://alert.tas.gov.au/?id=6f187c77-71ac-43ec-872f-9c68f97c9f3c",
-    "lon": 147.86139,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch & Act - Salmons Tier to Sandy Flats Hill - Monitor conditions as they are changing",
-    "track_end": true
-   },
    "TasALERT:Bushfire|North of Triabunna": {
     "colour": 16361509,
     "emoji": "🔥",
