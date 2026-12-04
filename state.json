@@ -443,13 +443,33 @@
   "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-04/residents-in-kwinana-urged-to-leave-now-bushfire-warning-issued/107463990",
   "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
-  "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides"
+  "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {},
+  "Al Jazeera": {
+   "Al Jazeera:https://www.aljazeera.com/?t=1796418325": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-04T21:36:49.725982+00:00",
+    "history": [
+     "Hazard news · 5 Dec 08:36"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796418325",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+    "track_end": false
+   }
+  },
   "BBC Asia": {
    "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#1": {
     "colour": 2001125,
