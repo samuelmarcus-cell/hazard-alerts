@@ -1139,24 +1139,6 @@
     "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
     "track_end": false
    },
-   "Guardian World:https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-04T09:50:50.644623+00:00",
-    "history": [
-     "Hazard news · 4 Dec 20:50"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Record rainfall in California triggers widespread flooding and mudslides",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
     "colour": 2001125,
     "emoji": "📰",
