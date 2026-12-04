@@ -1306,24 +1306,6 @@
     "title": "Record rainfall in California triggers widespread flooding and mudslides",
     "track_end": false
    },
-   "Guardian World:https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-04T01:04:28.090780+00:00",
-    "history": [
-     "Hazard news · 4 Dec 12:04"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "More than 260 animals die at ranch in southern California amid flood waters",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
     "colour": 2001125,
     "emoji": "📰",
