@@ -986,10 +986,10 @@
      "Green · 11 Nov 18:50"
     ],
     "key": "gdacs:FL:1104253",
-    "lat": -6.3221415,
+    "lat": 4.3685491,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "lon": 107.0182046,
+    "lon": 97.0253024,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1212,24 +1212,6 @@
     "notify": false,
     "rank": 0,
     "title": "More than 260 animals die at ranch in southern California amid flood waters",
-    "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-03T22:49:27.926059+00:00",
-    "history": [
-     "Hazard news · 4 Dec 09:49"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Rafter whose ill-fated LA storm trip prompted huge rescue detained by ICE",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
