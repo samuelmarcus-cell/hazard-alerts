@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1577621734318673950",
-  "map_hash": "e7132e547021",
+  "attachment_id": "1578302398097784943",
+  "map_hash": "70013b868a7d",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -1422,7 +1422,55 @@
     "track_end": true
    }
   },
-  "WA DFES": {}
+  "WA DFES": {
+   "WA DFES:833974": {
+    "attachment_id": "1578302384822681600",
+    "colour": 13840175,
+    "embed": {
+     "color": 13840175,
+     "description": "A Bushfire Emergency Warning is in place for people in an area bounded by Kwinana Freeway, Thomas Road, McDowell Lane and Spectacles Drive in BERTRAM and THE SPECTACLES in the CITY OF KWINANA.",
+     "fields": [
+      {
+       "inline": false,
+       "name": "Area",
+       "value": "A Bushfire Emergency Warning is in place for people in an area bounded by\nKwinana Freeway, Thomas Road, McDowell Lane and Spectacles Drive in BERTRAM and\nTHE SPECTACLES in the CITY OF KWINANA."
+      },
+      {
+       "inline": true,
+       "name": "Type",
+       "value": "Bushfire"
+      },
+      {
+       "inline": false,
+       "name": "Map",
+       "value": "[Open map](https://www.openstreetmap.org/?mlat=-32.2243&mlon=115.8472#map=8/-32.2243/115.8472)"
+      }
+     ],
+     "footer": {
+      "text": "WA DFES"
+     },
+     "timestamp": "2026-12-04T06:50:11.467684+00:00",
+     "title": "🔥 EMERGENCY WARNING: Bushfire Emergency Warning LEAVE NOW - BERTRAM AND THE SPECTACLES",
+     "url": "https://emergency.wa.gov.au/warnings/6b125ec88eda863588649074"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-12-04T06:49:59.543744+00:00",
+    "history": [
+     "Emergency Warning · 4 Dec 17:49"
+    ],
+    "key": "WA DFES:833974",
+    "lat": -32.22432449634276,
+    "level": "Emergency Warning",
+    "link": "https://emergency.wa.gov.au/warnings/6b125ec88eda863588649074",
+    "lon": 115.84723429359786,
+    "message_id": "1578302385028075610",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "EMERGENCY WARNING: Bushfire Emergency Warning LEAVE NOW - BERTRAM AND THE SPECTACLES",
+    "track_end": true
+   }
+  }
  },
  "version": 2
 }
