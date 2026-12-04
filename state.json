@@ -59,7 +59,7 @@
    "warned": false
   },
   "Canada fires": {
-   "failing_since": null,
+   "failing_since": "2026-12-04T15:51:22.621518+00:00",
    "warned": false
   },
   "Fire danger (NSW)": {
@@ -468,26 +468,7 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796363800": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-04T09:35:50.783380+00:00",
-    "history": [
-     "Hazard news · 4 Dec 20:35"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796363800",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {
    "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#1": {
     "colour": 2001125,
