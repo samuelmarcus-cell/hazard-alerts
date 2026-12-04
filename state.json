@@ -439,7 +439,8 @@
   "https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370",
   "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
   "https://www.abc.net.au/news/2026-12-04/heatwave-health-impacts-and-safety-advice/107456208",
-  "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger"
+  "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
+  "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -464,7 +465,26 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {},
+  "Al Jazeera": {
+   "Al Jazeera:https://www.aljazeera.com/?t=1796350691": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-04T04:04:59.659215+00:00",
+    "history": [
+     "Hazard news · 4 Dec 15:04"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796350691",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
+    "track_end": false
+   }
+  },
   "BBC Asia": {
    "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#1": {
     "colour": 2001125,
