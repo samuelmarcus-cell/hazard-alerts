@@ -437,10 +437,30 @@
   "https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave-/107451878",
   "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
   "https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370",
-  "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood"
+  "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
+  "https://www.abc.net.au/news/2026-12-04/heatwave-health-impacts-and-safety-advice/107456208"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-04/heatwave-health-impacts-and-safety-advice/107456208": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-04T02:19:27.484778+00:00",
+    "history": [
+     "Hazard news · 4 Dec 13:19"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-04/heatwave-health-impacts-and-safety-advice/107456208",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-04/heatwave-health-impacts-and-safety-advice/107456208",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Here's what you need to know to stay safe in a heatwave",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
