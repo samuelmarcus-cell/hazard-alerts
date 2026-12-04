@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1578302398097784943",
-  "map_hash": "70013b868a7d",
+  "attachment_id": "1578313712249339976",
+  "map_hash": "4d693769d18d",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -1461,15 +1461,15 @@
      "Emergency Warning · 4 Dec 17:49"
     ],
     "key": "WA DFES:833974",
-    "lat": -32.22432449634276,
+    "lat": -32.219392994151136,
     "level": "Emergency Warning",
-    "link": "https://emergency.wa.gov.au/warnings/6b125ec88eda863588649074",
-    "lon": 115.84723429359786,
+    "link": "https://emergency.wa.gov.au/warnings/6b1267eb8eda86358864981b",
+    "lon": 115.85919131009834,
     "message_id": "1578302385028075610",
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "EMERGENCY WARNING: Bushfire Emergency Warning LEAVE NOW - BERTRAM AND THE SPECTACLES",
+    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - THE SPECTACLES",
     "track_end": true
    }
   }
