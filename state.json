@@ -441,7 +441,8 @@
   "https://www.abc.net.au/news/2026-12-04/heatwave-health-impacts-and-safety-advice/107456208",
   "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
   "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
-  "https://www.abc.net.au/news/2026-12-04/residents-in-kwinana-urged-to-leave-now-bushfire-warning-issued/107463990"
+  "https://www.abc.net.au/news/2026-12-04/residents-in-kwinana-urged-to-leave-now-bushfire-warning-issued/107463990",
+  "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -460,7 +461,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Breaking: Residents in Perth's south urged to evacuate as bushfire emergency issued",
+    "title": "Residents in Perth's south urged to evacuate as bushfire emergency issued",
     "track_end": false
    }
   },
@@ -483,6 +484,24 @@
     "notify": false,
     "rank": 0,
     "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1796363800": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-04T09:35:50.783380+00:00",
+    "history": [
+     "Hazard news · 4 Dec 20:35"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796363800",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
     "track_end": false
    }
   },
@@ -608,6 +627,24 @@
    }
   },
   "BoM WA": {
+   "bom:http://reg.bom.gov.au/products/IDW21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-04T09:35:50.783380+00:00",
+    "history": [
+     "Warning · 4 Dec 20:35"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDW21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDW21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Gascoyne, Goldfields and South Interior districts.",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
     "colour": 16088064,
     "emoji": "🔥",
@@ -1022,10 +1059,10 @@
      "Green · 3 Dec 19:02"
     ],
     "key": "gdacs:FL:1104290",
-    "lat": 34.1370552,
+    "lat": 33.8333333,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "lon": -118.8748959,
+    "lon": -111.950833,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1086,6 +1123,24 @@
     "title": "Flood — Thailand",
     "track_end": true
    },
+   "gdacs:FL:1104305": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-04T09:35:50.783380+00:00",
+    "history": [
+     "Green · 4 Dec 20:35"
+    ],
+    "key": "gdacs:FL:1104305",
+    "lat": -38.8337529,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
+    "lon": -68.1400465,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Argentina",
+    "track_end": true
+   },
    "gdacs:FL:1104306": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -1140,6 +1195,24 @@
     "title": "Flood — Indonesia",
     "track_end": true
    },
+   "gdacs:FL:1104311": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-04T09:35:50.783380+00:00",
+    "history": [
+     "Green · 4 Dec 20:35"
+    ],
+    "key": "gdacs:FL:1104311",
+    "lat": -25.2794371,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
+    "lon": -57.6317387,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Paraguay",
+    "track_end": true
+   },
    "gdacs:FL:1104312": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -1156,6 +1229,42 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Philippines",
+    "track_end": true
+   },
+   "gdacs:FL:1104313": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-04T09:35:50.783380+00:00",
+    "history": [
+     "Green · 4 Dec 20:35"
+    ],
+    "key": "gdacs:FL:1104313",
+    "lat": 19.2065207,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104313",
+    "lon": -98.8656694,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Mexico",
+    "track_end": true
+   },
+   "gdacs:TC:1001353": {
+    "colour": 4431943,
+    "emoji": "🌀",
+    "first_seen": "2026-12-04T09:35:50.783380+00:00",
+    "history": [
+     "Green · 4 Dec 20:35"
+    ],
+    "key": "gdacs:TC:1001353",
+    "lat": -5.59,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
+    "lon": 87.86,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Tropical cyclone",
     "track_end": true
    },
    "gdacs:TC:1001354": {
@@ -1282,24 +1391,6 @@
     "notify": true,
     "rank": 1,
     "title": "Watch and Act: Bushfire Watch and Act - Killiecrankie, Mt Killiecrankie Recreation Area, Mt Boyes and Surrounds - Monitor conditions as they are changing",
-    "track_end": true
-   },
-   "TasALERT:Bushfire|North of Triabunna": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-04T05:34:59.522285+00:00",
-    "history": [
-     "Watch and Act · 4 Dec 16:34"
-    ],
-    "key": "TasALERT:Bushfire|North of Triabunna",
-    "lat": -42.43739,
-    "level": "Watch and Act",
-    "link": "https://alert.tas.gov.au/?id=e58a5250-8eb1-4b41-b950-295c843a1d12",
-    "lon": 147.88319,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch & Act - Sandy Flats Hill, Green Hills and Surrounds - Leave now if not prepared",
     "track_end": true
    },
    "TasALERT:Bushfire|Pine Scrub, Leeka & Mount Tanner and Surrounding Areas": {
