@@ -436,7 +436,8 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave-/107451878",
   "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
-  "https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370"
+  "https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370",
+  "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood"
  ],
  "sources": {
   "ABC News": {},
@@ -1116,6 +1117,24 @@
    }
   },
   "Guardian World": {
+   "Guardian World:https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-04T01:04:28.090780+00:00",
+    "history": [
+     "Hazard news · 4 Dec 12:04"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "More than 260 animals die at ranch in southern California amid flood waters",
+    "track_end": false
+   },
    "Guardian World:https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer": {
     "colour": 2001125,
     "emoji": "📰",
@@ -1303,23 +1322,6 @@
     "notify": false,
     "rank": 0,
     "title": "Large wildfire — GRASSHOPPER, OR, USA",
-    "track_end": true
-   },
-   "us:2026-ORUMF-000324": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-10-19T04:42:07.759122+00:00",
-    "history": [
-     "10,000+ ha · 19 Oct 15:42"
-    ],
-    "key": "us:2026-ORUMF-000324",
-    "lat": 45.7070059239597,
-    "level": "10,000+ ha",
-    "link": "https://inciweb.wildfire.gov/",
-    "lon": -118.269013783122,
-    "notify": false,
-    "rank": 0,
-    "title": "Large wildfire — Hagen, OR, USA",
     "track_end": true
    }
   },
