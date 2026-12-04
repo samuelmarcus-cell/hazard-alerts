@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1578313712249339976",
-  "map_hash": "4d693769d18d",
+  "attachment_id": "1578355452117393438",
+  "map_hash": "c1008102f086",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -1571,15 +1571,15 @@
      "Emergency Warning · 4 Dec 17:49"
     ],
     "key": "WA DFES:833974",
-    "lat": -32.219392994151136,
+    "lat": -32.22079153882903,
     "level": "Emergency Warning",
-    "link": "https://emergency.wa.gov.au/warnings/6b1267eb8eda86358864981b",
-    "lon": 115.85919131009834,
+    "link": "https://emergency.wa.gov.au/warnings/6b126aa309ca41ff854cd042",
+    "lon": 115.83675836117371,
     "message_id": "1578302385028075610",
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - THE SPECTACLES",
+    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - ANKETELL",
     "track_end": true
    }
   }
