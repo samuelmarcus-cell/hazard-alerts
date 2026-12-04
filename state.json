@@ -438,7 +438,8 @@
   "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
   "https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370",
   "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
-  "https://www.abc.net.au/news/2026-12-04/heatwave-health-impacts-and-safety-advice/107456208"
+  "https://www.abc.net.au/news/2026-12-04/heatwave-health-impacts-and-safety-advice/107456208",
+  "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger"
  ],
  "sources": {
   "ABC News": {
@@ -457,7 +458,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Here's what you need to know to stay safe in a heatwave",
+    "title": "How a heatwave can affect your health and what to do to stay safe",
     "track_end": false
    }
   },
@@ -1119,6 +1120,24 @@
    }
   },
   "Guardian World": {
+   "Guardian World:https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-04T03:35:00.288679+00:00",
+    "history": [
+     "Hazard news · 4 Dec 14:35"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
+    "track_end": false
+   },
    "Guardian World:https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood": {
     "colour": 2001125,
     "emoji": "📰",
