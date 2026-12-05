@@ -554,7 +554,26 @@
   },
   "BoM SA": {},
   "BoM TAS": {},
-  "BoM VIC": {},
+  "BoM VIC": {
+   "bom:http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml": {
+    "colour": 16088064,
+    "emoji": "🌊",
+    "first_seen": "2026-12-05T01:52:17.491849+00:00",
+    "history": [
+     "Warning · 5 Dec 12:52"
+    ],
+    "key": "bom:http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Moderate Flood Warning for the Loddon River",
+    "track_end": true
+   }
+  },
   "BoM WA": {
    "bom:http://reg.bom.gov.au/wa/warnings/fire2.shtml": {
     "colour": 16088064,
