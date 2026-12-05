@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1578782675722961036",
-  "map_hash": "969c86feb1f9",
+  "attachment_id": "1578790221531717902",
+  "map_hash": "7308528728b0",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -1493,10 +1493,10 @@
      "Emergency Warning · 5 Dec 20:22"
     ],
     "key": "WA DFES:834064",
-    "lat": -31.72784217797537,
+    "lat": -31.713123349885876,
     "level": "Emergency Warning",
     "link": "https://emergency.wa.gov.au/warnings/6b141901a5146194fd190f99",
-    "lon": 118.82753066547463,
+    "lon": 118.83402050111442,
     "message_id": "1578703283982180385",
     "news": false,
     "notify": true,
