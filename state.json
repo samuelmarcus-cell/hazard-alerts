@@ -1185,24 +1185,6 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-05T10:22:53.339758+00:00",
-    "history": [
-     "Hazard news · 5 Dec 21:22"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
     "colour": 2001125,
     "emoji": "📰",
