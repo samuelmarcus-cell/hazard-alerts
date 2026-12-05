@@ -914,24 +914,6 @@
    }
   },
   "GDACS": {
-   "gdacs:FL:1104239": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-12-03T08:47:44.667879+00:00",
-    "history": [
-     "Green · 3 Dec 19:47"
-    ],
-    "key": "gdacs:FL:1104239",
-    "lat": 6.1355349,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104239",
-    "lon": 100.3688217,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Malaysia",
-    "track_end": true
-   },
    "gdacs:FL:1104253": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -1004,24 +986,6 @@
     "title": "Flood — Türkiye",
     "track_end": true
    },
-   "gdacs:FL:1104297": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-12-01T08:57:43.495851+00:00",
-    "history": [
-     "Green · 1 Dec 19:57"
-    ],
-    "key": "gdacs:FL:1104297",
-    "lat": 8.5311839,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104297",
-    "lon": 98.864936,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Thailand",
-    "track_end": true
-   },
    "gdacs:FL:1104305": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -1038,24 +1002,6 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Argentina",
-    "track_end": true
-   },
-   "gdacs:FL:1104308": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-12-01T08:57:43.495851+00:00",
-    "history": [
-     "Green · 1 Dec 19:57"
-    ],
-    "key": "gdacs:FL:1104308",
-    "lat": 34.4459369,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104308",
-    "lon": 35.8672569,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Lebanon",
     "track_end": true
    },
    "gdacs:FL:1104310": {
@@ -1092,24 +1038,6 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Paraguay",
-    "track_end": true
-   },
-   "gdacs:FL:1104312": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-12-02T08:29:44.459216+00:00",
-    "history": [
-     "Green · 2 Dec 19:29"
-    ],
-    "key": "gdacs:FL:1104312",
-    "lat": 14.5517604,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104312",
-    "lon": 121.1195199,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Philippines",
     "track_end": true
    },
    "gdacs:FL:1104313": {
