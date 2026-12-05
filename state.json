@@ -449,7 +449,8 @@
   "https://www.abc.net.au/news/2026-12-05/bertram-the-spectacles-perth-bushfire-contained-firefighters/107465540",
   "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
   "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -509,6 +510,24 @@
     "notify": false,
     "rank": 0,
     "title": "Gaza families face winter storms in fragile, flooded tents",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1796479001": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-05T14:23:24.502086+00:00",
+    "history": [
+     "Hazard news · 6 Dec 01:23"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796479001",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
     "track_end": false
    }
   },
