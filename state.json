@@ -551,6 +551,24 @@
     "title": "Severe Thunderstorm Warning for parts of Southeast Coast and Darling Downs and Granite Belt Forecast Districts.",
     "track_end": true
    },
+   "bom:http://reg.bom.gov.au/products/IDQ21035.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-05T05:22:18.319894+00:00",
+    "history": [
+     "Warning · 5 Dec 16:22"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDQ21035.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDQ21035.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Scenic Rim and Gold Coast Council Areas.",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml": {
     "colour": 16088064,
     "emoji": "🌊",
@@ -611,6 +629,24 @@
    }
   },
   "BoM VIC": {
+   "bom:http://reg.bom.gov.au/vic/warnings/fire.shtml": {
+    "colour": 16088064,
+    "emoji": "🔥",
+    "first_seen": "2026-12-05T05:22:18.319894+00:00",
+    "history": [
+     "Warning · 5 Dec 16:22"
+    ],
+    "key": "bom:http://reg.bom.gov.au/vic/warnings/fire.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/vic/warnings/fire.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Fire Weather Warning for Mallee and Wimmera fire weather districts",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml": {
     "colour": 16088064,
     "emoji": "🌊",
