@@ -444,10 +444,30 @@
   "https://www.abc.net.au/news/2026-12-04/residents-in-kwinana-urged-to-leave-now-bushfire-warning-issued/107463990",
   "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
   "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+  "https://www.abc.net.au/news/2026-12-05/bushfires-continue-east-coast-flinders-island-tasmania/107465430"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-05/bushfires-continue-east-coast-flinders-island-tasmania/107465430": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-05T01:06:50.264189+00:00",
+    "history": [
+     "Hazard news · 5 Dec 12:06"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-05/bushfires-continue-east-coast-flinders-island-tasmania/107465430",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-05/bushfires-continue-east-coast-flinders-island-tasmania/107465430",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Bushfire containment continues on Tasmania's East Coast and Flinders Island",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
