@@ -445,10 +445,29 @@
   "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
   "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
   "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
-  "https://www.abc.net.au/news/2026-12-05/bushfires-continue-east-coast-flinders-island-tasmania/107465430"
+  "https://www.abc.net.au/news/2026-12-05/bushfires-continue-east-coast-flinders-island-tasmania/107465430",
+  "https://www.abc.net.au/news/2026-12-05/bertram-the-spectacles-perth-bushfire-contained-firefighters/107465540"
  ],
  "sources": {
   "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-05/bertram-the-spectacles-perth-bushfire-contained-firefighters/107465540": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-05T01:37:17.906668+00:00",
+    "history": [
+     "Hazard news · 5 Dec 12:37"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-05/bertram-the-spectacles-perth-bushfire-contained-firefighters/107465540",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-05/bertram-the-spectacles-perth-bushfire-contained-firefighters/107465540",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Fire in Perth's south contained as warm conditions persist",
+    "track_end": false
+   },
    "abc:https://www.abc.net.au/news/2026-12-05/bushfires-continue-east-coast-flinders-island-tasmania/107465430": {
     "colour": 2001125,
     "emoji": "📰",
@@ -1039,10 +1058,10 @@
      "Green · 4 Dec 20:35"
     ],
     "key": "gdacs:TC:1001353",
-    "lat": -5.35,
+    "lat": -5.18,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-    "lon": 87.11,
+    "lon": 87.15,
     "news": false,
     "notify": false,
     "rank": 0,
