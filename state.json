@@ -1107,24 +1107,6 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-04T03:35:00.288679+00:00",
-    "history": [
-     "Hazard news · 4 Dec 14:35"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
     "colour": 2001125,
     "emoji": "📰",
