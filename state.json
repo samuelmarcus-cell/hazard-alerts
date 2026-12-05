@@ -471,26 +471,7 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796418325": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-04T21:36:49.725982+00:00",
-    "history": [
-     "Hazard news · 5 Dec 08:36"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796418325",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {
    "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#1": {
     "colour": 2001125,
@@ -667,6 +648,24 @@
    }
   },
   "BoM WA": {
+   "bom:http://reg.bom.gov.au/products/IDW21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-05T08:52:53.592813+00:00",
+    "history": [
+     "Warning · 5 Dec 19:52"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDW21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDW21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Goldfields, South East Coastal, Great Southern, Central Wheat Belt and South Coastal districts.",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/wa/warnings/fire2.shtml": {
     "colour": 16088064,
     "emoji": "🔥",
