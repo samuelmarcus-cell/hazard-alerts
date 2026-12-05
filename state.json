@@ -1237,7 +1237,26 @@
     "track_end": false
    }
   },
-  "NSW RFS": {},
+  "NSW RFS": {
+   "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/688716": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-05T08:22:53.967822+00:00",
+    "history": [
+     "Watch and Act · 5 Dec 19:22"
+    ],
+    "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/688716",
+    "lat": -34.49189999999993,
+    "level": "Watch and Act",
+    "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+    "lon": 147.5609700000001,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: TRIGALONG RD, TEMORA",
+    "track_end": true
+   }
+  },
   "QLD Fire": {},
   "SA CFS": {},
   "TasALERT": {
