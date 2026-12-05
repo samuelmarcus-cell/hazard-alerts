@@ -907,7 +907,45 @@
    }
   },
   "Concurrent events": {},
-  "Fire danger (NSW)": {},
+  "Fire danger (NSW)": {
+   "fdr:NSW:2026-12-07": {
+    "attachment_id": null,
+    "colour": 16088064,
+    "embed": {
+     "color": 16088064,
+     "description": "2 district(s) forecast Extreme or higher.",
+     "fields": [
+      {
+       "inline": true,
+       "name": "Extreme",
+       "value": "Lower Central West Plains, Upper Central West Plains"
+      }
+     ],
+     "footer": {
+      "text": "Fire danger (NSW)"
+     },
+     "timestamp": "2026-12-05T13:23:42.737289+00:00",
+     "title": "🔥 Extreme fire danger forecast — NSW, Mon 7 Dec",
+     "url": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-12-05T13:23:24.655765+00:00",
+    "history": [
+     "Extreme · 6 Dec 00:23"
+    ],
+    "key": "fdr:NSW:2026-12-07",
+    "lat": null,
+    "level": "Extreme",
+    "link": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans",
+    "lon": null,
+    "message_id": "1578763804051898551",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "Extreme fire danger forecast — NSW, Mon 7 Dec",
+    "track_end": false
+   }
+  },
   "Fire danger (VIC)": {
    "fdr:VIC:2026-12-06": {
     "attachment_id": null,
@@ -1190,10 +1228,10 @@
      "Green · 4 Dec 20:35"
     ],
     "key": "gdacs:TC:1001353",
-    "lat": -5.21,
+    "lat": -4.99,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-    "lon": 86.14,
+    "lon": 85.95,
     "news": false,
     "notify": false,
     "rank": 0,
