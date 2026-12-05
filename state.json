@@ -447,7 +447,8 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-05/bushfires-continue-east-coast-flinders-island-tasmania/107465430",
   "https://www.abc.net.au/news/2026-12-05/bertram-the-spectacles-perth-bushfire-contained-firefighters/107465540",
-  "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
+  "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding"
  ],
  "sources": {
   "ABC News": {
@@ -1200,6 +1201,24 @@
    }
   },
   "Guardian World": {
+   "Guardian World:https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-05T10:22:53.339758+00:00",
+    "history": [
+     "Hazard news · 5 Dec 21:22"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
+    "track_end": false
+   },
    "Guardian World:https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
     "colour": 2001125,
     "emoji": "📰",
