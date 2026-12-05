@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1578536916326809861",
-  "map_hash": "e7132e547021",
+  "attachment_id": "1578703295155806299",
+  "map_hash": "0c4c610799a1",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -1392,21 +1392,56 @@
   },
   "WA DFES": {
    "WA DFES:834064": {
-    "colour": 16361509,
+    "attachment_id": "1578703284120723466",
+    "colour": 13840175,
+    "embed": {
+     "color": 13840175,
+     "description": "A Bushfire Watch and Act is in place for people in SOUTH BODALLIN and surrounding suburbs in the SHIRES OF YILGARN, WESTONIA and MERREDIN.",
+     "fields": [
+      {
+       "inline": false,
+       "name": "Area",
+       "value": "A Bushfire Watch and Act is in place for people in SOUTH BODALLIN and\nsurrounding suburbs in the SHIRES OF YILGARN, WESTONIA and MERREDIN."
+      },
+      {
+       "inline": true,
+       "name": "Type",
+       "value": "Bushfire"
+      },
+      {
+       "inline": false,
+       "name": "History",
+       "value": "Watch and Act · 5 Dec 13:52\nEmergency Warning · 5 Dec 20:22"
+      },
+      {
+       "inline": false,
+       "name": "Map",
+       "value": "[Open map](https://www.openstreetmap.org/?mlat=-31.6115&mlon=118.7971#map=8/-31.6115/118.7971)"
+      }
+     ],
+     "footer": {
+      "text": "WA DFES"
+     },
+     "timestamp": "2026-12-05T09:23:13.522750+00:00",
+     "title": "🔥 EMERGENCY WARNING: Bushfire Emergency Warning TOO LATE TO LEAVE - SOUTH BODALLIN, CARRABIN, MOUNT HAMPTON AND SOUTH BURRACOPPIN.",
+     "url": "https://emergency.wa.gov.au/warnings/6b137250709974804e99ff1b"
+    },
     "emoji": "🔥",
     "first_seen": "2026-12-05T02:52:18.279921+00:00",
     "history": [
-     "Watch and Act · 5 Dec 13:52"
+     "Watch and Act · 5 Dec 13:52",
+     "Emergency Warning · 5 Dec 20:22"
     ],
     "key": "WA DFES:834064",
     "lat": -31.61147120101227,
-    "level": "Watch and Act",
+    "level": "Emergency Warning",
     "link": "https://emergency.wa.gov.au/warnings/6b137250709974804e99ff1b",
     "lon": 118.79710778133926,
+    "message_id": "1578703283982180385",
     "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act PREPARE TO LEAVE - SOUTH BODALLIN, CARRABIN, MOUNT HAMPTON AND SOUTH BURRACOPPIN.",
+    "notify": true,
+    "rank": 1,
+    "title": "EMERGENCY WARNING: Bushfire Emergency Warning TOO LATE TO LEAVE - SOUTH BODALLIN, CARRABIN, MOUNT HAMPTON AND SOUTH BURRACOPPIN.",
     "track_end": true
    }
   }
