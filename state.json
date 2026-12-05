@@ -1297,8 +1297,46 @@
     "track_end": true
    }
   },
-  "VicEmergency": {},
-  "WA DFES": {}
+  "VicEmergency": {
+   "VicEmergency:43918": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-05T02:52:18.279921+00:00",
+    "history": [
+     "Watch and Act · 5 Dec 13:52"
+    ],
+    "key": "VicEmergency:43918",
+    "lat": -36.08375000000001,
+    "level": "Watch and Act",
+    "link": "",
+    "lon": 143.70125000000002,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch & Act",
+    "track_end": true
+   }
+  },
+  "WA DFES": {
+   "WA DFES:834064": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-05T02:52:18.279921+00:00",
+    "history": [
+     "Watch and Act · 5 Dec 13:52"
+    ],
+    "key": "WA DFES:834064",
+    "lat": -31.612769867918004,
+    "level": "Watch and Act",
+    "link": "https://emergency.wa.gov.au/warnings/6b137250709974804e99ff1b",
+    "lon": 118.80549539837074,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act PREPARE TO LEAVE - SOUTH BODALLIN, CARRABIN, MOUNT HAMPTON AND SOUTH BURRACOPPIN.",
+    "track_end": true
+   }
+  }
  },
  "version": 2
 }
