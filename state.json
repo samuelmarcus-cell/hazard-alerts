@@ -533,6 +533,24 @@
   "BoM NSW/ACT": {},
   "BoM NT": {},
   "BoM QLD": {
+   "bom:http://reg.bom.gov.au/products/IDQ21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-05T05:07:17.931269+00:00",
+    "history": [
+     "Warning · 5 Dec 16:07"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDQ21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Southeast Coast and Darling Downs and Granite Belt Forecast Districts.",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml": {
     "colour": 16088064,
     "emoji": "🌊",
@@ -552,8 +570,46 @@
     "track_end": true
    }
   },
-  "BoM SA": {},
-  "BoM TAS": {},
+  "BoM SA": {
+   "bom:http://reg.bom.gov.au/products/IDS21037.shtml": {
+    "colour": 16088064,
+    "emoji": "🌬️",
+    "first_seen": "2026-12-05T05:07:17.931269+00:00",
+    "history": [
+     "Warning · 5 Dec 16:07"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDS21037.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDS21037.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Weather Warning for parts of Flinders, North West Pastoral and North East Pastoral districts.",
+    "track_end": true
+   }
+  },
+  "BoM TAS": {
+   "bom:http://reg.bom.gov.au/products/IDT21037.shtml": {
+    "colour": 16088064,
+    "emoji": "🌬️",
+    "first_seen": "2026-12-05T05:07:17.931269+00:00",
+    "history": [
+     "Warning · 5 Dec 16:07"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDT21037.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDT21037.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Weather Warning for East Coast and parts of North East, Central North and Midlands Forecast Districts.",
+    "track_end": true
+   }
+  },
   "BoM VIC": {
    "bom:http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml": {
     "colour": 16088064,
