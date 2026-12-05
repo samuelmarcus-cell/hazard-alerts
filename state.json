@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1578816644673966211",
-  "map_hash": "60c1f2e5201f",
+  "attachment_id": "1578828091969769472",
+  "map_hash": "26ba4bd16d2f",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -453,47 +453,10 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss"
  ],
  "sources": {
-  "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-05/bertram-the-spectacles-perth-bushfire-contained-firefighters/107465540": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-05T01:37:17.906668+00:00",
-    "history": [
-     "Hazard news · 5 Dec 12:37"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-05/bertram-the-spectacles-perth-bushfire-contained-firefighters/107465540",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-05/bertram-the-spectacles-perth-bushfire-contained-firefighters/107465540",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Fire in Perth's south contained as warm conditions persist",
-    "track_end": false
-   }
-  },
+  "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796467629": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-05T11:22:53.446328+00:00",
-    "history": [
-     "Hazard news · 5 Dec 22:22"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796467629",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Gaza families face winter storms in fragile, flooded tents",
-    "track_end": false
-   },
    "Al Jazeera:https://www.aljazeera.com/?t=1796479001": {
     "colour": 2001125,
     "emoji": "📰",
@@ -1475,15 +1438,15 @@
      "Emergency Warning · 5 Dec 20:22"
     ],
     "key": "WA DFES:834064",
-    "lat": -31.556964905320633,
+    "lat": -31.473882122203527,
     "level": "Emergency Warning",
-    "link": "https://emergency.wa.gov.au/warnings/6b137250709974804e99ff1b",
-    "lon": 118.89063834582743,
+    "link": "https://emergency.wa.gov.au/warnings/6b143459529cc8f6f9ee21ff",
+    "lon": 118.85405329913351,
     "message_id": "1578703283982180385",
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "EMERGENCY WARNING: Bushfire Emergency Warning LEAVE NOW - SOUTH BODALLIN, CARRABIN, MOUNT HAMPTON, BODALLIN, MOORINE ROCK, DULYABIN AND SOUTH BURRACOPPIN",
+    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - BODALLIN, CARRABIN, DULYALBIN, MOORINE ROCK, MOUNT HAMPTON, SOUTH BODALLIN, SOUTH BURRACOPPIN, TANDEGIN AND WALGOOLAN",
     "track_end": true
    },
    "WA DFES:834192": {
