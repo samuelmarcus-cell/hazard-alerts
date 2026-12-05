@@ -467,24 +467,6 @@
     "rank": 0,
     "title": "Fire in Perth's south contained as warm conditions persist",
     "track_end": false
-   },
-   "abc:https://www.abc.net.au/news/2026-12-05/bushfires-continue-east-coast-flinders-island-tasmania/107465430": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-05T01:06:50.264189+00:00",
-    "history": [
-     "Hazard news · 5 Dec 12:06"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-05/bushfires-continue-east-coast-flinders-island-tasmania/107465430",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-05/bushfires-continue-east-coast-flinders-island-tasmania/107465430",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Bushfire containment continues on Tasmania's East Coast and Flinders Island",
-    "track_end": false
    }
   },
   "ACT ESA": {},
