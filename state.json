@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1578828091969769472",
-  "map_hash": "26ba4bd16d2f",
+  "attachment_id": "1578873408488214528",
+  "map_hash": "60c1f2e5201f",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -1420,15 +1420,15 @@
      "Emergency Warning · 5 Dec 20:22"
     ],
     "key": "WA DFES:834064",
-    "lat": -31.473882122203527,
+    "lat": -31.556964905320633,
     "level": "Emergency Warning",
-    "link": "https://emergency.wa.gov.au/warnings/6b143459529cc8f6f9ee21ff",
-    "lon": 118.85405329913351,
+    "link": "https://emergency.wa.gov.au/warnings/6b137250709974804e99ff1b",
+    "lon": 118.89063834582743,
     "message_id": "1578703283982180385",
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - BODALLIN, CARRABIN, DULYALBIN, MOORINE ROCK, MOUNT HAMPTON, SOUTH BODALLIN, SOUTH BURRACOPPIN, TANDEGIN AND WALGOOLAN",
+    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - SOUTH BODALLIN, CARRABIN, MOUNT HAMPTON, BODALLIN, MOORINE ROCK, DULYABIN AND SOUTH BURRACOPPIN",
     "track_end": true
    },
    "WA DFES:834192": {
