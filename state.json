@@ -1095,10 +1095,10 @@
      "Green · 4 Dec 02:18"
     ],
     "key": "gdacs:TC:1001354",
-    "lat": -11.2,
+    "lat": -11.0,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001354",
-    "lon": 171.5,
+    "lon": 169.0,
     "news": false,
     "notify": false,
     "rank": 0,
