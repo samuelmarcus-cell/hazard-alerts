@@ -498,7 +498,26 @@
    }
   },
   "BBC World": {},
-  "BoM NSW/ACT": {},
+  "BoM NSW/ACT": {
+   "bom:http://reg.bom.gov.au/products/IDN21037.shtml": {
+    "colour": 16088064,
+    "emoji": "🌬️",
+    "first_seen": "2026-12-05T23:39:25.821659+00:00",
+    "history": [
+     "Warning · 6 Dec 10:39"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDN21037.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDN21037.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Weather Warning for parts of Northern Rivers, Mid North Coast, Hunter, Metropolitan, Illawarra and South Coast Forecast Districts.",
+    "track_end": true
+   }
+  },
   "BoM NT": {},
   "BoM QLD": {
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml": {
