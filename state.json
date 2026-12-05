@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1578703295155806299",
-  "map_hash": "0c4c610799a1",
+  "attachment_id": "1578710821410709514",
+  "map_hash": "28b5ed8c938c",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -446,7 +446,8 @@
   "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
   "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-05/bushfires-continue-east-coast-flinders-island-tasmania/107465430",
-  "https://www.abc.net.au/news/2026-12-05/bertram-the-spectacles-perth-bushfire-contained-firefighters/107465540"
+  "https://www.abc.net.au/news/2026-12-05/bertram-the-spectacles-perth-bushfire-contained-firefighters/107465540",
+  "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -471,7 +472,26 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {},
+  "Al Jazeera": {
+   "Al Jazeera:https://www.aljazeera.com/?t=1796459077": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-05T09:52:54.027529+00:00",
+    "history": [
+     "Hazard news · 5 Dec 20:52"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796459077",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
+    "track_end": false
+   }
+  },
   "BBC Asia": {
    "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#1": {
     "colour": 2001125,
@@ -1433,10 +1453,10 @@
      "Emergency Warning · 5 Dec 20:22"
     ],
     "key": "WA DFES:834064",
-    "lat": -31.61147120101227,
+    "lat": -31.66229510353056,
     "level": "Emergency Warning",
     "link": "https://emergency.wa.gov.au/warnings/6b137250709974804e99ff1b",
-    "lon": 118.79710778133926,
+    "lon": 118.83531484445052,
     "message_id": "1578703283982180385",
     "news": false,
     "notify": true,
