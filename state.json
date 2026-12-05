@@ -585,7 +585,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Scenic Rim and Gold Coast Council Areas.",
+    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Ipswich, Scenic Rim, Lockyer Valley and Southern Downs Council Areas.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml": {
@@ -624,6 +624,24 @@
     "notify": false,
     "rank": 0,
     "title": "Severe Weather Warning for parts of Flinders, North West Pastoral and North East Pastoral districts.",
+    "track_end": true
+   },
+   "bom:http://reg.bom.gov.au/sa/warnings/fire.shtml": {
+    "colour": 16088064,
+    "emoji": "🔥",
+    "first_seen": "2026-12-05T05:52:17.514696+00:00",
+    "history": [
+     "Warning · 5 Dec 16:52"
+    ],
+    "key": "bom:http://reg.bom.gov.au/sa/warnings/fire.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/sa/warnings/fire.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Fire Weather Warning for West Coast, Eastern Eyre Peninsula, Lower Eyre Peninsula, Mid North, Mount Lofty Ranges, Yorke Peninsula, Riverland, Murraylands and Upper South East fire weather districts",
     "track_end": true
    }
   },
@@ -1419,10 +1437,10 @@
      "Watch and Act · 5 Dec 13:52"
     ],
     "key": "WA DFES:834064",
-    "lat": -31.612769867918004,
+    "lat": -31.61147120101227,
     "level": "Watch and Act",
     "link": "https://emergency.wa.gov.au/warnings/6b137250709974804e99ff1b",
-    "lon": 118.80549539837074,
+    "lon": 118.79710778133926,
     "news": false,
     "notify": false,
     "rank": 0,
