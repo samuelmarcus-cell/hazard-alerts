@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1578737257597378691",
-  "map_hash": "1eedc8457c44",
+  "attachment_id": "1578748693610504234",
+  "map_hash": "28b5ed8c938c",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -1473,15 +1473,15 @@
      "Emergency Warning · 5 Dec 20:22"
     ],
     "key": "WA DFES:834064",
-    "lat": -31.590792885149064,
+    "lat": -31.66229510353056,
     "level": "Emergency Warning",
     "link": "https://emergency.wa.gov.au/warnings/6b137250709974804e99ff1b",
-    "lon": 118.93364134626376,
+    "lon": 118.83531484445052,
     "message_id": "1578703283982180385",
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "EMERGENCY WARNING: Bushfire Emergency Warning TOO LATE TO LEAVE - SOUTH BODALLIN, CARRABIN, MOUNT HAMPTON, DULYALBIN AND SOUTH BURRACOPPIN.",
+    "title": "EMERGENCY WARNING: Bushfire Emergency Warning TOO LATE TO LEAVE - SOUTH BODALLIN, CARRABIN, MOUNT HAMPTON, BODALLIN, MOORINE ROCK, DULYABIN AND SOUTH BURRACOPPIN",
     "track_end": true
    }
   }
