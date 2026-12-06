@@ -585,26 +585,7 @@
    }
   },
   "BoM NT": {},
-  "BoM QLD": {
-   "bom:http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml": {
-    "colour": 16088064,
-    "emoji": "🌊",
-    "first_seen": "2026-11-27T01:52:39.811761+00:00",
-    "history": [
-     "Warning · 27 Nov 12:52"
-    ],
-    "key": "bom:http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Moderate Flood Warning for the Bulloo River",
-    "track_end": true
-   }
-  },
+  "BoM QLD": {},
   "BoM SA": {
    "bom:http://reg.bom.gov.au/sa/warnings/fire2.shtml": {
     "colour": 16088064,
