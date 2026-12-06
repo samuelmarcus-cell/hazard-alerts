@@ -540,6 +540,24 @@
   },
   "BBC World": {},
   "BoM NSW/ACT": {
+   "bom:http://reg.bom.gov.au/nsw/warnings/fire.shtml": {
+    "colour": 16088064,
+    "emoji": "🔥",
+    "first_seen": "2026-12-06T05:24:54.190489+00:00",
+    "history": [
+     "Warning · 6 Dec 16:24"
+    ],
+    "key": "bom:http://reg.bom.gov.au/nsw/warnings/fire.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/nsw/warnings/fire.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Fire Weather Warning for Upper Central West Plains and Lower Central West Plains fire weather districts",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/products/IDN21037.shtml": {
     "colour": 16088064,
     "emoji": "🌬️",
