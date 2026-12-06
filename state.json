@@ -482,44 +482,7 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796521858": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-06T04:09:53.288742+00:00",
-    "history": [
-     "Hazard news · 6 Dec 15:09"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796521858",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
-    "track_end": false
-   },
-   "Al Jazeera:https://www.aljazeera.com/?t=1796528688": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-06T06:09:53.545934+00:00",
-    "history": [
-     "Hazard news · 6 Dec 17:09"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796528688",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {
    "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#1": {
     "colour": 2001125,
@@ -601,24 +564,6 @@
    }
   },
   "BoM SA": {
-   "bom:http://reg.bom.gov.au/sa/warnings/fire.shtml": {
-    "colour": 16088064,
-    "emoji": "🔥",
-    "first_seen": "2026-12-05T05:52:17.514696+00:00",
-    "history": [
-     "Warning · 5 Dec 16:52"
-    ],
-    "key": "bom:http://reg.bom.gov.au/sa/warnings/fire.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/sa/warnings/fire.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Fire Weather Warning for West Coast, Eastern Eyre Peninsula, Lower Eyre Peninsula, Mid North, Mount Lofty Ranges, Yorke Peninsula, Riverland, Murraylands and Upper South East fire weather districts",
-    "track_end": true
-   },
    "bom:http://reg.bom.gov.au/sa/warnings/fire2.shtml": {
     "colour": 16088064,
     "emoji": "🔥",
