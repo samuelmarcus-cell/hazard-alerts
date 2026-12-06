@@ -601,24 +601,6 @@
    }
   },
   "BoM SA": {
-   "bom:http://reg.bom.gov.au/products/IDS21037.shtml": {
-    "colour": 16088064,
-    "emoji": "🌬️",
-    "first_seen": "2026-12-05T05:07:17.931269+00:00",
-    "history": [
-     "Warning · 5 Dec 16:07"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDS21037.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDS21037.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe Weather Warning for parts of West Coast, Eastern Eyre Peninsula, Flinders, North West Pastoral and North East Pastoral districts.",
-    "track_end": true
-   },
    "bom:http://reg.bom.gov.au/sa/warnings/fire.shtml": {
     "colour": 16088064,
     "emoji": "🔥",
@@ -658,24 +640,6 @@
   },
   "BoM TAS": {},
   "BoM VIC": {
-   "bom:http://reg.bom.gov.au/vic/warnings/fire.shtml": {
-    "colour": 16088064,
-    "emoji": "🔥",
-    "first_seen": "2026-12-05T05:22:18.319894+00:00",
-    "history": [
-     "Warning · 5 Dec 16:22"
-    ],
-    "key": "bom:http://reg.bom.gov.au/vic/warnings/fire.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/vic/warnings/fire.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Fire Weather Warning for Mallee and Wimmera fire weather districts",
-    "track_end": true
-   },
    "bom:http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml": {
     "colour": 16088064,
     "emoji": "🌊",
