@@ -634,6 +634,24 @@
     "rank": 0,
     "title": "Fire Weather Warning for West Coast, Eastern Eyre Peninsula, Lower Eyre Peninsula, Mid North, Mount Lofty Ranges, Yorke Peninsula, Riverland, Murraylands and Upper South East fire weather districts",
     "track_end": true
+   },
+   "bom:http://reg.bom.gov.au/sa/warnings/fire2.shtml": {
+    "colour": 16088064,
+    "emoji": "🔥",
+    "first_seen": "2026-12-06T05:39:54.355690+00:00",
+    "history": [
+     "Warning · 6 Dec 16:39"
+    ],
+    "key": "bom:http://reg.bom.gov.au/sa/warnings/fire2.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/sa/warnings/fire2.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Fire Weather Warning for North East Pastoral fire weather district",
+    "track_end": true
    }
   },
   "BoM TAS": {
