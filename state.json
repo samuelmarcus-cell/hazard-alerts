@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1578952788497404106",
-  "map_hash": "bcfcf9ad8695",
+  "attachment_id": "1578986913358946485",
+  "map_hash": "735248ce5169",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -454,7 +454,8 @@
   "https://www.abc.net.au/news/2026-12-06/tas-bushfire-outlook-tfs-preparedness/107442498",
   "https://www.abc.net.au/news/2026-12-06/fire-crews-conduct-back-burning-tasmania-east-coast-sunday/107466994",
   "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
-  "https://www.abc.net.au/news/2026-12-06/artificial-intelligence-cameras-bushfire-smoke-western-australia/107458174"
+  "https://www.abc.net.au/news/2026-12-06/artificial-intelligence-cameras-bushfire-smoke-western-australia/107458174",
+  "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -496,6 +497,24 @@
     "notify": false,
     "rank": 0,
     "title": "Cars swept away as floods devastate Portugal’s Azores",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1796521858": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-06T04:09:53.288742+00:00",
+    "history": [
+     "Hazard news · 6 Dec 15:09"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796521858",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
     "track_end": false
    }
   },
@@ -1178,51 +1197,40 @@
   "QLD Fire": {},
   "SA CFS": {},
   "TasALERT": {
-   "TasALERT:Bushfire|Killiecrankie, Mt Killiecrankie Recreation Area": {
-    "attachment_id": "1575671981922058260",
-    "colour": 13840175,
-    "embed": {
-     "color": 13840175,
-     "description": "Tasmania Fire Service has issued a Bushfire Emergency Warning for Killiecrankie , Mt Killiecrankie Recreation Area and Surrounds - Too late to leave.An uncontrolled bushfire at Killiecrankie , Mt Killiecrankie Recreation Area and Surrounds is travelling towards Killiecrankie, Mt Killiecrankie Recreation Area and could put lives in danger and threaten homes.Thick smoke, and showers of embers may cause fires around you.Spot fires may threaten your home before the main fire arrives.Tasmania Fire Se",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Area",
-       "value": "Killiecrankie, Mt Killiecrankie Recreation Area"
-      },
-      {
-       "inline": true,
-       "name": "Type",
-       "value": "Bushfire"
-      },
-      {
-       "inline": false,
-       "name": "Map",
-       "value": "[Open map](https://www.openstreetmap.org/?mlat=-39.8126&mlon=147.8819#map=8/-39.8126/147.8819)"
-      }
-     ],
-     "footer": {
-      "text": "TasALERT"
-     },
-     "timestamp": "2026-11-27T00:37:54.427926+00:00",
-     "title": "🔥 EMERGENCY WARNING: Bushfire Emergency Warning - Killiecrankie , Mt Killiecrankie Recreation Area and Surrounds - Too late to leave",
-     "url": "https://alert.tas.gov.au/?id=dbfd8242-db1e-4eb9-9482-4f35d7b40dbf"
-    },
+   "TasALERT:Bushfire|Killiecrankie and Mt Killiecrankie Recreation Area": {
+    "colour": 16361509,
     "emoji": "🔥",
-    "first_seen": "2026-11-27T00:37:40.033411+00:00",
+    "first_seen": "2026-12-06T04:09:53.288742+00:00",
     "history": [
-     "Emergency Warning · 27 Nov 11:37"
+     "Watch and Act · 6 Dec 15:09"
     ],
-    "key": "TasALERT:Bushfire|Killiecrankie, Mt Killiecrankie Recreation Area",
-    "lat": -39.85441,
-    "level": "Emergency Warning",
-    "link": "https://alert.tas.gov.au/?id=f05476b9-a6d4-4343-a54d-fe03988cb39b",
-    "lon": 147.93675,
-    "message_id": "1575671982626967662",
+    "key": "TasALERT:Bushfire|Killiecrankie and Mt Killiecrankie Recreation Area",
+    "lat": -39.83044,
+    "level": "Watch and Act",
+    "link": "https://alert.tas.gov.au/?id=c74f4eac-b448-481a-ba29-14663e79a59f",
+    "lon": 147.86647,
     "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Watch and Act: Bushfire Watch and Act - Killiecrankie, Mt Killiecrankie Recreation Area, Mt Boyes and Surrounds - Monitor conditions as they are changing",
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act - Killiecrankie and Mt Killiecrankie Recreation Area - Monitor conditions as they are changing",
+    "track_end": true
+   },
+   "TasALERT:Bushfire|Mt Boyes and Surrounds": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-06T04:09:53.288742+00:00",
+    "history": [
+     "Watch and Act · 6 Dec 15:09"
+    ],
+    "key": "TasALERT:Bushfire|Mt Boyes and Surrounds",
+    "lat": -39.89811,
+    "level": "Watch and Act",
+    "link": "https://alert.tas.gov.au/?id=db5188be-fb86-4402-befe-4d535ee86757",
+    "lon": 147.92556,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act - Mt Boyes and Surrounds - Monitor conditions as they are changing",
     "track_end": true
    },
    "TasALERT:Bushfire|Pine Scrub, Leeka & Mount Tanner and Surrounding Areas": {
