@@ -1346,14 +1346,14 @@
    }
   },
   "VicEmergency": {
-   "VicEmergency:43918": {
+   "VicEmergency:43921": {
     "colour": 16361509,
     "emoji": "🔥",
-    "first_seen": "2026-12-05T02:52:18.279921+00:00",
+    "first_seen": "2026-12-06T02:24:25.961357+00:00",
     "history": [
-     "Watch and Act · 5 Dec 13:52"
+     "Watch and Act · 6 Dec 13:24"
     ],
-    "key": "VicEmergency:43918",
+    "key": "VicEmergency:43921",
     "lat": -36.08375000000001,
     "level": "Watch and Act",
     "link": "",
