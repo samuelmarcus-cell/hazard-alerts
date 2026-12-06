@@ -493,24 +493,6 @@
     "rank": 0,
     "title": "Back-burning planned for Tasmanian bushfire ahead of severe winds",
     "track_end": false
-   },
-   "abc:https://www.abc.net.au/news/2026-12-06/tas-bushfire-outlook-tfs-preparedness/107442498": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-05T21:23:54.448579+00:00",
-    "history": [
-     "Hazard news · 6 Dec 08:23"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-06/tas-bushfire-outlook-tfs-preparedness/107442498",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-06/tas-bushfire-outlook-tfs-preparedness/107442498",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "What to know as Tasmania heads into bushfire season",
-    "track_end": false
    }
   },
   "ACT ESA": {},
