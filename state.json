@@ -459,7 +459,8 @@
   "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
   "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east",
   "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
+  "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff"
  ],
  "sources": {
   "ABC News": {},
@@ -1066,6 +1067,24 @@
    }
   },
   "Guardian World": {
+   "Guardian World:https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-06T20:26:25.269302+00:00",
+    "history": [
+     "Hazard news · 7 Dec 07:26"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Southern California beaches close after storm-related sewage spills into ocean",
+    "track_end": false
+   },
    "Guardian World:https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south": {
     "colour": 2001125,
     "emoji": "📰",
