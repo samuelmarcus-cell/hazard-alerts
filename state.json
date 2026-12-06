@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1578986913358946485",
-  "map_hash": "735248ce5169",
+  "attachment_id": "1579054859129192530",
+  "map_hash": "e02a94720334",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -1481,53 +1481,6 @@
     "notify": true,
     "rank": 1,
     "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - SOUTH BODALLIN, CARRABIN, MOUNT HAMPTON, BODALLIN, MOORINE ROCK, DULYABIN AND SOUTH BURRACOPPIN",
-    "track_end": true
-   },
-   "WA DFES:834192": {
-    "attachment_id": "1578752472594383029",
-    "colour": 13840175,
-    "embed": {
-     "color": 13840175,
-     "description": "There is a HAZMAT Fire at the Narrogin Waste Facility in the SHIRE OF NARROGIN.",
-     "fields": [
-      {
-       "inline": false,
-       "name": "Area",
-       "value": "There is a HAZMAT Fire at the Narrogin Waste Facility in the SHIRE OF NARROGIN."
-      },
-      {
-       "inline": true,
-       "name": "Type",
-       "value": "Chemical"
-      },
-      {
-       "inline": false,
-       "name": "Map",
-       "value": "[Open map](https://www.openstreetmap.org/?mlat=-32.9114&mlon=117.1539#map=8/-32.9114/117.1539)"
-      }
-     ],
-     "footer": {
-      "text": "WA DFES"
-     },
-     "timestamp": "2026-12-05T12:38:40.844581+00:00",
-     "title": "⚠️ EMERGENCY WARNING: Hazmat General Warning HAZMAT FIRE AT THE NARROGIN WASTE FACILITY IMPACTING RESIDENTS IN HILLSIDE, MINIGIN AND NARROGIN IN THE SHIRE OF NARROGIN.",
-     "url": "https://emergency.wa.gov.au/warnings/6b1402deec4b67541ee09983"
-    },
-    "emoji": "⚠️",
-    "first_seen": "2026-12-05T12:38:24.790149+00:00",
-    "history": [
-     "Emergency Warning · 5 Dec 23:38"
-    ],
-    "key": "WA DFES:834192",
-    "lat": -32.90732591389319,
-    "level": "Emergency Warning",
-    "link": "https://emergency.wa.gov.au/warnings/6b1402deec4b67541ee09983",
-    "lon": 117.1499230582753,
-    "message_id": "1578752472439062600",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "EMERGENCY WARNING: Hazmat General Warning HAZMAT FIRE IN MINIGIN AND NARROGIN",
     "track_end": true
    }
   }
