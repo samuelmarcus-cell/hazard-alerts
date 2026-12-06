@@ -483,24 +483,6 @@
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796516292": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-06T00:54:25.791103+00:00",
-    "history": [
-     "Hazard news · 6 Dec 11:54"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796516292",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Cars swept away as floods devastate Portugal’s Azores",
-    "track_end": false
-   },
    "Al Jazeera:https://www.aljazeera.com/?t=1796521858": {
     "colour": 2001125,
     "emoji": "📰",
