@@ -905,24 +905,6 @@
     "title": "Flood — Indonesia",
     "track_end": true
    },
-   "gdacs:FL:1104259": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-11-27T09:08:11.603370+00:00",
-    "history": [
-     "Green · 27 Nov 20:08"
-    ],
-    "key": "gdacs:FL:1104259",
-    "lat": -7.0,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104259",
-    "lon": -76.833333,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Peru",
-    "track_end": true
-   },
    "gdacs:FL:1104290": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -1011,24 +993,6 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Paraguay",
-    "track_end": true
-   },
-   "gdacs:FL:1104313": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-12-04T09:35:50.783380+00:00",
-    "history": [
-     "Green · 4 Dec 20:35"
-    ],
-    "key": "gdacs:FL:1104313",
-    "lat": 19.2065207,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104313",
-    "lon": -98.8656694,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Mexico",
     "track_end": true
    },
    "gdacs:FL:1104314": {
