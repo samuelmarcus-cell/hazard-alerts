@@ -460,7 +460,9 @@
   "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east",
   "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
   "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
-  "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff"
+  "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
+  "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {},
@@ -484,6 +486,24 @@
     "rank": 0,
     "title": "Flash floods tear through villages in Indonesia’s Aceh",
     "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1796586656": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-06T21:41:24.774917+00:00",
+    "history": [
+     "Hazard news · 7 Dec 08:41"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796586656",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Five children killed as landslide buries family home in Ecuador",
+    "track_end": false
    }
   },
   "BBC Asia": {
@@ -506,7 +526,26 @@
     "track_end": false
    }
   },
-  "BBC World": {},
+  "BBC World": {
+   "BBC World:https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o#2": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-06T21:41:24.774917+00:00",
+    "history": [
+     "Hazard news · 7 Dec 08:41"
+    ],
+    "key": "BBC World:https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o#2",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch: Destruction as tornadoes hit southern US states",
+    "track_end": false
+   }
+  },
   "BoM NSW/ACT": {
    "bom:http://reg.bom.gov.au/nsw/warnings/fire.shtml": {
     "colour": 16088064,
