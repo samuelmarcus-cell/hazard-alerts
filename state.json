@@ -917,45 +917,7 @@
     "track_end": false
    }
   },
-  "Fire danger (VIC)": {
-   "fdr:VIC:2026-12-06": {
-    "attachment_id": null,
-    "colour": 16088064,
-    "embed": {
-     "color": 16088064,
-     "description": "2 district(s) forecast Extreme or higher.",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Extreme",
-       "value": "Mallee, Wimmera"
-      }
-     ],
-     "footer": {
-      "text": "Fire danger (VIC)"
-     },
-     "timestamp": "2026-12-02T13:00:34.950377+00:00",
-     "title": "🔥 Extreme fire danger forecast — VIC, Sun 6 Dec",
-     "url": "https://emergency.vic.gov.au/respond/"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-12-02T13:00:17.628910+00:00",
-    "history": [
-     "Extreme · 3 Dec 00:00"
-    ],
-    "key": "fdr:VIC:2026-12-06",
-    "lat": null,
-    "level": "Extreme",
-    "link": "https://emergency.vic.gov.au/respond/",
-    "lon": null,
-    "message_id": "1577670819788623943",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Extreme fire danger forecast — VIC, Sun 6 Dec",
-    "track_end": false
-   }
-  },
+  "Fire danger (VIC)": {},
   "GDACS": {
    "gdacs:FL:1104253": {
     "colour": 4431943,
