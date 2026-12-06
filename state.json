@@ -475,24 +475,6 @@
     "rank": 0,
     "title": "AI camera will bring a new set of eyes this bushfire season",
     "track_end": false
-   },
-   "abc:https://www.abc.net.au/news/2026-12-06/fire-crews-conduct-back-burning-tasmania-east-coast-sunday/107466994": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-05T23:54:26.344172+00:00",
-    "history": [
-     "Hazard news · 6 Dec 10:54"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-06/fire-crews-conduct-back-burning-tasmania-east-coast-sunday/107466994",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-06/fire-crews-conduct-back-burning-tasmania-east-coast-sunday/107466994",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Back-burning planned for Tasmanian bushfire ahead of severe winds",
-    "track_end": false
    }
   },
   "ACT ESA": {},
