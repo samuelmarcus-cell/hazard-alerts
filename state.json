@@ -567,6 +567,24 @@
     "title": "Fire Weather Warning for Upper Central West Plains and Lower Central West Plains fire weather districts",
     "track_end": true
    },
+   "bom:http://reg.bom.gov.au/products/IDN21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-07T04:56:54.439649+00:00",
+    "history": [
+     "Warning · 7 Dec 15:56"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDN21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDN21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Mid North Coast, Hunter, North West Slopes and Plains and Northern Tablelands Forecast Districts.",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/products/IDN21037.shtml": {
     "colour": 16088064,
     "emoji": "🌬️",
