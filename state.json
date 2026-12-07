@@ -567,7 +567,26 @@
    }
   },
   "BoM NT": {},
-  "BoM QLD": {},
+  "BoM QLD": {
+   "bom:http://reg.bom.gov.au/products/IDQ21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-07T07:42:19.672463+00:00",
+    "history": [
+     "Warning · 7 Dec 18:42"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDQ21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Central Highlands and Coalfields, Central West and Maranoa and Warrego Forecast Districts.",
+    "track_end": true
+   }
+  },
   "BoM SA": {
    "bom:http://reg.bom.gov.au/sa/warnings/fire2.shtml": {
     "colour": 16088064,
@@ -606,25 +625,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Lower West, Great Southern, Central Wheat Belt and Central West districts.",
-    "track_end": true
-   },
-   "bom:http://reg.bom.gov.au/products/IDW21035.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-12-07T06:57:20.238376+00:00",
-    "history": [
-     "Warning · 7 Dec 17:57"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDW21035.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDW21035.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe Thunderstorm Warning - Greater Perth for Greater Perth area.",
+    "title": "Severe Thunderstorm Warning for parts of Great Southern, Central Wheat Belt and Lower West districts.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
