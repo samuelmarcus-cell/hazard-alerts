@@ -550,26 +550,7 @@
     "track_end": false
    }
   },
-  "BoM NSW/ACT": {
-   "bom:http://reg.bom.gov.au/nsw/warnings/fire.shtml": {
-    "colour": 16088064,
-    "emoji": "🔥",
-    "first_seen": "2026-12-06T05:24:54.190489+00:00",
-    "history": [
-     "Warning · 6 Dec 16:24"
-    ],
-    "key": "bom:http://reg.bom.gov.au/nsw/warnings/fire.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/nsw/warnings/fire.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Fire Weather Warning for Upper Central West Plains and Lower Central West Plains fire weather districts",
-    "track_end": true
-   }
-  },
+  "BoM NSW/ACT": {},
   "BoM NT": {},
   "BoM QLD": {
    "bom:http://reg.bom.gov.au/products/IDQ21033.shtml": {
@@ -605,30 +586,11 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning - Southeast Queensland for Lockyer Valley and parts of Ipswich, Somerset, Southern Downs, Toowoomba, Redland City, Brisbane City, Moreton Bay, Scenic Rim and Sunshine Coast Council Areas.",
+    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Western Downs, South Burnett, Toowoomba, Lockyer Valley and Somerset Council Areas.",
     "track_end": true
    }
   },
-  "BoM SA": {
-   "bom:http://reg.bom.gov.au/sa/warnings/fire2.shtml": {
-    "colour": 16088064,
-    "emoji": "🔥",
-    "first_seen": "2026-12-06T05:39:54.355690+00:00",
-    "history": [
-     "Warning · 6 Dec 16:39"
-    ],
-    "key": "bom:http://reg.bom.gov.au/sa/warnings/fire2.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/sa/warnings/fire2.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Fire Weather Warning for North East Pastoral fire weather district",
-    "track_end": true
-   }
-  },
+  "BoM SA": {},
   "BoM TAS": {},
   "BoM VIC": {},
   "BoM WA": {
