@@ -489,24 +489,6 @@
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796582748": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-06T19:10:48.711729+00:00",
-    "history": [
-     "Hazard news · 7 Dec 06:10"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796582748",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Flash floods tear through villages in Indonesia’s Aceh",
-    "track_end": false
-   },
    "Al Jazeera:https://www.aljazeera.com/?t=1796586656": {
     "colour": 2001125,
     "emoji": "📰",
@@ -627,26 +609,7 @@
    }
   },
   "BoM TAS": {},
-  "BoM VIC": {
-   "bom:http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml": {
-    "colour": 16088064,
-    "emoji": "🌊",
-    "first_seen": "2026-12-05T01:52:17.491849+00:00",
-    "history": [
-     "Warning · 5 Dec 12:52"
-    ],
-    "key": "bom:http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/vic/warnings/flood/loddonriver.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Moderate Flood Warning for the Loddon River",
-    "track_end": true
-   }
-  },
+  "BoM VIC": {},
   "BoM WA": {},
   "Canada fires": {
    "ca:2026_BC_2026-C40983": {
