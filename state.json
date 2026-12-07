@@ -463,10 +463,30 @@
   "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
   "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
-  "https://www.abc.net.au/news/2026-12-07/new-early-flood-warning-system-warmun-wa/107457082"
+  "https://www.abc.net.au/news/2026-12-07/new-early-flood-warning-system-warmun-wa/107457082",
+  "https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-07T08:42:20.053067+00:00",
+    "history": [
+     "Hazard news · 7 Dec 19:42"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Breaking: Hundreds of residents without power as Perth swelters, storms on horizon",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
