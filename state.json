@@ -563,7 +563,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Mid North Coast, Hunter, North West Slopes and Plains and Northern Tablelands Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Mid North Coast, North West Slopes and Plains, Northern Tablelands, Northern Rivers and Hunter Forecast Districts.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/products/IDN21037.shtml": {
@@ -581,7 +581,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Weather Warning for parts of Northern Rivers, Mid North Coast, Hunter, Metropolitan and Illawarra Forecast Districts.",
+    "title": "Severe Weather Warning for parts of Northern Rivers and Mid North Coast Forecast Districts.",
     "track_end": true
    }
   },
