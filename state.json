@@ -632,6 +632,24 @@
   "BoM TAS": {},
   "BoM VIC": {},
   "BoM WA": {
+   "bom:http://reg.bom.gov.au/products/IDW21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-07T12:57:54.357769+00:00",
+    "history": [
+     "Warning · 7 Dec 23:57"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDW21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDW21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Kimberley district.",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
     "colour": 16088064,
     "emoji": "🔥",
