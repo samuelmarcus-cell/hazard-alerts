@@ -472,44 +472,7 @@
   "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796628224": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-07T09:27:19.807670+00:00",
-    "history": [
-     "Hazard news · 7 Dec 20:27"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796628224",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "No respite: Palestinian families struggle as rain floods Gaza camps again",
-    "track_end": false
-   },
-   "Al Jazeera:https://www.aljazeera.com/?t=1796630212": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-07T09:27:19.807670+00:00",
-    "history": [
-     "Hazard news · 7 Dec 20:27"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796630212",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Nepal flood survivors wait for aid as winter sets in",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {
    "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#1": {
     "colour": 2001125,
