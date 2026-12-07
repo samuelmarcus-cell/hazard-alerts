@@ -1231,26 +1231,7 @@
     "track_end": true
    }
   },
-  "VicEmergency": {
-   "VicEmergency:43921": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-06T02:24:25.961357+00:00",
-    "history": [
-     "Watch and Act · 6 Dec 13:24"
-    ],
-    "key": "VicEmergency:43921",
-    "lat": -36.08375000000001,
-    "level": "Watch and Act",
-    "link": "",
-    "lon": 143.70125000000002,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch & Act",
-    "track_end": true
-   }
-  },
+  "VicEmergency": {},
   "WA DFES": {
    "WA DFES:834064": {
     "attachment_id": "1578703284120723466",
