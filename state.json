@@ -584,7 +584,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for Northern Rivers and parts of Northern Tablelands and Mid North Coast Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Northern Rivers, North West Slopes and Plains and Northern Tablelands Forecast Districts.",
     "track_end": true
    }
   },
@@ -605,7 +605,25 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Central Highlands and Coalfields, Central West and Maranoa and Warrego Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Darling Downs and Granite Belt and Southeast Coast Forecast Districts.",
+    "track_end": true
+   },
+   "bom:http://reg.bom.gov.au/products/IDQ21035.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-07T09:42:20.022899+00:00",
+    "history": [
+     "Warning · 7 Dec 20:42"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDQ21035.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDQ21035.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning - Southeast Queensland for Scenic Rim and parts of Southern Downs and Lockyer Valley Council Areas.",
     "track_end": true
    }
   },
@@ -647,7 +665,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Great Southern, Central Wheat Belt and Lower West districts.",
+    "title": "Severe Thunderstorm Warning for parts of South Coastal, Great Southern, South East Coastal and Central Wheat Belt districts.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
