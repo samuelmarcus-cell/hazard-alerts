@@ -1072,7 +1072,26 @@
   },
   "NSW RFS": {},
   "QLD Fire": {},
-  "SA CFS": {},
+  "SA CFS": {
+   "SA CFS:Grass Fire|the area of West Bundaleer and Bundaleer Gardens , 12kms south east of Gladstone and 7 kms west of RM Williams Way, in the Mid North of South Australia": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-07T05:41:54.266015+00:00",
+    "history": [
+     "Watch and Act · 7 Dec 16:41"
+    ],
+    "key": "SA CFS:Grass Fire|the area of West Bundaleer and Bundaleer Gardens , 12kms south east of Gladstone and 7 kms west of RM Williams Way, in the Mid North of South Australia",
+    "lat": -33.3523559725753,
+    "level": "Watch and Act",
+    "link": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Watch-and-Act-Leave-now-if-not-prepared-West-Bundaleer-20261207160002.html",
+    "lon": 138.519874624777,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch and Act:Bushfire WEST BUNDALEER - Leave now if not prepared",
+    "track_end": true
+   }
+  },
   "TasALERT": {
    "TasALERT:Bushfire|Killiecrankie and Mt Killiecrankie Recreation Area": {
     "colour": 16361509,
