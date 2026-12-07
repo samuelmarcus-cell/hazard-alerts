@@ -568,24 +568,6 @@
     "rank": 0,
     "title": "Fire Weather Warning for Upper Central West Plains and Lower Central West Plains fire weather districts",
     "track_end": true
-   },
-   "bom:http://reg.bom.gov.au/products/IDN21033.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-12-07T04:56:54.439649+00:00",
-    "history": [
-     "Warning · 7 Dec 15:56"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDN21033.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDN21033.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Northern Rivers and Northern Tablelands Forecast Districts.",
-    "track_end": true
    }
   },
   "BoM NT": {},
@@ -1091,44 +1073,7 @@
     "track_end": true
    }
   },
-  "Guardian World": {
-   "Guardian World:https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-06T20:26:25.269302+00:00",
-    "history": [
-     "Hazard news · 7 Dec 07:26"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Southern California beaches close after storm-related sewage spills into ocean",
-    "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-06T17:10:49.165172+00:00",
-    "history": [
-     "Hazard news · 7 Dec 04:10"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
-    "track_end": false
-   }
-  },
+  "Guardian World": {},
   "NSW RFS": {},
   "QLD Fire": {},
   "SA CFS": {},
