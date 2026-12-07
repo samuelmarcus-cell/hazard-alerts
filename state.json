@@ -854,24 +854,6 @@
     "title": "Flood — Türkiye",
     "track_end": true
    },
-   "gdacs:FL:1104305": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-12-04T09:35:50.783380+00:00",
-    "history": [
-     "Green · 4 Dec 20:35"
-    ],
-    "key": "gdacs:FL:1104305",
-    "lat": -38.8337529,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
-    "lon": -68.1400465,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Argentina",
-    "track_end": true
-   },
    "gdacs:FL:1104310": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -888,24 +870,6 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Indonesia",
-    "track_end": true
-   },
-   "gdacs:FL:1104311": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-12-04T09:35:50.783380+00:00",
-    "history": [
-     "Green · 4 Dec 20:35"
-    ],
-    "key": "gdacs:FL:1104311",
-    "lat": -25.2794371,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
-    "lon": -57.6317387,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Paraguay",
     "track_end": true
    },
    "gdacs:FL:1104314": {
