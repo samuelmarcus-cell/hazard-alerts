@@ -1069,24 +1069,6 @@
     "rank": 0,
     "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
     "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-03T10:47:44.917412+00:00",
-    "history": [
-     "Hazard news · 3 Dec 21:47"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Thousands missing since Nepal flood disaster declared dead",
-    "track_end": false
    }
   },
   "NSW RFS": {},
