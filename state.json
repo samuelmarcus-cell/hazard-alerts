@@ -519,7 +519,26 @@
   "BoM NT": {},
   "BoM QLD": {},
   "BoM SA": {},
-  "BoM TAS": {},
+  "BoM TAS": {
+   "bom:http://reg.bom.gov.au/products/IDT21037.shtml": {
+    "colour": 16088064,
+    "emoji": "🌬️",
+    "first_seen": "2026-12-07T23:58:55.332707+00:00",
+    "history": [
+     "Warning · 8 Dec 10:58"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDT21037.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDT21037.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Weather Warning for Furneaux Islands and parts of Western, Upper Derwent Valley, South East, North West Coast, Central North, Central Plateau and Midlands Forecast Districts.",
+    "track_end": true
+   }
+  },
   "BoM VIC": {},
   "BoM WA": {
    "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
@@ -969,6 +988,24 @@
   "QLD Fire": {},
   "SA CFS": {},
   "TasALERT": {
+   "TasALERT:Bushfire|Five Mile Jim Road": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-07T23:58:55.332707+00:00",
+    "history": [
+     "Watch and Act · 8 Dec 10:58"
+    ],
+    "key": "TasALERT:Bushfire|Five Mile Jim Road",
+    "lat": -39.91899,
+    "level": "Watch and Act",
+    "link": "https://alert.tas.gov.au/?id=1fb742e5-b640-452d-ab66-94afb0df8c58",
+    "lon": 147.96391,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act - Five Mile Jim Road - Monitor conditions as they are changing",
+    "track_end": true
+   },
    "TasALERT:Bushfire|Killiecrankie and Mt Killiecrankie Recreation Area": {
     "colour": 16361509,
     "emoji": "🔥",
@@ -995,10 +1032,10 @@
      "Watch and Act · 6 Dec 15:09"
     ],
     "key": "TasALERT:Bushfire|Mt Boyes and Surrounds",
-    "lat": -39.89811,
+    "lat": -39.87938,
     "level": "Watch and Act",
-    "link": "https://alert.tas.gov.au/?id=db5188be-fb86-4402-befe-4d535ee86757",
-    "lon": 147.92556,
+    "link": "https://alert.tas.gov.au/?id=37a0c6a0-2891-4773-843c-117afd3ddfa1",
+    "lon": 147.91893,
     "news": false,
     "notify": false,
     "rank": 0,
