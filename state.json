@@ -466,7 +466,8 @@
   "https://www.abc.net.au/news/2026-12-07/new-early-flood-warning-system-warmun-wa/107457082",
   "https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968",
   "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again?traffic_source=rss",
-  "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss",
+  "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
  ],
  "sources": {
   "ABC News": {},
@@ -1016,7 +1017,26 @@
     "track_end": true
    }
   },
-  "Guardian World": {},
+  "Guardian World": {
+   "Guardian World:https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-07T15:12:54.406817+00:00",
+    "history": [
+     "Hazard news · 8 Dec 02:12"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "UK to provide more Storm Shadow missles to Ukraine, as Zelenksyy meets with Burnham and Prince of Wales – UK politics live",
+    "track_end": false
+   }
+  },
   "NSW RFS": {},
   "QLD Fire": {},
   "SA CFS": {},
