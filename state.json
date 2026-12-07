@@ -888,41 +888,41 @@
   },
   "Concurrent events": {},
   "Fire danger (NSW)": {
-   "fdr:NSW:2026-12-07": {
+   "fdr:NSW:2026-12-09": {
     "attachment_id": null,
     "colour": 16088064,
     "embed": {
      "color": 16088064,
-     "description": "2 district(s) forecast Extreme or higher.",
+     "description": "4 district(s) forecast Extreme or higher.",
      "fields": [
       {
-       "inline": true,
+       "inline": false,
        "name": "Extreme",
-       "value": "Lower Central West Plains, Upper Central West Plains"
+       "value": "Central Ranges, Greater Sydney Region, Illawarra/Shoalhaven, Lower Central West Plains"
       }
      ],
      "footer": {
       "text": "Fire danger (NSW)"
      },
-     "timestamp": "2026-12-05T13:23:42.737289+00:00",
-     "title": "🔥 Extreme fire danger forecast — NSW, Mon 7 Dec",
+     "timestamp": "2026-12-07T13:13:07.626623+00:00",
+     "title": "🔥 Extreme fire danger forecast — NSW, Wed 9 Dec",
      "url": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans"
     },
     "emoji": "🔥",
-    "first_seen": "2026-12-05T13:23:24.655765+00:00",
+    "first_seen": "2026-12-07T13:12:54.453307+00:00",
     "history": [
-     "Extreme · 6 Dec 00:23"
+     "Extreme · 8 Dec 00:12"
     ],
-    "key": "fdr:NSW:2026-12-07",
+    "key": "fdr:NSW:2026-12-09",
     "lat": null,
     "level": "Extreme",
     "link": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans",
     "lon": null,
-    "message_id": "1578763804051898551",
+    "message_id": "1579485915779301492",
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "Extreme fire danger forecast — NSW, Mon 7 Dec",
+    "title": "Extreme fire danger forecast — NSW, Wed 9 Dec",
     "track_end": false
    }
   },
