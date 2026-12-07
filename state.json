@@ -466,26 +466,7 @@
   "https://www.abc.net.au/news/2026-12-07/new-early-flood-warning-system-warmun-wa/107457082"
  ],
  "sources": {
-  "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-07/new-early-flood-warning-system-warmun-wa/107457082": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-07T01:11:54.389729+00:00",
-    "history": [
-     "Hazard news · 7 Dec 12:11"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-07/new-early-flood-warning-system-warmun-wa/107457082",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-07/new-early-flood-warning-system-warmun-wa/107457082",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "New flood early warning system brings hope to Warmun community",
-    "track_end": false
-   }
-  },
+  "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
