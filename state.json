@@ -468,7 +468,8 @@
   "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss",
   "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-  "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
+  "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
+  "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups"
  ],
  "sources": {
   "ABC News": {},
@@ -947,22 +948,22 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates": {
+   "Guardian World:https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-07T15:12:54.406817+00:00",
+    "first_seen": "2026-12-08T00:28:54.559580+00:00",
     "history": [
-     "Hazard news · 8 Dec 02:12"
+     "Hazard news · 8 Dec 11:28"
     ],
-    "key": "Guardian World:https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+    "key": "Guardian World:https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
     "lat": null,
     "level": "Hazard news",
-    "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+    "link": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
     "lon": null,
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
+    "title": "Government failing to protect homes in England from chronic flooding, green groups say",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents": {
