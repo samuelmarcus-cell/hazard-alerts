@@ -987,7 +987,26 @@
   },
   "NSW RFS": {},
   "QLD Fire": {},
-  "SA CFS": {},
+  "SA CFS": {
+   "SA CFS:Grass Fire|Wirrega and Cannawigara along the Dukes Highway, 16km's north west of Bordertown, in the Upper South East of South Australia": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-08T05:44:24.937287+00:00",
+    "history": [
+     "Watch and Act · 8 Dec 16:44"
+    ],
+    "key": "SA CFS:Grass Fire|Wirrega and Cannawigara along the Dukes Highway, 16km's north west of Bordertown, in the Upper South East of South Australia",
+    "lat": -36.2071699946427,
+    "level": "Watch and Act",
+    "link": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Watch-and-Act-Prepare-to-Leave-Cannawigara-20261208155853.html",
+    "lon": 140.635189532387,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch and Act:Bushfire CANNAWIGARA - Prepare to Leave",
+    "track_end": true
+   }
+  },
   "TasALERT": {
    "TasALERT:Bushfire|Five Mile Jim Road": {
     "colour": 16361509,
