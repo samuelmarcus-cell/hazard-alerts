@@ -481,26 +481,7 @@
   "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796742103": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-08T15:30:46.336100+00:00",
-    "history": [
-     "Hazard news · 9 Dec 02:30"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796742103",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Indonesia’s military evacuates thousands from Papua after riots",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {},
   "BBC World": {
    "BBC World:https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o#2": {
@@ -1051,10 +1032,10 @@
      "Green · 8 Dec 19:59"
     ],
     "key": "gdacs:TC:1001355",
-    "lat": 3.4,
+    "lat": 3.3,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001355",
-    "lon": 80.1,
+    "lon": 79.6,
     "news": false,
     "notify": false,
     "rank": 0,
