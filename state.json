@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1579448052035358820",
-  "map_hash": "e0d085d1ac9a",
+  "attachment_id": "1580007806323527780",
+  "map_hash": "00fd4d660b4d",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -599,21 +599,6 @@
     "level": "50,000+ ha",
     "link": "https://cwfis.cfs.nrcan.gc.ca/en/interactive-map",
     "lon": -121.80867,
-    "rank": 1,
-    "title": "Large wildfire — British Columbia, Canada",
-    "track_end": true
-   },
-   "ca:2026_BC_2026-V10755": {
-    "emoji": "🔥",
-    "first_seen": "2026-10-19T04:25:52.402037+00:00",
-    "history": [
-     "50,000+ ha · 19 Oct 15:25"
-    ],
-    "key": "ca:2026_BC_2026-V10755",
-    "lat": 49.94747,
-    "level": "50,000+ ha",
-    "link": "https://cwfis.cfs.nrcan.gc.ca/en/interactive-map",
-    "lon": -121.45838,
     "rank": 1,
     "title": "Large wildfire — British Columbia, Canada",
     "track_end": true
