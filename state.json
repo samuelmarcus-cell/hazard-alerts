@@ -967,24 +967,6 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-08T00:28:54.559580+00:00",
-    "history": [
-     "Hazard news · 8 Dec 11:28"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Government failing to protect homes in England from chronic flooding, green groups say",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk": {
     "colour": 2001125,
     "emoji": "📰",
