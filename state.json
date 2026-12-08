@@ -469,7 +469,8 @@
   "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss",
   "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
   "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
-  "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups"
+  "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
+  "https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk"
  ],
  "sources": {
   "ABC News": {},
@@ -964,6 +965,24 @@
     "notify": false,
     "rank": 0,
     "title": "Government failing to protect homes in England from chronic flooding, green groups say",
+    "track_end": false
+   },
+   "Guardian World:https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-08T06:14:25.358315+00:00",
+    "history": [
+     "Hazard news · 8 Dec 17:14"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "‘Like a giant sponge’: restoring UK temperate rainforests may reduce downstream flood risk",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents": {
