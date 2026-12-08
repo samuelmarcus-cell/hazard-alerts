@@ -990,24 +990,6 @@
     "title": "Flood — Indonesia",
     "track_end": true
    },
-   "gdacs:FL:1104314": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-12-05T08:37:53.715159+00:00",
-    "history": [
-     "Green · 5 Dec 19:37"
-    ],
-    "key": "gdacs:FL:1104314",
-    "lat": 35.4719308,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104314",
-    "lon": 44.3953896,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Iraq",
-    "track_end": true
-   },
    "gdacs:TC:1001353": {
     "colour": 4431943,
     "emoji": "🌀",
