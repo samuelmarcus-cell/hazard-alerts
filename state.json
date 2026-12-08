@@ -471,7 +471,9 @@
   "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
   "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
   "https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk",
-  "https://www.abc.net.au/news/2026-12-08/bushfire-cloud-forms-after-intense-western-australia-blaze/107474986"
+  "https://www.abc.net.au/news/2026-12-08/bushfire-cloud-forms-after-intense-western-australia-blaze/107474986",
+  "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -496,7 +498,44 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {},
+  "Al Jazeera": {
+   "Al Jazeera:https://www.aljazeera.com/?t=1796708112": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-08T08:14:25.230949+00:00",
+    "history": [
+     "Hazard news · 8 Dec 19:14"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796708112",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1796716139": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-08T08:14:25.230949+00:00",
+    "history": [
+     "Hazard news · 8 Dec 19:14"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796716139",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Gunmen storm hospital in bid to free suspected Brazilian crime boss",
+    "track_end": false
+   }
+  },
   "BBC Asia": {},
   "BBC World": {
    "BBC World:https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o#2": {
@@ -578,7 +617,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of South West and Great Southern districts.",
+    "title": "Severe Thunderstorm Warning for parts of South West, South Coastal and Great Southern districts.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
@@ -867,10 +906,10 @@
      "Green · 8 Dec 18:59"
     ],
     "key": "gdacs:FL:1104167",
-    "lat": -1.5392733,
+    "lat": -1.1944701,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
-    "lon": -79.0816505,
+    "lon": -80.2631268,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -903,10 +942,10 @@
      "Green · 8 Dec 18:59"
     ],
     "key": "gdacs:FL:1104259",
-    "lat": -7.6357109,
+    "lat": -7.0,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104259",
-    "lon": -78.5726157,
+    "lon": -76.833333,
     "news": false,
     "notify": false,
     "rank": 0,
