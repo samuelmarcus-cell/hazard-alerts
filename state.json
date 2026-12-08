@@ -578,7 +578,26 @@
    }
   },
   "BoM NT": {},
-  "BoM QLD": {},
+  "BoM QLD": {
+   "bom:http://reg.bom.gov.au/products/IDQ21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-08T09:44:59.525479+00:00",
+    "history": [
+     "Warning · 8 Dec 20:44"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDQ21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Maranoa and Warrego and Central Highlands and Coalfields Forecast Districts.",
+    "track_end": true
+   }
+  },
   "BoM SA": {},
   "BoM TAS": {
    "bom:http://reg.bom.gov.au/products/IDT21037.shtml": {
