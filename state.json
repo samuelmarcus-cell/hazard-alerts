@@ -1059,6 +1059,24 @@
     "rank": 0,
     "title": "Tropical cyclone — Solomon Islands",
     "track_end": true
+   },
+   "gdacs:TC:1001355": {
+    "colour": 4431943,
+    "emoji": "🌀",
+    "first_seen": "2026-12-08T08:59:59.456316+00:00",
+    "history": [
+     "Green · 8 Dec 19:59"
+    ],
+    "key": "gdacs:TC:1001355",
+    "lat": 3.6,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001355",
+    "lon": 80.8,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Tropical cyclone",
+    "track_end": true
    }
   },
   "Guardian World": {
