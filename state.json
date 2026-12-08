@@ -497,7 +497,26 @@
     "track_end": false
    }
   },
-  "BoM NSW/ACT": {},
+  "BoM NSW/ACT": {
+   "bom:http://reg.bom.gov.au/nsw/warnings/fire.shtml": {
+    "colour": 16088064,
+    "emoji": "🔥",
+    "first_seen": "2026-12-08T04:59:24.726375+00:00",
+    "history": [
+     "Warning · 8 Dec 15:59"
+    ],
+    "key": "bom:http://reg.bom.gov.au/nsw/warnings/fire.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/nsw/warnings/fire.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Fire Weather Warning for Greater Sydney Region and Illawarra/Shoalhaven fire weather districts",
+    "track_end": true
+   }
+  },
   "BoM NT": {},
   "BoM QLD": {},
   "BoM SA": {},
