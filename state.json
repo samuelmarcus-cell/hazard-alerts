@@ -1082,24 +1082,6 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/us-news/2026/dec/08/california-man-park-fire-sentenced-arson": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-08T14:45:46.337717+00:00",
-    "history": [
-     "Hazard news · 9 Dec 01:45"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/us-news/2026/dec/08/california-man-park-fire-sentenced-arson",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/us-news/2026/dec/08/california-man-park-fire-sentenced-arson",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "California man sentenced to more than 30 years in prison for starting one of state’s largest wildfires",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents": {
     "colour": 2001125,
     "emoji": "📰",
