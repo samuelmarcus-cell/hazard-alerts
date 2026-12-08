@@ -576,7 +576,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Fire Weather Warning for Ashburton Coast fire weather district",
+    "title": "Fire Weather Warning for Ashburton Coast and Exmouth Gulf Coast fire weather districts",
     "track_end": true
    }
   },
@@ -937,10 +937,10 @@
      "Green · 4 Dec 20:35"
     ],
     "key": "gdacs:TC:1001353",
-    "lat": -6.2,
+    "lat": -6.54,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-    "lon": 82.3,
+    "lon": 81.35,
     "news": false,
     "notify": false,
     "rank": 0,
