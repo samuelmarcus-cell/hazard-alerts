@@ -979,10 +979,10 @@
      "Green · 3 Dec 19:02"
     ],
     "key": "gdacs:FL:1104290",
-    "lat": 33.7544657,
+    "lat": 34.8045487,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "lon": -84.3898151,
+    "lon": -86.9711698,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1005,6 +1005,24 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Türkiye",
+    "track_end": true
+   },
+   "gdacs:FL:1104294": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-08T09:59:59.780712+00:00",
+    "history": [
+     "Green · 8 Dec 20:59"
+    ],
+    "key": "gdacs:FL:1104294",
+    "lat": 3.4108435,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104294",
+    "lon": -76.5812127,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Colombia",
     "track_end": true
    },
    "gdacs:FL:1104310": {
