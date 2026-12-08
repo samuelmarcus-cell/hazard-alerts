@@ -470,10 +470,30 @@
   "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
   "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
   "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
-  "https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk"
+  "https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk",
+  "https://www.abc.net.au/news/2026-12-08/bushfire-cloud-forms-after-intense-western-australia-blaze/107474986"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-08/bushfire-cloud-forms-after-intense-western-australia-blaze/107474986": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-08T07:44:24.765560+00:00",
+    "history": [
+     "Hazard news · 8 Dec 18:44"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-08/bushfire-cloud-forms-after-intense-western-australia-blaze/107474986",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-08/bushfire-cloud-forms-after-intense-western-australia-blaze/107474986",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Bushfire so intense it spawned its own storm cloud",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
