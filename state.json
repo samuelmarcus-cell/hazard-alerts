@@ -475,10 +475,30 @@
   "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss",
   "https://www.theguardian.com/us-news/2026/dec/08/california-man-park-fire-sentenced-arson",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
+  "https://www.abc.net.au/news/2026-12-09/queensland-smoke-alarm-compliance-january-1/107445964"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-09/queensland-smoke-alarm-compliance-january-1/107445964": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-08T21:16:27.798798+00:00",
+    "history": [
+     "Hazard news · 9 Dec 08:16"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-09/queensland-smoke-alarm-compliance-january-1/107445964",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-09/queensland-smoke-alarm-compliance-january-1/107445964",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "House fire survivor urges homeowners to check smoke alarms ahead of deadline",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
@@ -1203,23 +1223,6 @@
     "notify": false,
     "rank": 0,
     "title": "Large wildfire — Aspen Acres, CO, USA",
-    "track_end": true
-   },
-   "us:2026-ORMHF-000688": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-10-19T04:42:07.759122+00:00",
-    "history": [
-     "10,000+ ha · 19 Oct 15:42"
-    ],
-    "key": "us:2026-ORMHF-000688",
-    "lat": 45.2529725674808,
-    "level": "10,000+ ha",
-    "link": "https://inciweb.wildfire.gov/",
-    "lon": -121.510147242498,
-    "notify": false,
-    "rank": 0,
-    "title": "Large wildfire — GRASSHOPPER, OR, USA",
     "track_end": true
    }
   },
