@@ -476,26 +476,7 @@
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
-  "BBC Asia": {
-   "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#1": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-04T00:34:27.377719+00:00",
-    "history": [
-     "Hazard news · 4 Dec 11:34"
-    ],
-    "key": "BBC Asia:https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#1",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Nepal confirms thousands more deaths from August floods",
-    "track_end": false
-   }
-  },
+  "BBC Asia": {},
   "BBC World": {
    "BBC World:https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o#2": {
     "colour": 2001125,
