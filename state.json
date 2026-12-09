@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1580049393632026756",
-  "map_hash": "9452c5d5e91c",
+  "attachment_id": "1580072043557425192",
+  "map_hash": "5b6f98c8bdc3",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -496,7 +496,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Breaking: Residents told it's too late to leave as bushfire burns in Sydney's south-west",
+    "title": "Residents told it's too late to leave as bushfire burns in Sydney's south-west",
     "track_end": false
    }
   },
@@ -1119,6 +1119,24 @@
     "rank": 1,
     "title": "EMERGENCY WARNING: WEDDERBURN RD, ST HELENS PARK",
     "track_end": true
+   },
+   "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689255": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-09T04:01:53.808250+00:00",
+    "history": [
+     "Watch and Act · 9 Dec 15:01"
+    ],
+    "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689255",
+    "lat": -34.213184000999945,
+    "level": "Watch and Act",
+    "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+    "lon": 150.625131,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: JAKES WAY, WILTON",
+    "track_end": true
    }
   },
   "QLD Fire": {},
@@ -1142,24 +1160,6 @@
     "title": "Watch and Act: Bushfire Watch and Act - Five Mile Jim Road - Monitor conditions as they are changing",
     "track_end": true
    },
-   "TasALERT:Bushfire|Killiecrankie and Mt Killiecrankie Recreation Area": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-06T04:09:53.288742+00:00",
-    "history": [
-     "Watch and Act · 6 Dec 15:09"
-    ],
-    "key": "TasALERT:Bushfire|Killiecrankie and Mt Killiecrankie Recreation Area",
-    "lat": -39.83044,
-    "level": "Watch and Act",
-    "link": "https://alert.tas.gov.au/?id=c74f4eac-b448-481a-ba29-14663e79a59f",
-    "lon": 147.86647,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act - Killiecrankie and Mt Killiecrankie Recreation Area - Monitor conditions as they are changing",
-    "track_end": true
-   },
    "TasALERT:Bushfire|Mt Boyes and Surrounds": {
     "colour": 16361509,
     "emoji": "🔥",
@@ -1176,53 +1176,6 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: Bushfire Watch and Act - Mt Boyes and Surrounds - Monitor conditions as they are changing",
-    "track_end": true
-   },
-   "TasALERT:Bushfire|Pine Scrub, Leeka & Mount Tanner and Surrounding Areas": {
-    "attachment_id": "1575728618271674439",
-    "colour": 13840175,
-    "embed": {
-     "color": 13840175,
-     "description": "Tasmania Fire Service has issued a Bushfire Emergency Warning for Pine Scrub, Leeka & Mount Tanner (Flinders Island) - Take shelter now.An uncontrolled bushfire at Pine Scrub, Leeka & Mount Tanner (Flinders Island) and is putting lives in danger and threatening homes.Thick smoke, and showers of embers may cause fires around you.Spot fires may threaten your home before the main fire arrives.Tasmania Fire Service and Tasmania Parks & Wildlife Service are attending.Conditions are expected to be cha",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Area",
-       "value": "Pine Scrub, Leeka & Mount Tanner and Surrounding Areas"
-      },
-      {
-       "inline": true,
-       "name": "Type",
-       "value": "Bushfire"
-      },
-      {
-       "inline": false,
-       "name": "Map",
-       "value": "[Open map](https://www.openstreetmap.org/?mlat=-39.8924&mlon=147.8132#map=8/-39.8924/147.8132)"
-      }
-     ],
-     "footer": {
-      "text": "TasALERT"
-     },
-     "timestamp": "2026-11-27T04:22:57.631066+00:00",
-     "title": "🔥 EMERGENCY WARNING: Bushfire Emergency - Pine Scrub, Leeka & Mount Tanner (Flinders Island) - Take shelter now",
-     "url": "https://alert.tas.gov.au/?id=c1df4827-9cf4-46f1-b009-b0f7e1a2b471"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-11-27T04:22:40.384887+00:00",
-    "history": [
-     "Emergency Warning · 27 Nov 15:22"
-    ],
-    "key": "TasALERT:Bushfire|Pine Scrub, Leeka & Mount Tanner and Surrounding Areas",
-    "lat": -39.87542,
-    "level": "Emergency Warning",
-    "link": "https://alert.tas.gov.au/?id=aa583ea3-ae9d-47eb-a333-50e2718c3eba",
-    "lon": 147.81778,
-    "message_id": "1575728618464874607",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Watch and Act: Bushfire Watch and Act - Pine Scrub, Leeka & Mount Tanner (Flinders Island) - Monitor conditions as they are changing",
     "track_end": true
    },
    "TasALERT:Bushfire|Wingaroo, Foochow Conservation area and surrounds": {
