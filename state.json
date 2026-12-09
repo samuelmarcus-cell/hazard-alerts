@@ -476,10 +476,30 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss",
   "https://www.theguardian.com/us-news/2026/dec/08/california-man-park-fire-sentenced-arson",
   "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
-  "https://www.abc.net.au/news/2026-12-09/queensland-smoke-alarm-compliance-january-1/107445964"
+  "https://www.abc.net.au/news/2026-12-09/queensland-smoke-alarm-compliance-january-1/107445964",
+  "https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-09T03:16:53.411198+00:00",
+    "history": [
+     "Hazard news · 9 Dec 14:16"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Breaking: Emergency warning issued for bushfire in Sydney's south-west",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
@@ -1243,26 +1263,7 @@
     "track_end": true
    }
   },
-  "VicEmergency": {
-   "VicEmergency:43935": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-09T02:16:53.965633+00:00",
-    "history": [
-     "Watch and Act · 9 Dec 13:16"
-    ],
-    "key": "VicEmergency:43935",
-    "lat": -35.88647976315485,
-    "level": "Watch and Act",
-    "link": "",
-    "lon": 145.31659311062674,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch & Act",
-    "track_end": true
-   }
-  },
+  "VicEmergency": {},
   "WA DFES": {}
  },
  "version": 2
