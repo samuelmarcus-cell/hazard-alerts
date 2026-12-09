@@ -15,7 +15,7 @@
    "warned": false
   },
   "ASMC haze": {
-   "failing_since": null,
+   "failing_since": "2026-12-09T06:17:26.225466+00:00",
    "warned": false
   },
   "Al Jazeera": {
@@ -545,7 +545,44 @@
    }
   },
   "BoM NT": {},
-  "BoM QLD": {},
+  "BoM QLD": {
+   "bom:http://reg.bom.gov.au/products/IDQ21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-09T06:17:26.225466+00:00",
+    "history": [
+     "Warning · 9 Dec 17:17"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDQ21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Darling Downs and Granite Belt and Southeast Coast Forecast Districts.",
+    "track_end": true
+   },
+   "bom:http://reg.bom.gov.au/products/IDQ21035.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-09T06:17:26.225466+00:00",
+    "history": [
+     "Warning · 9 Dec 17:17"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDQ21035.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDQ21035.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Toowoomba, Lockyer Valley and Western Downs Council Areas.",
+    "track_end": true
+   }
+  },
   "BoM SA": {},
   "BoM TAS": {
    "bom:http://reg.bom.gov.au/products/IDT21037.shtml": {
@@ -1136,6 +1173,24 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: JAKES WAY, WILTON",
+    "track_end": true
+   },
+   "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689287": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-09T06:17:26.225466+00:00",
+    "history": [
+     "Watch and Act · 9 Dec 17:17"
+    ],
+    "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689287",
+    "lat": -33.737934036999945,
+    "level": "Watch and Act",
+    "link": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates",
+    "lon": 148.77557842700003,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: MID WESTERN HWY, WOODSTOCK",
     "track_end": true
    }
   },
