@@ -15,7 +15,7 @@
    "warned": false
   },
   "ASMC haze": {
-   "failing_since": null,
+   "failing_since": "2026-12-09T09:02:25.989128+00:00",
    "warned": false
   },
   "Al Jazeera": {
@@ -562,7 +562,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Central Highlands and Coalfields, Wide Bay and Burnett, Darling Downs and Granite Belt and Southeast Coast Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Wide Bay and Burnett, Darling Downs and Granite Belt, Southeast Coast and Central Highlands and Coalfields Forecast Districts.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/products/IDQ21035.shtml": {
@@ -580,7 +580,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Somerset, Western Downs, South Burnett, Toowoomba, Sunshine Coast and Moreton Bay Council Areas.",
+    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Gympie, Somerset, Western Downs, South Burnett, Toowoomba, Sunshine Coast, Noosa and Moreton Bay Council Areas.",
     "track_end": true
    }
   },
@@ -1076,10 +1076,10 @@
      "Green · 8 Dec 19:59"
     ],
     "key": "gdacs:TC:1001355",
-    "lat": 2.8,
+    "lat": 1.4,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001355",
-    "lon": 79.1,
+    "lon": 78.9,
     "news": false,
     "notify": false,
     "rank": 0,
