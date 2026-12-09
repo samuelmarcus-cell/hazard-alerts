@@ -562,7 +562,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Central Highlands and Coalfields, Wide Bay and Burnett, Maranoa and Warrego, Darling Downs and Granite Belt and Southeast Coast Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Central Highlands and Coalfields, Wide Bay and Burnett, Darling Downs and Granite Belt and Southeast Coast Forecast Districts.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/products/IDQ21035.shtml": {
@@ -1022,10 +1022,10 @@
      "Green · 4 Dec 20:35"
     ],
     "key": "gdacs:TC:1001353",
-    "lat": -7.1,
+    "lat": -7.32,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-    "lon": 80.21,
+    "lon": 79.83,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1175,28 +1175,29 @@
     "rank": 0,
     "title": "Watch and Act: JAKES WAY, WILTON",
     "track_end": true
-   },
-   "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689287": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-09T06:17:26.225466+00:00",
-    "history": [
-     "Watch and Act · 9 Dec 17:17"
-    ],
-    "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689287",
-    "lat": -33.738986497999974,
-    "level": "Watch and Act",
-    "link": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates",
-    "lon": 148.7801350520001,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: MID WESTERN HWY, WOODSTOCK",
-    "track_end": true
    }
   },
   "QLD Fire": {},
-  "SA CFS": {},
+  "SA CFS": {
+   "SA CFS:Grass Fire|Orland Road, Kulde Road, and Karoonda Highway, approximately 15 km north east of Tailem Bend, in the Murraylands": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-09T07:32:25.834405+00:00",
+    "history": [
+     "Watch and Act · 9 Dec 18:32"
+    ],
+    "key": "SA CFS:Grass Fire|Orland Road, Kulde Road, and Karoonda Highway, approximately 15 km north east of Tailem Bend, in the Murraylands",
+    "lat": -35.1465035074057,
+    "level": "Watch and Act",
+    "link": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Watch-and-Act-Prepare-to-Leave-Naturi-20261209175336.html",
+    "lon": 139.616632256534,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch and Act:Bushfire NATURI - Prepare to Leave",
+    "track_end": true
+   }
+  },
   "TasALERT": {
    "TasALERT:Bushfire|Five Mile Jim Road": {
     "colour": 16361509,
