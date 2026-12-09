@@ -71,7 +71,7 @@
    "warned": false
   },
   "GDACS": {
-   "failing_since": null,
+   "failing_since": "2026-12-09T13:17:51.509754+00:00",
    "warned": false
   },
   "Guardian World": {
@@ -478,7 +478,8 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-09/queensland-smoke-alarm-compliance-january-1/107445964",
   "https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620",
-  "https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110"
+  "https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110",
+  "https://www.aljazeera.com/news/2026/12/9/air-pollution-kills-3300-a-year-in-bosnia-as-winter-smog-rivals-new-delhi?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -503,7 +504,26 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {},
+  "Al Jazeera": {
+   "Al Jazeera:https://www.aljazeera.com/?t=1796815889": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-09T13:17:51.509754+00:00",
+    "history": [
+     "Hazard news · 10 Dec 00:17"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796815889",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/12/9/air-pollution-kills-3300-a-year-in-bosnia-as-winter-smog-rivals-new-delhi?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Air pollution kills 3,300 a year in Bosnia as winter smog rivals New Delhi",
+    "track_end": false
+   }
+  },
   "BBC Asia": {},
   "BBC World": {},
   "BoM NSW/ACT": {
@@ -754,45 +774,7 @@
    }
   },
   "Concurrent events": {},
-  "Fire danger (NSW)": {
-   "fdr:NSW:2026-12-10": {
-    "attachment_id": null,
-    "colour": 16088064,
-    "embed": {
-     "color": 16088064,
-     "description": "2 district(s) forecast Extreme or higher.",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Extreme",
-       "value": "Greater Sydney Region, Illawarra/Shoalhaven"
-      }
-     ],
-     "footer": {
-      "text": "Fire danger (NSW)"
-     },
-     "timestamp": "2026-12-09T13:03:09.051741+00:00",
-     "title": "🔥 Extreme fire danger forecast — NSW, Thu 10 Dec",
-     "url": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-12-09T13:02:51.744149+00:00",
-    "history": [
-     "Extreme · 10 Dec 00:02"
-    ],
-    "key": "fdr:NSW:2026-12-10",
-    "lat": null,
-    "level": "Extreme",
-    "link": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans",
-    "lon": null,
-    "message_id": "1580208181408432271",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Extreme fire danger forecast — NSW, Thu 10 Dec",
-    "track_end": false
-   }
-  },
+  "Fire danger (NSW)": {},
   "Fire danger (VIC)": {
    "fdr:VIC:2026-12-13": {
     "attachment_id": null,
