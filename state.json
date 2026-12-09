@@ -15,7 +15,7 @@
    "warned": false
   },
   "ASMC haze": {
-   "failing_since": "2026-12-09T08:32:25.779272+00:00",
+   "failing_since": null,
    "warned": false
   },
   "Al Jazeera": {
@@ -968,10 +968,10 @@
      "Green · 3 Dec 19:02"
     ],
     "key": "gdacs:FL:1104290",
-    "lat": 34.8045487,
+    "lat": 35.2256914,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "lon": -86.9711698,
+    "lon": -87.4016388,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1293,24 +1293,6 @@
   },
   "VicEmergency": {},
   "WA DFES": {
-   "WA DFES:834730": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-09T07:02:25.795361+00:00",
-    "history": [
-     "Watch and Act · 9 Dec 18:02"
-    ],
-    "key": "WA DFES:834730",
-    "lat": -30.64716950471672,
-    "level": "Watch and Act",
-    "link": "https://emergency.wa.gov.au/warnings/6b18f80c106f2d05d3390838",
-    "lon": 115.83352513071182,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act LEAVE NOW IF YOU ARE NOT PREPARED - DANDARAGAN",
-    "track_end": true
-   },
    "WA DFES:834739": {
     "colour": 16361509,
     "emoji": "🔥",
@@ -1319,10 +1301,10 @@
      "Watch and Act · 9 Dec 19:32"
     ],
     "key": "WA DFES:834739",
-    "lat": -31.89407666,
+    "lat": -32.203282919773926,
     "level": "Watch and Act",
     "link": "https://emergency.wa.gov.au/warnings/6b190a84688d36ca2a27ef71",
-    "lon": 116.55826773,
+    "lon": 116.63998735739192,
     "news": false,
     "notify": false,
     "rank": 0,
