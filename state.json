@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1580072043557425192",
-  "map_hash": "5b6f98c8bdc3",
+  "attachment_id": "1580158990568914985",
+  "map_hash": "36b2c9144b94",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -15,7 +15,7 @@
    "warned": false
   },
   "ASMC haze": {
-   "failing_since": null,
+   "failing_since": "2026-12-09T09:47:25.578074+00:00",
    "warned": false
   },
   "Al Jazeera": {
@@ -580,7 +580,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Gympie, Somerset, Western Downs, South Burnett, Toowoomba, Sunshine Coast, Noosa and Moreton Bay Council Areas.",
+    "title": "Severe Thunderstorm Warning - Southeast Queensland for Noosa and parts of Gympie, South Burnett, Sunshine Coast and Somerset Council Areas.",
     "track_end": true
    }
   },
@@ -622,7 +622,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Central West, Great Southern, Central Wheat Belt, Gascoyne and South Coastal districts.",
+    "title": "Severe Thunderstorm Warning for parts of Gascoyne, Central West, South Coastal, Great Southern and Central Wheat Belt districts.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
@@ -1088,76 +1088,7 @@
    }
   },
   "Guardian World": {},
-  "NSW RFS": {
-   "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689238": {
-    "attachment_id": "1580049381657153589",
-    "colour": 13840175,
-    "embed": {
-     "color": 13840175,
-     "description": "NSW RFS: Emergency Warning current.",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Location",
-       "value": "WEDDERBURN RD, ST HELENS PARK 2560"
-      },
-      {
-       "inline": true,
-       "name": "Council Area",
-       "value": "Campbelltown"
-      },
-      {
-       "inline": false,
-       "name": "Status",
-       "value": "Not yet controlled"
-      },
-      {
-       "inline": true,
-       "name": "Type",
-       "value": "Bush Fire"
-      },
-      {
-       "inline": true,
-       "name": "Size",
-       "value": "0 ha"
-      },
-      {
-       "inline": false,
-       "name": "History",
-       "value": "Watch and Act · 9 Dec 13:01\nEmergency Warning · 9 Dec 13:31"
-      },
-      {
-       "inline": false,
-       "name": "Map",
-       "value": "[Open map](https://www.openstreetmap.org/?mlat=-34.1042&mlon=150.8119#map=8/-34.1042/150.8119)"
-      }
-     ],
-     "footer": {
-      "text": "NSW RFS"
-     },
-     "timestamp": "2026-12-09T02:32:07.866168+00:00",
-     "title": "🔥 EMERGENCY WARNING: WEDDERBURN RD, ST HELENS PARK",
-     "url": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-12-09T02:01:54.030188+00:00",
-    "history": [
-     "Watch and Act · 9 Dec 13:01",
-     "Emergency Warning · 9 Dec 13:31"
-    ],
-    "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689238",
-    "lat": -34.10415782399997,
-    "level": "Emergency Warning",
-    "link": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates",
-    "lon": 150.81190538300007,
-    "message_id": "1580049381887975434",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Watch and Act: WEDDERBURN RD, ST HELENS PARK",
-    "track_end": true
-   }
-  },
+  "NSW RFS": {},
   "QLD Fire": {},
   "SA CFS": {
    "SA CFS:Grass Fire|Orland Road, Kulde Road, and Karoonda Highway, approximately 15 km north east of Tailem Bend, in the Murraylands": {
