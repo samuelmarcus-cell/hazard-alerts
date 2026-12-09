@@ -927,24 +927,6 @@
     "title": "Flood — United States",
     "track_end": true
    },
-   "gdacs:FL:1104292": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-12-02T08:29:44.459216+00:00",
-    "history": [
-     "Green · 2 Dec 19:29"
-    ],
-    "key": "gdacs:FL:1104292",
-    "lat": 36.2098928,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104292",
-    "lon": 35.9549844,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Türkiye",
-    "track_end": true
-   },
    "gdacs:FL:1104294": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -997,24 +979,6 @@
     "notify": false,
     "rank": 0,
     "title": "Tropical cyclone",
-    "track_end": true
-   },
-   "gdacs:TC:1001354": {
-    "colour": 4431943,
-    "emoji": "🌀",
-    "first_seen": "2026-12-03T15:18:12.210087+00:00",
-    "history": [
-     "Green · 4 Dec 02:18"
-    ],
-    "key": "gdacs:TC:1001354",
-    "lat": -11.0,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001354",
-    "lon": 169.0,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Tropical cyclone — Solomon Islands",
     "track_end": true
    },
    "gdacs:TC:1001355": {
