@@ -15,7 +15,7 @@
    "warned": false
   },
   "ASMC haze": {
-   "failing_since": "2026-12-09T05:17:26.309934+00:00",
+   "failing_since": null,
    "warned": false
   },
   "Al Jazeera": {
@@ -563,7 +563,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Weather Warning for Furneaux Islands and parts of Western, Upper Derwent Valley, South East, North West Coast, Central North, Central Plateau and Midlands Forecast Districts.",
+    "title": "Severe Weather Warning for Furneaux Islands and parts of North West Coast, Central North, Central Plateau and Midlands Forecast Districts.",
     "track_end": true
    }
   },
