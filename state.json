@@ -15,7 +15,7 @@
    "warned": false
   },
   "ASMC haze": {
-   "failing_since": null,
+   "failing_since": "2026-12-09T08:32:25.779272+00:00",
    "warned": false
   },
   "Al Jazeera": {
@@ -1309,6 +1309,24 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: Bushfire Watch and Act LEAVE NOW IF YOU ARE NOT PREPARED - DANDARAGAN",
+    "track_end": true
+   },
+   "WA DFES:834739": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-09T08:32:25.779272+00:00",
+    "history": [
+     "Watch and Act · 9 Dec 19:32"
+    ],
+    "key": "WA DFES:834739",
+    "lat": -31.89407666,
+    "level": "Watch and Act",
+    "link": "https://emergency.wa.gov.au/warnings/6b190a84688d36ca2a27ef71",
+    "lon": 116.55826773,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act PREPARE TO LEAVE - WANDOO NATIONAL PARK",
     "track_end": true
    }
   }
