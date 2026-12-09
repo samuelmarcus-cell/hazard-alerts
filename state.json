@@ -15,7 +15,7 @@
    "warned": false
   },
   "ASMC haze": {
-   "failing_since": "2026-12-09T06:17:26.225466+00:00",
+   "failing_since": null,
    "warned": false
   },
   "Al Jazeera": {
@@ -598,7 +598,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Western Downs, Toowoomba and Lockyer Valley Council Areas.",
+    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Somerset, Western Downs, Toowoomba and Lockyer Valley Council Areas.",
     "track_end": true
    }
   },
@@ -1291,7 +1291,26 @@
    }
   },
   "VicEmergency": {},
-  "WA DFES": {}
+  "WA DFES": {
+   "WA DFES:834730": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-09T07:02:25.795361+00:00",
+    "history": [
+     "Watch and Act · 9 Dec 18:02"
+    ],
+    "key": "WA DFES:834730",
+    "lat": -30.64716950471672,
+    "level": "Watch and Act",
+    "link": "https://emergency.wa.gov.au/warnings/6b18f80c106f2d05d3390838",
+    "lon": 115.83352513071182,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act LEAVE NOW IF YOU ARE NOT PREPARED - DANDARAGAN",
+    "track_end": true
+   }
+  }
  },
  "version": 2
 }
