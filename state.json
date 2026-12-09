@@ -569,24 +569,6 @@
   "BoM TAS": {},
   "BoM VIC": {},
   "BoM WA": {
-   "bom:http://reg.bom.gov.au/products/IDW21033.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-12-09T08:17:25.865186+00:00",
-    "history": [
-     "Warning · 9 Dec 19:17"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDW21033.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDW21033.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Gascoyne, Central West, South Coastal, Great Southern and Central Wheat Belt districts.",
-    "track_end": true
-   },
    "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
     "colour": 16088064,
     "emoji": "🔥",
@@ -1052,26 +1034,7 @@
   "Guardian World": {},
   "NSW RFS": {},
   "QLD Fire": {},
-  "SA CFS": {
-   "SA CFS:Grass Fire|Orland Road, Kulde Road, and Karoonda Highway, approximately 15 km north east of Tailem Bend, in the Murraylands": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-09T07:32:25.834405+00:00",
-    "history": [
-     "Watch and Act · 9 Dec 18:32"
-    ],
-    "key": "SA CFS:Grass Fire|Orland Road, Kulde Road, and Karoonda Highway, approximately 15 km north east of Tailem Bend, in the Murraylands",
-    "lat": -35.1465035074057,
-    "level": "Watch and Act",
-    "link": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Watch-and-Act-Prepare-to-Leave-Naturi-20261209175336.html",
-    "lon": 139.616632256534,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch and Act:Bushfire NATURI - Prepare to Leave",
-    "track_end": true
-   }
-  },
+  "SA CFS": {},
   "TasALERT": {
    "TasALERT:Bushfire|Five Mile Jim Road": {
     "colour": 16361509,
