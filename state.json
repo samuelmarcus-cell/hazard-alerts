@@ -1040,62 +1040,7 @@
   "NSW RFS": {},
   "QLD Fire": {},
   "SA CFS": {},
-  "TasALERT": {
-   "TasALERT:Bushfire|Five Mile Jim Road": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-07T23:58:55.332707+00:00",
-    "history": [
-     "Watch and Act · 8 Dec 10:58"
-    ],
-    "key": "TasALERT:Bushfire|Five Mile Jim Road",
-    "lat": -39.91899,
-    "level": "Watch and Act",
-    "link": "https://alert.tas.gov.au/?id=1fb742e5-b640-452d-ab66-94afb0df8c58",
-    "lon": 147.96391,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act - Five Mile Jim Road - Monitor conditions as they are changing",
-    "track_end": true
-   },
-   "TasALERT:Bushfire|Mt Boyes and Surrounds": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-06T04:09:53.288742+00:00",
-    "history": [
-     "Watch and Act · 6 Dec 15:09"
-    ],
-    "key": "TasALERT:Bushfire|Mt Boyes and Surrounds",
-    "lat": -39.87938,
-    "level": "Watch and Act",
-    "link": "https://alert.tas.gov.au/?id=37a0c6a0-2891-4773-843c-117afd3ddfa1",
-    "lon": 147.91893,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act - Mt Boyes and Surrounds - Monitor conditions as they are changing",
-    "track_end": true
-   },
-   "TasALERT:Bushfire|Wingaroo, Foochow Conservation area and surrounds": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-02T09:45:17.481392+00:00",
-    "history": [
-     "Watch and Act · 2 Dec 20:45"
-    ],
-    "key": "TasALERT:Bushfire|Wingaroo, Foochow Conservation area and surrounds",
-    "lat": -39.87245,
-    "level": "Watch and Act",
-    "link": "https://alert.tas.gov.au/?id=640e4882-5587-44de-abd3-8e726f4b29cb",
-    "lon": 148.06644,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act - Wingaroo, Foochow Conservation Area and surrounds - Not safe to return",
-    "track_end": true
-   }
-  },
+  "TasALERT": {},
   "US fires": {
    "us:2026-COCUX-001160": {
     "colour": 16361509,
