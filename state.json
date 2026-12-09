@@ -483,26 +483,7 @@
   "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss"
  ],
  "sources": {
-  "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-09T06:47:25.772488+00:00",
-    "history": [
-     "Hazard news · 9 Dec 17:47"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Thousands evacuated from riot-hit city as Indonesia makes 'hoax' arrests",
-    "track_end": false
-   }
-  },
+  "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
