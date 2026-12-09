@@ -580,7 +580,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Somerset, Western Downs, Toowoomba and Lockyer Valley Council Areas.",
+    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Somerset, Western Downs, South Burnett, Toowoomba, Sunshine Coast and Moreton Bay Council Areas.",
     "track_end": true
    }
   },
@@ -607,6 +607,24 @@
   },
   "BoM VIC": {},
   "BoM WA": {
+   "bom:http://reg.bom.gov.au/products/IDW21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-09T08:17:25.865186+00:00",
+    "history": [
+     "Warning · 9 Dec 19:17"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDW21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDW21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Central West, Great Southern, Central Wheat Belt, Gascoyne and South Coastal districts.",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
     "colour": 16088064,
     "emoji": "🔥",
@@ -1155,7 +1173,7 @@
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "EMERGENCY WARNING: WEDDERBURN RD, ST HELENS PARK",
+    "title": "Watch and Act: WEDDERBURN RD, ST HELENS PARK",
     "track_end": true
    },
    "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689255": {
