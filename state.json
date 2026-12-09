@@ -15,7 +15,7 @@
    "warned": false
   },
   "ASMC haze": {
-   "failing_since": null,
+   "failing_since": "2026-12-09T07:17:25.989807+00:00",
    "warned": false
   },
   "Al Jazeera": {
@@ -482,24 +482,6 @@
  ],
  "sources": {
   "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-09T03:16:53.411198+00:00",
-    "history": [
-     "Hazard news · 9 Dec 14:16"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Residents told it's too late to leave as bushfire burns in Sydney's south-west",
-    "track_end": false
-   },
    "abc:https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110": {
     "colour": 2001125,
     "emoji": "📰",
@@ -1202,10 +1184,10 @@
      "Watch and Act · 9 Dec 17:17"
     ],
     "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689287",
-    "lat": -33.737934036999945,
+    "lat": -33.738986497999974,
     "level": "Watch and Act",
     "link": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates",
-    "lon": 148.77557842700003,
+    "lon": 148.7801350520001,
     "news": false,
     "notify": false,
     "rank": 0,
