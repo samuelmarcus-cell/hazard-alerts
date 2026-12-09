@@ -477,7 +477,8 @@
   "https://www.theguardian.com/us-news/2026/dec/08/california-man-park-fire-sentenced-arson",
   "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-09/queensland-smoke-alarm-compliance-january-1/107445964",
-  "https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620"
+  "https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620",
+  "https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110"
  ],
  "sources": {
   "ABC News": {
@@ -497,6 +498,24 @@
     "notify": false,
     "rank": 0,
     "title": "Residents told it's too late to leave as bushfire burns in Sydney's south-west",
+    "track_end": false
+   },
+   "abc:https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-09T06:47:25.772488+00:00",
+    "history": [
+     "Hazard news · 9 Dec 17:47"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Thousands evacuated from riot-hit city as Indonesia makes 'hoax' arrests",
     "track_end": false
    }
   },
