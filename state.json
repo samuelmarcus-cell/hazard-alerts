@@ -755,45 +755,83 @@
   },
   "Concurrent events": {},
   "Fire danger (NSW)": {
-   "fdr:NSW:2026-12-09": {
+   "fdr:NSW:2026-12-10": {
     "attachment_id": null,
     "colour": 16088064,
     "embed": {
      "color": 16088064,
-     "description": "4 district(s) forecast Extreme or higher.",
+     "description": "2 district(s) forecast Extreme or higher.",
      "fields": [
       {
-       "inline": false,
+       "inline": true,
        "name": "Extreme",
-       "value": "Central Ranges, Greater Sydney Region, Illawarra/Shoalhaven, Lower Central West Plains"
+       "value": "Greater Sydney Region, Illawarra/Shoalhaven"
       }
      ],
      "footer": {
       "text": "Fire danger (NSW)"
      },
-     "timestamp": "2026-12-07T13:13:07.626623+00:00",
-     "title": "🔥 Extreme fire danger forecast — NSW, Wed 9 Dec",
+     "timestamp": "2026-12-09T13:03:09.051741+00:00",
+     "title": "🔥 Extreme fire danger forecast — NSW, Thu 10 Dec",
      "url": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans"
     },
     "emoji": "🔥",
-    "first_seen": "2026-12-07T13:12:54.453307+00:00",
+    "first_seen": "2026-12-09T13:02:51.744149+00:00",
     "history": [
-     "Extreme · 8 Dec 00:12"
+     "Extreme · 10 Dec 00:02"
     ],
-    "key": "fdr:NSW:2026-12-09",
+    "key": "fdr:NSW:2026-12-10",
     "lat": null,
     "level": "Extreme",
     "link": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans",
     "lon": null,
-    "message_id": "1579485915779301492",
+    "message_id": "1580208181408432271",
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "Extreme fire danger forecast — NSW, Wed 9 Dec",
+    "title": "Extreme fire danger forecast — NSW, Thu 10 Dec",
     "track_end": false
    }
   },
-  "Fire danger (VIC)": {},
+  "Fire danger (VIC)": {
+   "fdr:VIC:2026-12-13": {
+    "attachment_id": null,
+    "colour": 16088064,
+    "embed": {
+     "color": 16088064,
+     "description": "1 district(s) forecast Extreme or higher.",
+     "fields": [
+      {
+       "inline": true,
+       "name": "Extreme",
+       "value": "Mallee"
+      }
+     ],
+     "footer": {
+      "text": "Fire danger (VIC)"
+     },
+     "timestamp": "2026-12-09T13:03:10.457840+00:00",
+     "title": "🔥 Extreme fire danger forecast — VIC, Sun 13 Dec",
+     "url": "https://emergency.vic.gov.au/respond/"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-12-09T13:02:51.744149+00:00",
+    "history": [
+     "Extreme · 10 Dec 00:02"
+    ],
+    "key": "fdr:VIC:2026-12-13",
+    "lat": null,
+    "level": "Extreme",
+    "link": "https://emergency.vic.gov.au/respond/",
+    "lon": null,
+    "message_id": "1580208186994991266",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "Extreme fire danger forecast — VIC, Sun 13 Dec",
+    "track_end": false
+   }
+  },
   "GDACS": {
    "gdacs:FL:1104167": {
     "colour": 4431943,
