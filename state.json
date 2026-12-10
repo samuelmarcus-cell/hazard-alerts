@@ -1068,26 +1068,7 @@
    }
   },
   "VicEmergency": {},
-  "WA DFES": {
-   "WA DFES:834861": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-10T09:20:34.172894+00:00",
-    "history": [
-     "Watch and Act · 10 Dec 20:20"
-    ],
-    "key": "WA DFES:834861",
-    "lat": -34.29625736148959,
-    "level": "Watch and Act",
-    "link": "https://emergency.wa.gov.au/warnings/6b1a61661a116751044794f1",
-    "lon": 115.30227751266423,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - SCOTT RIVER AND SCOTT RIVER EAST",
-    "track_end": true
-   }
-  }
+  "WA DFES": {}
  },
  "version": 2
 }
