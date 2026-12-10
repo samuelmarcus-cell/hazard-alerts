@@ -485,26 +485,27 @@
   "https://www.abc.net.au/news/2026-12-10/cameron-munster-to-leave-melbourne-storm/107482510",
   "https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458",
   "https://www.abc.net.au/news/2026-12-10/hana-bath-australian-figure-skating/107346736",
-  "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states"
+  "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
+  "https://www.abc.net.au/news/2026-12-10/thunderstorms-leave-trail-of-destruction-in-southern-wa/107483632"
  ],
  "sources": {
   "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458": {
+   "abc:https://www.abc.net.au/news/2026-12-10/thunderstorms-leave-trail-of-destruction-in-southern-wa/107483632": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-09T23:34:27.863049+00:00",
+    "first_seen": "2026-12-10T04:05:01.480433+00:00",
     "history": [
-     "Hazard news · 10 Dec 10:34"
+     "Hazard news · 10 Dec 15:05"
     ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458",
+    "key": "abc:https://www.abc.net.au/news/2026-12-10/thunderstorms-leave-trail-of-destruction-in-southern-wa/107483632",
     "lat": null,
     "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458",
+    "link": "https://www.abc.net.au/news/2026-12-10/thunderstorms-leave-trail-of-destruction-in-southern-wa/107483632",
     "lon": null,
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Fears of a volatile bushfire season after Sydney 'wake-up call'",
+    "title": "WA hit by freak thunderstorm with more than 800,000 lightning strikes",
     "track_end": false
    }
   },
