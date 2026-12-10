@@ -535,14 +535,14 @@
    }
   },
   "BBC Asia": {
-   "BBC Asia:https://www.bbc.co.uk/weather/videos/c65y1eem8r75o#0": {
+   "BBC Asia:https://www.bbc.co.uk/weather/videos/c65y1eem8r75o#1": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-09T14:32:51.821102+00:00",
+    "first_seen": "2026-12-10T12:05:34.420135+00:00",
     "history": [
-     "Hazard news · 10 Dec 01:32"
+     "Hazard news · 10 Dec 23:05"
     ],
-    "key": "BBC Asia:https://www.bbc.co.uk/weather/videos/c65y1eem8r75o#0",
+    "key": "BBC Asia:https://www.bbc.co.uk/weather/videos/c65y1eem8r75o#1",
     "lat": null,
     "level": "Hazard news",
     "link": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
@@ -832,10 +832,10 @@
      "Green · 8 Dec 18:59"
     ],
     "key": "gdacs:FL:1104167",
-    "lat": -1.1944701,
+    "lat": -0.126866,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
-    "lon": -80.2631268,
+    "lon": -78.466359,
     "news": false,
     "notify": false,
     "rank": 0,
