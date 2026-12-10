@@ -1104,42 +1104,6 @@
     "rank": 0,
     "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - SCOTT RIVER AND SCOTT RIVER EAST",
     "track_end": true
-   },
-   "WA DFES:834892": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-10T06:50:00.730619+00:00",
-    "history": [
-     "Watch and Act · 10 Dec 17:50"
-    ],
-    "key": "WA DFES:834892",
-    "lat": -34.31103606639759,
-    "level": "Watch and Act",
-    "link": "https://emergency.wa.gov.au/warnings/6b1a445c7cc311bda9a601c4",
-    "lon": 116.73885798764385,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act PREPARE TO LEAVE - FRANKLAND RIVER, MORDALUP AND TONEBRIDGE",
-    "track_end": true
-   },
-   "WA DFES:834924": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-10T08:05:33.750930+00:00",
-    "history": [
-     "Watch and Act · 10 Dec 19:05"
-    ],
-    "key": "WA DFES:834924",
-    "lat": -32.21649675108268,
-    "level": "Watch and Act",
-    "link": "https://emergency.wa.gov.au/warnings/6b1a59141a116751044792b6",
-    "lon": 115.9163563443303,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - OAKFORD",
-    "track_end": true
    }
   }
  },
