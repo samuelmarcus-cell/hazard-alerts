@@ -488,7 +488,8 @@
   "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
   "https://www.abc.net.au/news/2026-12-10/thunderstorms-leave-trail-of-destruction-in-southern-wa/107483632",
   "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -514,6 +515,24 @@
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
+   "Al Jazeera:https://www.aljazeera.com/?t=1796883704": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-10T07:35:00.500165+00:00",
+    "history": [
+     "Hazard news · 10 Dec 18:35"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796883704",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Storms claim more victims as they batter Gaza’s displaced population",
+    "track_end": false
+   },
    "Al Jazeera:https://www.aljazeera.com/?t=1796885976": {
     "colour": 2001125,
     "emoji": "📰",
