@@ -614,7 +614,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Goldfields, South East Coastal, Gascoyne, Great Southern and Central Wheat Belt districts.",
+    "title": "Severe Thunderstorm Warning for parts of Gascoyne, Goldfields, South East Coastal, South Interior and Great Southern districts.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
@@ -886,10 +886,10 @@
      "Green · 11 Nov 18:50"
     ],
     "key": "gdacs:FL:1104253",
-    "lat": -8.7892855,
+    "lat": 0.9043104,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "lon": 117.146169,
+    "lon": 100.4573683,
     "news": false,
     "notify": false,
     "rank": 0,
