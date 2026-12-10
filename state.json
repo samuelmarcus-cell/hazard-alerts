@@ -1005,26 +1005,7 @@
     "track_end": false
    }
   },
-  "NSW RFS": {
-   "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689238": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-10T01:04:27.715898+00:00",
-    "history": [
-     "Watch and Act · 10 Dec 12:04"
-    ],
-    "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689238",
-    "lat": -34.10624013499995,
-    "level": "Watch and Act",
-    "link": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates",
-    "lon": 150.81207275400004,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: WEDDERBURN RD, ST HELENS PARK",
-    "track_end": true
-   }
-  },
+  "NSW RFS": {},
   "QLD Fire": {},
   "SA CFS": {},
   "TasALERT": {
@@ -1102,6 +1083,24 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: Bushfire Watch and Act AVOID THE AREA - CORRIGIN AND GORGE ROCK",
+    "track_end": true
+   },
+   "WA DFES:834892": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-10T06:50:00.730619+00:00",
+    "history": [
+     "Watch and Act · 10 Dec 17:50"
+    ],
+    "key": "WA DFES:834892",
+    "lat": -34.31429368780482,
+    "level": "Watch and Act",
+    "link": "https://emergency.wa.gov.au/warnings/6b1a445c7cc311bda9a601c4",
+    "lon": 116.68572900117576,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - FRANKLAND RIVER, MORDALUP AND TONEBRIDGE",
     "track_end": true
    }
   }
