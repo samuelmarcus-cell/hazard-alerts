@@ -489,24 +489,6 @@
  ],
  "sources": {
   "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-10/cameron-munster-to-leave-melbourne-storm/107482510": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-09T22:19:27.489536+00:00",
-    "history": [
-     "Hazard news · 10 Dec 09:19"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-10/cameron-munster-to-leave-melbourne-storm/107482510",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-10/cameron-munster-to-leave-melbourne-storm/107482510",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Storm great Munster to leave at end of 2027, headed for Rabbitohs",
-    "track_end": false
-   },
    "abc:https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458": {
     "colour": 2001125,
     "emoji": "📰",
