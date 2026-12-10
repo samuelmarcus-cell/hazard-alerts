@@ -486,7 +486,8 @@
   "https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458",
   "https://www.abc.net.au/news/2026-12-10/hana-bath-australian-figure-skating/107346736",
   "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
-  "https://www.abc.net.au/news/2026-12-10/thunderstorms-leave-trail-of-destruction-in-southern-wa/107483632"
+  "https://www.abc.net.au/news/2026-12-10/thunderstorms-leave-trail-of-destruction-in-southern-wa/107483632",
+  "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean"
  ],
  "sources": {
   "ABC News": {
@@ -965,7 +966,26 @@
     "track_end": true
    }
   },
-  "Guardian World": {},
+  "Guardian World": {
+   "Guardian World:https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-10T05:35:00.971104+00:00",
+    "history": [
+     "Hazard news · 10 Dec 16:35"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
+    "track_end": false
+   }
+  },
   "NSW RFS": {
    "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689238": {
     "colour": 16361509,
