@@ -1086,24 +1086,6 @@
     "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - SCOTT RIVER AND SCOTT RIVER EAST",
     "track_end": true
    },
-   "WA DFES:834891": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-10T06:05:00.652837+00:00",
-    "history": [
-     "Watch and Act · 10 Dec 17:05"
-    ],
-    "key": "WA DFES:834891",
-    "lat": -32.390903928485656,
-    "level": "Watch and Act",
-    "link": "https://emergency.wa.gov.au/warnings/6b1a3b077cc311bda9a5ff37",
-    "lon": 117.9538106567673,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act AVOID THE AREA - CORRIGIN AND GORGE ROCK",
-    "track_end": true
-   },
    "WA DFES:834892": {
     "colour": 16361509,
     "emoji": "🔥",
