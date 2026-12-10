@@ -484,7 +484,8 @@
   "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-10/cameron-munster-to-leave-melbourne-storm/107482510",
   "https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458",
-  "https://www.abc.net.au/news/2026-12-10/hana-bath-australian-figure-skating/107346736"
+  "https://www.abc.net.au/news/2026-12-10/hana-bath-australian-figure-skating/107346736",
+  "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states"
  ],
  "sources": {
   "ABC News": {
@@ -1001,7 +1002,26 @@
     "track_end": true
    }
   },
-  "Guardian World": {},
+  "Guardian World": {
+   "Guardian World:https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-10T02:19:27.917553+00:00",
+    "history": [
+     "Hazard news · 10 Dec 13:19"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "‘Exceptional and dangerous’ heatwave forecast for Australia’s eastern states",
+    "track_end": false
+   }
+  },
   "NSW RFS": {
    "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689238": {
     "colour": 16361509,
@@ -1025,6 +1045,24 @@
   "QLD Fire": {},
   "SA CFS": {},
   "TasALERT": {
+   "TasALERT:Bushfire|Salmon Tier, Red Hills, Sandy Flats Hill and the area to the west of Triabunna and surrounds": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-10T02:19:27.917553+00:00",
+    "history": [
+     "Watch and Act · 10 Dec 13:19"
+    ],
+    "key": "TasALERT:Bushfire|Salmon Tier, Red Hills, Sandy Flats Hill and the area to the west of Triabunna and surrounds",
+    "lat": -42.45823,
+    "level": "Watch and Act",
+    "link": "https://alert.tas.gov.au/?id=61f8a046-05c6-408a-9590-8ed14830a7ec",
+    "lon": 147.88663,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act - Salmon Tier, Red Hills, Sandy Flats Hill - Triabunna - Monitor conditions as they are changing",
+    "track_end": true
+   },
    "TasALERT:Bushfire|Triabunna, Salmons Flats, Okehampton Road, Freestone Point Road & surrounding areas": {
     "colour": 16361509,
     "emoji": "🔥",
