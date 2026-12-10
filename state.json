@@ -506,24 +506,6 @@
     "title": "Storm great Munster to leave at end of 2027, headed for Rabbitohs",
     "track_end": false
    },
-   "abc:https://www.abc.net.au/news/2026-12-10/hana-bath-australian-figure-skating/107346736": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-10T00:34:27.773727+00:00",
-    "history": [
-     "Hazard news · 10 Dec 11:34"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-10/hana-bath-australian-figure-skating/107346736",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-10/hana-bath-australian-figure-skating/107346736",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "The Australian teen taking figure skating by storm",
-    "track_end": false
-   },
    "abc:https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458": {
     "colour": 2001125,
     "emoji": "📰",
@@ -1020,7 +1002,26 @@
    }
   },
   "Guardian World": {},
-  "NSW RFS": {},
+  "NSW RFS": {
+   "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689238": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-10T01:04:27.715898+00:00",
+    "history": [
+     "Watch and Act · 10 Dec 12:04"
+    ],
+    "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689238",
+    "lat": -34.10624013499995,
+    "level": "Watch and Act",
+    "link": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates",
+    "lon": 150.81207275400004,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: WEDDERBURN RD, ST HELENS PARK",
+    "track_end": true
+   }
+  },
   "QLD Fire": {},
   "SA CFS": {},
   "TasALERT": {},
