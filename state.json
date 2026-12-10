@@ -1024,7 +1024,26 @@
   },
   "QLD Fire": {},
   "SA CFS": {},
-  "TasALERT": {},
+  "TasALERT": {
+   "TasALERT:Bushfire|Triabunna, Salmons Flats, Okehampton Road, Freestone Point Road & surrounding areas": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-10T01:49:28.125411+00:00",
+    "history": [
+     "Watch and Act · 10 Dec 12:49"
+    ],
+    "key": "TasALERT:Bushfire|Triabunna, Salmons Flats, Okehampton Road, Freestone Point Road & surrounding areas",
+    "lat": -42.5132,
+    "level": "Watch and Act",
+    "link": "https://alert.tas.gov.au/?id=e6ec86dd-90ce-433b-a6dd-71dc768940e7",
+    "lon": 147.92365,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch & Act - Triabunna and Surrounds - Monitor conditions as they are changing",
+    "track_end": true
+   }
+  },
   "US fires": {
    "us:2026-COCUX-001160": {
     "colour": 16361509,
