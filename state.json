@@ -483,7 +483,8 @@
   "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-10/cameron-munster-to-leave-melbourne-storm/107482510",
-  "https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458"
+  "https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458",
+  "https://www.abc.net.au/news/2026-12-10/hana-bath-australian-figure-skating/107346736"
  ],
  "sources": {
   "ABC News": {
@@ -503,6 +504,24 @@
     "notify": false,
     "rank": 0,
     "title": "Storm great Munster to leave at end of 2027, headed for Rabbitohs",
+    "track_end": false
+   },
+   "abc:https://www.abc.net.au/news/2026-12-10/hana-bath-australian-figure-skating/107346736": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-10T00:34:27.773727+00:00",
+    "history": [
+     "Hazard news · 10 Dec 11:34"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-10/hana-bath-australian-figure-skating/107346736",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-10/hana-bath-australian-figure-skating/107346736",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "The Australian teen taking figure skating by storm",
     "track_end": false
    },
    "abc:https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458": {
@@ -526,26 +545,7 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796828989": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-09T18:33:49.951249+00:00",
-    "history": [
-     "Hazard news · 10 Dec 05:33"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796828989",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {
    "BBC Asia:https://www.bbc.co.uk/weather/videos/c65y1eem8r75o#0": {
     "colour": 2001125,
