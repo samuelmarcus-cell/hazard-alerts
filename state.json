@@ -610,7 +610,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Central Highlands and Coalfields, Central West and Maranoa and Warrego Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Central Highlands and Coalfields and Maranoa and Warrego Forecast Districts.",
     "track_end": true
    }
   },
@@ -1140,6 +1140,24 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - FRANKLAND RIVER, MORDALUP AND TONEBRIDGE",
+    "track_end": true
+   },
+   "WA DFES:834924": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-10T08:05:33.750930+00:00",
+    "history": [
+     "Watch and Act · 10 Dec 19:05"
+    ],
+    "key": "WA DFES:834924",
+    "lat": -32.21649675108268,
+    "level": "Watch and Act",
+    "link": "https://emergency.wa.gov.au/warnings/6b1a59141a116751044792b6",
+    "lon": 115.9163563443303,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - OAKFORD",
     "track_end": true
    }
   }
