@@ -559,6 +559,24 @@
   "BoM TAS": {},
   "BoM VIC": {},
   "BoM WA": {
+   "bom:http://reg.bom.gov.au/products/IDW21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-10T05:05:01.411133+00:00",
+    "history": [
+     "Warning · 10 Dec 16:05"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDW21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDW21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Goldfields, South East Coastal, Great Southern, Central Wheat Belt and Gascoyne districts.",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
     "colour": 16088064,
     "emoji": "🔥",
@@ -782,45 +800,7 @@
   },
   "Concurrent events": {},
   "Fire danger (NSW)": {},
-  "Fire danger (VIC)": {
-   "fdr:VIC:2026-12-13": {
-    "attachment_id": null,
-    "colour": 16088064,
-    "embed": {
-     "color": 16088064,
-     "description": "1 district(s) forecast Extreme or higher.",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Extreme",
-       "value": "Mallee"
-      }
-     ],
-     "footer": {
-      "text": "Fire danger (VIC)"
-     },
-     "timestamp": "2026-12-09T13:03:10.457840+00:00",
-     "title": "🔥 Extreme fire danger forecast — VIC, Sun 13 Dec",
-     "url": "https://emergency.vic.gov.au/respond/"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-12-09T13:02:51.744149+00:00",
-    "history": [
-     "Extreme · 10 Dec 00:02"
-    ],
-    "key": "fdr:VIC:2026-12-13",
-    "lat": null,
-    "level": "Extreme",
-    "link": "https://emergency.vic.gov.au/respond/",
-    "lon": null,
-    "message_id": "1580208186994991266",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Extreme fire danger forecast — VIC, Sun 13 Dec",
-    "track_end": false
-   }
-  },
+  "Fire danger (VIC)": {},
   "GDACS": {
    "gdacs:FL:1104167": {
     "colour": 4431943,
