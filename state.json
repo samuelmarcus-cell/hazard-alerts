@@ -984,26 +984,7 @@
     "track_end": true
    }
   },
-  "Guardian World": {
-   "Guardian World:https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-10T02:19:27.917553+00:00",
-    "history": [
-     "Hazard news · 10 Dec 13:19"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "‘Exceptional and dangerous’ heatwave forecast for Australia’s eastern states",
-    "track_end": false
-   }
-  },
+  "Guardian World": {},
   "NSW RFS": {
    "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689238": {
     "colour": 16361509,
@@ -1021,6 +1002,24 @@
     "notify": false,
     "rank": 0,
     "title": "Watch and Act: WEDDERBURN RD, ST HELENS PARK",
+    "track_end": true
+   },
+   "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689390": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-10T03:35:01.278468+00:00",
+    "history": [
+     "Watch and Act · 10 Dec 14:35"
+    ],
+    "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689390",
+    "lat": -32.44817899999998,
+    "level": "Watch and Act",
+    "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+    "lon": 148.8859950000001,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: MITCHELL HWY, MARYVALE",
     "track_end": true
    }
   },
