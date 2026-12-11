@@ -59,7 +59,7 @@
    "warned": false
   },
   "Canada fires": {
-   "failing_since": "2026-12-11T06:07:30.145621+00:00",
+   "failing_since": null,
    "warned": false
   },
   "Fire danger (NSW)": {
@@ -1033,7 +1033,26 @@
   },
   "NSW RFS": {},
   "QLD Fire": {},
-  "SA CFS": {},
+  "SA CFS": {
+   "SA CFS:Grass Fire|Sandy Creek, approximately 1.5km south west of the township of Sandy Creek, in the Mount Lofty Ranges": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-11T06:22:29.918082+00:00",
+    "history": [
+     "Watch and Act · 11 Dec 17:22"
+    ],
+    "key": "SA CFS:Grass Fire|Sandy Creek, approximately 1.5km south west of the township of Sandy Creek, in the Mount Lofty Ranges",
+    "lat": -34.6084447925447,
+    "level": "Watch and Act",
+    "link": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Watch-and-Act-Prepare-to-Leave-Sandy-Creek-20261211163902.html",
+    "lon": 138.82452030836,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch and Act:Bushfire SANDY CREEK - Prepare to Leave",
+    "track_end": true
+   }
+  },
   "TasALERT": {
    "TasALERT:Bushfire|Salmon Tier, Red Hills, Sandy Flats Hill and the area to the west of Triabunna and surrounds": {
     "colour": 16361509,
