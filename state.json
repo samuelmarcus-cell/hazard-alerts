@@ -502,26 +502,7 @@
   "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution"
  ],
  "sources": {
-  "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-11/jessie-billy-ingham-flood-death-coronial-inquest/107489260": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-11T08:07:29.500581+00:00",
-    "history": [
-     "Hazard news · 11 Dec 19:07"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-11/jessie-billy-ingham-flood-death-coronial-inquest/107489260",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-11/jessie-billy-ingham-flood-death-coronial-inquest/107489260",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Residents given unsuitable lifejackets in fatal flood evacuation, inquest told",
-    "track_end": false
-   }
-  },
+  "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
