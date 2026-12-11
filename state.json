@@ -493,31 +493,33 @@
   "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
   "https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608",
   "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
+  "https://www.abc.net.au/news/2026-12-11/thunderclap-of-tax-downgrades-heralds-economic-storm-ahead/107488406"
  ],
  "sources": {
-  "ABC News": {},
-  "ACT ESA": {},
-  "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1796920734": {
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-11/thunderclap-of-tax-downgrades-heralds-economic-storm-ahead/107488406": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-10T18:36:31.561354+00:00",
+    "first_seen": "2026-12-11T01:37:01.837976+00:00",
     "history": [
-     "Hazard news · 11 Dec 05:36"
+     "Hazard news · 11 Dec 12:37"
     ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1796920734",
+    "key": "abc:https://www.abc.net.au/news/2026-12-11/thunderclap-of-tax-downgrades-heralds-economic-storm-ahead/107488406",
     "lat": null,
     "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
+    "link": "https://www.abc.net.au/news/2026-12-11/thunderclap-of-tax-downgrades-heralds-economic-storm-ahead/107488406",
     "lon": null,
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
+    "title": "Drop in tax income points to economic storm ahead",
     "track_end": false
-   },
+   }
+  },
+  "ACT ESA": {},
+  "ASMC haze": {},
+  "Al Jazeera": {
    "Al Jazeera:https://www.aljazeera.com/?t=1796944459": {
     "colour": 2001125,
     "emoji": "📰",
