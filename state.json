@@ -946,10 +946,10 @@
      "Green · 4 Dec 20:35"
     ],
     "key": "gdacs:TC:1001353",
-    "lat": -7.32,
+    "lat": -7.4,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-    "lon": 79.83,
+    "lon": 79.54,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1015,7 +1015,26 @@
   },
   "NSW RFS": {},
   "QLD Fire": {},
-  "SA CFS": {},
+  "SA CFS": {
+   "SA CFS:Grass Fire|Alma, 5 km west of the township of Tarlee, in the Mid North": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-11T07:22:29.977827+00:00",
+    "history": [
+     "Watch and Act · 11 Dec 18:22"
+    ],
+    "key": "SA CFS:Grass Fire|Alma, 5 km west of the township of Tarlee, in the Mid North",
+    "lat": -34.2416393445814,
+    "level": "Watch and Act",
+    "link": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Watch-and-Act-Prepare-to-Leave-Alma-20261211173550.html",
+    "lon": 138.74034502624,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch and Act:Bushfire ALMA - Prepare to Leave",
+    "track_end": true
+   }
+  },
   "TasALERT": {
    "TasALERT:Bushfire|Salmon Tier, Red Hills, Sandy Flats Hill and the area to the west of Triabunna and surrounds": {
     "colour": 16361509,
