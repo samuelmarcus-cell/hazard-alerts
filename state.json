@@ -496,10 +496,30 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
   "https://www.abc.net.au/news/2026-12-11/thunderclap-of-tax-downgrades-heralds-economic-storm-ahead/107488406",
   "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-  "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
+  "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+  "https://www.abc.net.au/news/2026-12-11/jessie-billy-ingham-flood-death-coronial-inquest/107489260"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-11/jessie-billy-ingham-flood-death-coronial-inquest/107489260": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-11T08:07:29.500581+00:00",
+    "history": [
+     "Hazard news · 11 Dec 19:07"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-11/jessie-billy-ingham-flood-death-coronial-inquest/107489260",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-11/jessie-billy-ingham-flood-death-coronial-inquest/107489260",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Residents given unsuitable lifejackets in fatal flood evacuation, inquest told",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
@@ -964,10 +984,10 @@
      "Green · 8 Dec 19:59"
     ],
     "key": "gdacs:TC:1001355",
-    "lat": 1.9,
+    "lat": 2.1,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001355",
-    "lon": 73.7,
+    "lon": 72.8,
     "news": false,
     "notify": false,
     "rank": 0,
