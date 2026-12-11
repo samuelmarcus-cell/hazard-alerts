@@ -579,6 +579,24 @@
    }
   },
   "BBC World": {
+   "BBC World:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#1": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-11T05:07:29.750675+00:00",
+    "history": [
+     "Hazard news · 11 Dec 16:07"
+    ],
+    "key": "BBC World:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#1",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "track_end": false
+   },
    "BBC World:https://www.bbc.co.uk/weather/videos/c65y1eem8r75o#2": {
     "colour": 2001125,
     "emoji": "📰",
