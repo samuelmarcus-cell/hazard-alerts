@@ -494,7 +494,8 @@
   "https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608",
   "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
-  "https://www.abc.net.au/news/2026-12-11/thunderclap-of-tax-downgrades-heralds-economic-storm-ahead/107488406"
+  "https://www.abc.net.au/news/2026-12-11/thunderclap-of-tax-downgrades-heralds-economic-storm-ahead/107488406",
+  "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
  ],
  "sources": {
   "ABC News": {
@@ -540,6 +541,24 @@
    }
   },
   "BBC Asia": {
+   "BBC Asia:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-11T04:22:01.609798+00:00",
+    "history": [
+     "Hazard news · 11 Dec 15:22"
+    ],
+    "key": "BBC Asia:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "track_end": false
+   },
    "BBC Asia:https://www.bbc.co.uk/weather/videos/c65y1eem8r75o#2": {
     "colour": 2001125,
     "emoji": "📰",
