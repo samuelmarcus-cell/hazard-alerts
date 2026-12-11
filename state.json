@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1580919159678570496",
-  "map_hash": "56cdd89344d3",
+  "attachment_id": "1581085530194579566",
+  "map_hash": "36b2c9144b94",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -95,7 +95,7 @@
    "warned": false
   },
   "US fires": {
-   "failing_since": "2026-12-11T22:54:04.299197+00:00",
+   "failing_since": null,
    "warned": false
   },
   "VicEmergency": {
@@ -797,69 +797,6 @@
   "Fire danger (NSW)": {},
   "Fire danger (VIC)": {},
   "GDACS": {
-   "gdacs:FL:1104167": {
-    "attachment_id": "1580919147955621888",
-    "colour": 16088064,
-    "embed": {
-     "color": 16088064,
-     "description": "Green flood alert in Ecuador",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Level",
-       "value": "Orange"
-      },
-      {
-       "inline": true,
-       "name": "Type",
-       "value": "Flood"
-      },
-      {
-       "inline": true,
-       "name": "Country",
-       "value": "Ecuador"
-      },
-      {
-       "inline": true,
-       "name": "Severity",
-       "value": "Magnitude 0"
-      },
-      {
-       "inline": false,
-       "name": "History",
-       "value": "Green · 8 Dec 18:59\nOrange · 11 Dec 23:08"
-      },
-      {
-       "inline": false,
-       "name": "Map",
-       "value": "[Open map](https://www.openstreetmap.org/?mlat=-1.4941&mlon=-79.5542#map=8/-1.4941/-79.5542)"
-      }
-     ],
-     "footer": {
-      "text": "GDACS"
-     },
-     "timestamp": "2026-12-11T12:08:16.404562+00:00",
-     "title": "🌊 Flood — Ecuador",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167"
-    },
-    "emoji": "🌊",
-    "first_seen": "2026-12-08T07:59:25.472875+00:00",
-    "history": [
-     "Green · 8 Dec 18:59",
-     "Orange · 11 Dec 23:08"
-    ],
-    "key": "gdacs:FL:1104167",
-    "lat": -1.4941273,
-    "level": "Orange",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
-    "lon": -79.5542485,
-    "message_id": "1580919147817074719",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Flood — Ecuador",
-    "track_end": true
-   },
    "gdacs:FL:1104239": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -896,24 +833,6 @@
     "title": "Flood — Indonesia",
     "track_end": true
    },
-   "gdacs:FL:1104259": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-12-08T07:59:25.472875+00:00",
-    "history": [
-     "Green · 8 Dec 18:59"
-    ],
-    "key": "gdacs:FL:1104259",
-    "lat": -7.0,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104259",
-    "lon": -76.833333,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Peru",
-    "track_end": true
-   },
    "gdacs:FL:1104290": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -930,24 +849,6 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — United States",
-    "track_end": true
-   },
-   "gdacs:FL:1104294": {
-    "colour": 4431943,
-    "emoji": "🌊",
-    "first_seen": "2026-12-08T09:59:59.780712+00:00",
-    "history": [
-     "Green · 8 Dec 20:59"
-    ],
-    "key": "gdacs:FL:1104294",
-    "lat": 3.4108435,
-    "level": "Green",
-    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104294",
-    "lon": -76.5812127,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Flood — Colombia",
     "track_end": true
    },
    "gdacs:FL:1104310": {

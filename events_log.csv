@@ -2301,3 +2301,6 @@ prepared for extreme heat.",Watch and Act,"Watch and Act: Heatwave Watch and Act
 2026-12-11T19:53:38Z,ended,BoM QLD,bom:http://reg.bom.gov.au/products/IDQ21033.shtml,Warning,"Severe Thunderstorm Warning for parts of Peninsula, Gulf Country and Northern Goldfields and Upper Flinders Forecast Districts.",,,http://reg.bom.gov.au/products/IDQ21033.shtml,no
 2026-12-11T20:39:03Z,new,GDACS,gdacs:TC:1001356,Green,Tropical cyclone — Cook Islands,-7.7,-171.1,http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356,no
 2026-12-11T20:54:03Z,new,ABC News,abc:https://www.abc.net.au/news/2026-12-12/heatwave-warnings-issued-across-queensland-for-start-holidays/107490454,Hazard news,"Queensland braces for heatwaves, 'whack of humidity' for school holidays",,,https://www.abc.net.au/news/2026-12-12/heatwave-warnings-issued-across-queensland-for-start-holidays/107490454,no
+2026-12-11T23:09:04Z,ended,GDACS,gdacs:FL:1104167,Orange,Flood — Ecuador,-1.4941273,-79.5542485,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167,yes
+2026-12-11T23:09:04Z,ended,GDACS,gdacs:FL:1104259,Green,Flood — Peru,-7.0,-76.833333,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104259,no
+2026-12-11T23:09:04Z,ended,GDACS,gdacs:FL:1104294,Green,Flood — Colombia,3.4108435,-76.5812127,http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104294,no
