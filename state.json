@@ -562,14 +562,14 @@
    }
   },
   "BBC World": {
-   "BBC World:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#1": {
+   "BBC World:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-11T05:07:29.750675+00:00",
+    "first_seen": "2026-12-11T09:07:29.462823+00:00",
     "history": [
-     "Hazard news · 11 Dec 16:07"
+     "Hazard news · 11 Dec 20:07"
     ],
-    "key": "BBC World:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#1",
+    "key": "BBC World:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0",
     "lat": null,
     "level": "Hazard news",
     "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
@@ -582,7 +582,26 @@
    }
   },
   "BoM NSW/ACT": {},
-  "BoM NT": {},
+  "BoM NT": {
+   "bom:http://reg.bom.gov.au/products/IDD21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-11T09:07:29.462823+00:00",
+    "history": [
+     "Warning · 11 Dec 20:07"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDD21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDD21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Daly, Arnhem, Carpentaria and Gregory districts.",
+    "track_end": true
+   }
+  },
   "BoM QLD": {
    "bom:http://reg.bom.gov.au/products/IDQ21033.shtml": {
     "colour": 16088064,
