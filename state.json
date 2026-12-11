@@ -599,7 +599,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Daly, Carpentaria, Gregory and Arnhem districts.",
+    "title": "Severe Thunderstorm Warning for parts of Daly, Gregory, Arnhem and Carpentaria districts.",
     "track_end": true
    }
   },
@@ -822,10 +822,10 @@
      "Green · 8 Dec 18:59"
     ],
     "key": "gdacs:FL:1104167",
-    "lat": 0.8375163,
+    "lat": -1.4941273,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
-    "lon": -78.2075154,
+    "lon": -79.5542485,
     "news": false,
     "notify": false,
     "rank": 0,
