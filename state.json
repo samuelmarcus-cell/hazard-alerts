@@ -578,24 +578,6 @@
     "rank": 0,
     "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
     "track_end": false
-   },
-   "BBC World:https://www.bbc.co.uk/weather/videos/c65y1eem8r75o#2": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-09T15:47:51.972174+00:00",
-    "history": [
-     "Hazard news · 10 Dec 02:47"
-    ],
-    "key": "BBC World:https://www.bbc.co.uk/weather/videos/c65y1eem8r75o#2",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
-    "track_end": false
    }
   },
   "BoM NSW/ACT": {},
