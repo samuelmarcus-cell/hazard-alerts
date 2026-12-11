@@ -983,6 +983,24 @@
     "rank": 0,
     "title": "Tropical cyclone",
     "track_end": true
+   },
+   "gdacs:TC:1001356": {
+    "colour": 4431943,
+    "emoji": "🌀",
+    "first_seen": "2026-12-11T20:39:03.556313+00:00",
+    "history": [
+     "Green · 12 Dec 07:39"
+    ],
+    "key": "gdacs:TC:1001356",
+    "lat": -7.7,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+    "lon": -171.1,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Tropical cyclone — Cook Islands",
+    "track_end": true
    }
   },
   "Guardian World": {
