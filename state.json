@@ -966,10 +966,10 @@
      "Green · 4 Dec 20:35"
     ],
     "key": "gdacs:TC:1001353",
-    "lat": -8.91,
+    "lat": -9.35,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-    "lon": 76.67,
+    "lon": 76.0,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -984,7 +984,7 @@
      "Green · 8 Dec 19:59"
     ],
     "key": "gdacs:TC:1001355",
-    "lat": 2.1,
+    "lat": 2.3,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001355",
     "lon": 72.8,
