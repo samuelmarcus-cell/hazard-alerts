@@ -498,7 +498,8 @@
   "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
   "https://www.abc.net.au/news/2026-12-11/jessie-billy-ingham-flood-death-coronial-inquest/107489260",
-  "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history"
+  "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+  "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution"
  ],
  "sources": {
   "ABC News": {
@@ -1039,6 +1040,24 @@
     "notify": false,
     "rank": 0,
     "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+    "track_end": false
+   },
+   "Guardian World:https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-11T16:23:36.691692+00:00",
+    "history": [
+     "Hazard news · 12 Dec 03:23"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Power plants for Elon Musk’s giant datacenter in Tennessee produce plume of air pollution visible from space",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates": {
