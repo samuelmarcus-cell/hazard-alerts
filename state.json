@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1580158990568914985",
-  "map_hash": "36b2c9144b94",
+  "attachment_id": "1580919159678570496",
+  "map_hash": "56cdd89344d3",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -599,7 +599,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Daly, Gregory, Arnhem and Carpentaria districts.",
+    "title": "Severe Thunderstorm Warning for parts of Gregory district.",
     "track_end": true
    }
   },
@@ -815,20 +815,65 @@
   "Fire danger (VIC)": {},
   "GDACS": {
    "gdacs:FL:1104167": {
-    "colour": 4431943,
+    "attachment_id": "1580919147955621888",
+    "colour": 16088064,
+    "embed": {
+     "color": 16088064,
+     "description": "Green flood alert in Ecuador",
+     "fields": [
+      {
+       "inline": true,
+       "name": "Level",
+       "value": "Orange"
+      },
+      {
+       "inline": true,
+       "name": "Type",
+       "value": "Flood"
+      },
+      {
+       "inline": true,
+       "name": "Country",
+       "value": "Ecuador"
+      },
+      {
+       "inline": true,
+       "name": "Severity",
+       "value": "Magnitude 0"
+      },
+      {
+       "inline": false,
+       "name": "History",
+       "value": "Green · 8 Dec 18:59\nOrange · 11 Dec 23:08"
+      },
+      {
+       "inline": false,
+       "name": "Map",
+       "value": "[Open map](https://www.openstreetmap.org/?mlat=-1.4941&mlon=-79.5542#map=8/-1.4941/-79.5542)"
+      }
+     ],
+     "footer": {
+      "text": "GDACS"
+     },
+     "timestamp": "2026-12-11T12:08:16.404562+00:00",
+     "title": "🌊 Flood — Ecuador",
+     "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167"
+    },
     "emoji": "🌊",
     "first_seen": "2026-12-08T07:59:25.472875+00:00",
     "history": [
-     "Green · 8 Dec 18:59"
+     "Green · 8 Dec 18:59",
+     "Orange · 11 Dec 23:08"
     ],
     "key": "gdacs:FL:1104167",
     "lat": -1.4941273,
-    "level": "Green",
+    "level": "Orange",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
     "lon": -79.5542485,
+    "message_id": "1580919147817074719",
     "news": false,
-    "notify": false,
-    "rank": 0,
+    "notify": true,
+    "rank": 1,
     "title": "Flood — Ecuador",
     "track_end": true
    },
