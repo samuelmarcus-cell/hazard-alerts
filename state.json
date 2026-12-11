@@ -497,7 +497,8 @@
   "https://www.abc.net.au/news/2026-12-11/thunderclap-of-tax-downgrades-heralds-economic-storm-ahead/107488406",
   "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-  "https://www.abc.net.au/news/2026-12-11/jessie-billy-ingham-flood-death-coronial-inquest/107489260"
+  "https://www.abc.net.au/news/2026-12-11/jessie-billy-ingham-flood-death-coronial-inquest/107489260",
+  "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history"
  ],
  "sources": {
   "ABC News": {
@@ -598,7 +599,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Daly, Arnhem, Carpentaria and Gregory districts.",
+    "title": "Severe Thunderstorm Warning for parts of Daly, Carpentaria, Gregory and Arnhem districts.",
     "track_end": true
    }
   },
@@ -977,6 +978,24 @@
    }
   },
   "Guardian World": {
+   "Guardian World:https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-11T09:52:29.630390+00:00",
+    "history": [
+     "Hazard news · 11 Dec 20:52"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+    "track_end": false
+   },
    "Guardian World:https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates": {
     "colour": 2001125,
     "emoji": "📰",
