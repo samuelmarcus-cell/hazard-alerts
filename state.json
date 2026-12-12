@@ -502,7 +502,8 @@
   "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
   "https://www.abc.net.au/news/2026-12-12/heatwave-warnings-issued-across-queensland-for-start-holidays/107490454",
   "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
-  "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+  "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly"
  ],
  "sources": {
   "ABC News": {},
@@ -961,6 +962,24 @@
     "notify": false,
     "rank": 0,
     "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+    "track_end": false
+   },
+   "Guardian World:https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-12T15:26:18.038440+00:00",
+    "history": [
+     "Hazard news · 13 Dec 02:26"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates": {
