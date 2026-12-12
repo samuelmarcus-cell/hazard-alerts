@@ -960,7 +960,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies across the weekend",
+    "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history": {
@@ -1020,26 +1020,7 @@
   },
   "NSW RFS": {},
   "QLD Fire": {},
-  "SA CFS": {
-   "SA CFS:Grass Fire|Yeelanna and Brooker, approximately 10 kilometres north of Cummins, on the Lower Eyre Peninsula": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-12T05:25:19.064371+00:00",
-    "history": [
-     "Watch and Act · 12 Dec 16:25"
-    ],
-    "key": "SA CFS:Grass Fire|Yeelanna and Brooker, approximately 10 kilometres north of Cummins, on the Lower Eyre Peninsula",
-    "lat": -34.1223988449504,
-    "level": "Watch and Act",
-    "link": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Watch-and-Act-Prepare-to-Leave-Yeelanna-20261212155023.html",
-    "lon": 135.836544554177,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch and Act:Bushfire YEELANNA - Prepare to Leave",
-    "track_end": true
-   }
-  },
+  "SA CFS": {},
   "TasALERT": {
    "TasALERT:Bushfire|Salmon Tier, Red Hills, Sandy Flats Hill and the area to the west of Triabunna and surrounds": {
     "colour": 16361509,
