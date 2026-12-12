@@ -582,11 +582,30 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Northern Rivers and Mid North Coast Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Northern Rivers Forecast District.",
     "track_end": true
    }
   },
-  "BoM NT": {},
+  "BoM NT": {
+   "bom:http://reg.bom.gov.au/products/IDD21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-12T06:25:46.970180+00:00",
+    "history": [
+     "Warning · 12 Dec 17:25"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDD21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDD21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Lasseter district.",
+    "track_end": true
+   }
+  },
   "BoM QLD": {},
   "BoM SA": {
    "bom:http://reg.bom.gov.au/sa/warnings/fire.shtml": {
