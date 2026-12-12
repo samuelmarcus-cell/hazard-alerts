@@ -547,14 +547,14 @@
    }
   },
   "BBC World": {
-   "BBC World:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0": {
+   "BBC World:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#1": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-11T09:07:29.462823+00:00",
+    "first_seen": "2026-12-12T06:55:47.273274+00:00",
     "history": [
-     "Hazard news · 11 Dec 20:07"
+     "Hazard news · 12 Dec 17:55"
     ],
-    "key": "BBC World:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0",
+    "key": "BBC World:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#1",
     "lat": null,
     "level": "Hazard news",
     "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
