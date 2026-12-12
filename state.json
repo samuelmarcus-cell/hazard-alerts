@@ -508,26 +508,7 @@
   "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1797056783": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-12T07:10:46.349409+00:00",
-    "history": [
-     "Hazard news · 12 Dec 18:10"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1797056783",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Huge blasts at Serbian explosives factory force evacuation of residents",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {
    "BBC Asia:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0": {
     "colour": 2001125,
@@ -934,10 +915,10 @@
      "Green · 12 Dec 07:39"
     ],
     "key": "gdacs:TC:1001356",
-    "lat": -7.7,
+    "lat": -7.8,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
-    "lon": -171.1,
+    "lon": -170.3,
     "news": false,
     "notify": false,
     "rank": 0,
