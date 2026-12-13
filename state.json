@@ -503,7 +503,8 @@
   "https://www.abc.net.au/news/2026-12-12/heatwave-warnings-issued-across-queensland-for-start-holidays/107490454",
   "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
   "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
-  "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly"
+  "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+  "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions"
  ],
  "sources": {
   "ABC News": {},
@@ -874,22 +875,22 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt": {
+   "Guardian World:https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-12T05:55:47.052523+00:00",
+    "first_seen": "2026-12-13T01:57:19.567476+00:00",
     "history": [
-     "Hazard news · 12 Dec 16:55"
+     "Hazard news · 13 Dec 12:57"
     ],
-    "key": "Guardian World:https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
+    "key": "Guardian World:https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
     "lat": null,
     "level": "Hazard news",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
     "lon": null,
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
+    "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history": {
