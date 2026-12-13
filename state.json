@@ -800,7 +800,45 @@
    }
   },
   "Concurrent events": {},
-  "Fire danger (NSW)": {},
+  "Fire danger (NSW)": {
+   "fdr:NSW:2026-12-15": {
+    "attachment_id": null,
+    "colour": 16088064,
+    "embed": {
+     "color": 16088064,
+     "description": "1 district(s) forecast Extreme or higher.",
+     "fields": [
+      {
+       "inline": true,
+       "name": "Extreme",
+       "value": "Southern Slopes"
+      }
+     ],
+     "footer": {
+      "text": "Fire danger (NSW)"
+     },
+     "timestamp": "2026-12-13T19:44:37.770299+00:00",
+     "title": "🔥 Extreme fire danger forecast — NSW, Tue 15 Dec",
+     "url": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-12-13T19:44:22.357062+00:00",
+    "history": [
+     "Extreme · 14 Dec 06:44"
+    ],
+    "key": "fdr:NSW:2026-12-15",
+    "lat": null,
+    "level": "Extreme",
+    "link": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans",
+    "lon": null,
+    "message_id": "1581758767731839147",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "Extreme fire danger forecast — NSW, Tue 15 Dec",
+    "track_end": false
+   }
+  },
   "Fire danger (VIC)": {
    "fdr:VIC:2026-12-17": {
     "attachment_id": null,
