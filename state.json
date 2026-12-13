@@ -839,7 +839,45 @@
   },
   "Concurrent events": {},
   "Fire danger (NSW)": {},
-  "Fire danger (VIC)": {},
+  "Fire danger (VIC)": {
+   "fdr:VIC:2026-12-17": {
+    "attachment_id": null,
+    "colour": 16088064,
+    "embed": {
+     "color": 16088064,
+     "description": "1 district(s) forecast Extreme or higher.",
+     "fields": [
+      {
+       "inline": true,
+       "name": "Extreme",
+       "value": "Wimmera"
+      }
+     ],
+     "footer": {
+      "text": "Fire danger (VIC)"
+     },
+     "timestamp": "2026-12-13T13:13:37.050590+00:00",
+     "title": "🔥 Extreme fire danger forecast — VIC, Thu 17 Dec",
+     "url": "https://emergency.vic.gov.au/respond/"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-12-13T13:13:24.311986+00:00",
+    "history": [
+     "Extreme · 14 Dec 00:13"
+    ],
+    "key": "fdr:VIC:2026-12-17",
+    "lat": null,
+    "level": "Extreme",
+    "link": "https://emergency.vic.gov.au/respond/",
+    "lon": null,
+    "message_id": "1581660366557945998",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "Extreme fire danger forecast — VIC, Thu 17 Dec",
+    "track_end": false
+   }
+  },
   "GDACS": {
    "gdacs:FL:1104310": {
     "colour": 4431943,
