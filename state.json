@@ -930,7 +930,26 @@
     "track_end": false
    }
   },
-  "NSW RFS": {},
+  "NSW RFS": {
+   "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689825": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-13T03:57:59.477414+00:00",
+    "history": [
+     "Watch and Act · 13 Dec 14:57"
+    ],
+    "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/689825",
+    "lat": -33.88938270099993,
+    "level": "Watch and Act",
+    "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+    "lon": 146.6786493630001,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: MID WESTERN HWY, WEETHALLE",
+    "track_end": true
+   }
+  },
   "QLD Fire": {},
   "SA CFS": {},
   "TasALERT": {
