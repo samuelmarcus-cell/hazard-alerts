@@ -593,26 +593,7 @@
   },
   "BoM TAS": {},
   "BoM VIC": {},
-  "BoM WA": {
-   "bom:http://reg.bom.gov.au/products/IDW21033.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-12-12T22:27:19.619813+00:00",
-    "history": [
-     "Warning · 13 Dec 09:27"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDW21033.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDW21033.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Kimberley and North Interior districts.",
-    "track_end": true
-   }
-  },
+  "BoM WA": {},
   "Canada fires": {
    "ca:2026_BC_2026-C40983": {
     "emoji": "🔥",
@@ -927,24 +908,6 @@
     "notify": false,
     "rank": 0,
     "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-    "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-12T15:26:18.038440+00:00",
-    "history": [
-     "Hazard news · 13 Dec 02:26"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast": {
