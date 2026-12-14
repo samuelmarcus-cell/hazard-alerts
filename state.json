@@ -522,24 +522,6 @@
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1797225215": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-14T05:30:16.292287+00:00",
-    "history": [
-     "Hazard news · 14 Dec 16:30"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1797225215",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Death tolls rises after earthquake hits northwest China",
-    "track_end": false
-   },
    "Al Jazeera:https://www.aljazeera.com/?t=1797232022": {
     "colour": 2001125,
     "emoji": "📰",
