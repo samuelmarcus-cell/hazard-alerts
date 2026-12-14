@@ -532,24 +532,6 @@
     "rank": 0,
     "title": "Breaking: At least 37 people killed by magnitude-5.8 earthquake in China",
     "track_end": false
-   },
-   "abc:https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-13T20:29:22.463704+00:00",
-    "history": [
-     "Hazard news · 14 Dec 07:29"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Another 40C day for parts of Sydney as heatwave rolls on",
-    "track_end": false
    }
   },
   "ACT ESA": {},
