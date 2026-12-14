@@ -530,7 +530,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Breaking: At least 37 people killed by magnitude-5.8 earthquake in China",
+    "title": "Breaking: At least 39 people killed by magnitude-5.8 earthquake in China",
     "track_end": false
    }
   },
@@ -612,7 +612,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Mid North Coast, Hunter, Central Tablelands and Central West Slopes and Plains Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Mid North Coast, Hunter, Metropolitan, Central Tablelands and Central West Slopes and Plains Forecast Districts.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/products/IDN21035.shtml": {
@@ -630,7 +630,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Detailed Severe Thunderstorm Warning for parts of Blue Mountains/Hawkesbury, Greater Newcastle, Gosford/Wyong and Maitland/Cessnock areas.",
+    "title": "Detailed Severe Thunderstorm Warning for parts of Blue Mountains/Hawkesbury, Maitland/Cessnock, Greater Newcastle, Gosford/Wyong and Sydney areas.",
     "track_end": true
    }
   },
