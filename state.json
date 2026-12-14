@@ -543,6 +543,24 @@
     "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
     "track_end": false
    },
+   "BBC Asia:https://www.bbc.co.uk/news/articles/cw7823kyn30xo#0": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-14T22:31:50.121985+00:00",
+    "history": [
+     "Hazard news · 15 Dec 09:31"
+    ],
+    "key": "BBC Asia:https://www.bbc.co.uk/news/articles/cw7823kyn30xo#0",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Japanese choose 'storm' as nation's word of the year",
+    "track_end": false
+   },
    "BBC Asia:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#1": {
     "colour": 2001125,
     "emoji": "📰",
@@ -559,24 +577,6 @@
     "notify": false,
     "rank": 0,
     "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-    "track_end": false
-   },
-   "BBC Asia:https://www.bbc.co.uk/news/videos/c98r7638km4eo#0": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-14T09:45:15.641910+00:00",
-    "history": [
-     "Hazard news · 14 Dec 20:45"
-    ],
-    "key": "BBC Asia:https://www.bbc.co.uk/news/videos/c98r7638km4eo#0",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Scores killed as earthquake strikes mountainous Chinese region",
     "track_end": false
    }
   },
@@ -996,24 +996,6 @@
     "notify": false,
     "rank": 0,
     "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-    "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-14T14:15:51.267741+00:00",
-    "history": [
-     "Hazard news · 15 Dec 01:15"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Australian temperature records being smashed and extreme heat days now ‘relatively common’, report finds",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures": {
