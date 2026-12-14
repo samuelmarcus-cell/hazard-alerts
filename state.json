@@ -554,7 +554,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Earthquake in northwest China kills at least 39",
+    "title": "Earthquake in northwest China kills at least 61",
     "track_end": false
    },
    "Al Jazeera:https://www.aljazeera.com/?t=1797225215": {
@@ -615,6 +615,24 @@
    }
   },
   "BBC World": {
+   "BBC World:https://www.bbc.co.uk/news/articles/c6p9d30727jro#0": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-14T07:00:16.021765+00:00",
+    "history": [
+     "Hazard news · 14 Dec 18:00"
+    ],
+    "key": "BBC World:https://www.bbc.co.uk/news/articles/c6p9d30727jro#0",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "track_end": false
+   },
    "BBC World:https://www.bbc.co.uk/news/videos/cq39gmk09wk7o#0": {
     "colour": 2001125,
     "emoji": "📰",
