@@ -516,7 +516,8 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
   "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
-  "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds"
+  "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
+  "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss"
  ],
  "sources": {
   "ABC News": {},
@@ -596,6 +597,24 @@
     "notify": false,
     "rank": 0,
     "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "track_end": false
+   },
+   "BBC World:https://www.bbc.co.uk/news/articles/cw7823kyn30xo#1": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-14T17:31:23.236384+00:00",
+    "history": [
+     "Hazard news · 15 Dec 04:31"
+    ],
+    "key": "BBC World:https://www.bbc.co.uk/news/articles/cw7823kyn30xo#1",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Japanese choose 'storm' as nation's word of the year",
     "track_end": false
    },
    "BBC World:https://www.bbc.co.uk/news/videos/c98r7638km4eo#2": {
