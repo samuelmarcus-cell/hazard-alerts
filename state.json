@@ -511,7 +511,8 @@
   "https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238",
   "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
   "https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062",
-  "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+  "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
  ],
  "sources": {
   "ABC News": {
@@ -901,45 +902,7 @@
     "track_end": false
    }
   },
-  "Fire danger (VIC)": {
-   "fdr:VIC:2026-12-17": {
-    "attachment_id": null,
-    "colour": 16088064,
-    "embed": {
-     "color": 16088064,
-     "description": "1 district(s) forecast Extreme or higher.",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Extreme",
-       "value": "Wimmera"
-      }
-     ],
-     "footer": {
-      "text": "Fire danger (VIC)"
-     },
-     "timestamp": "2026-12-13T13:13:37.050590+00:00",
-     "title": "🔥 Extreme fire danger forecast — VIC, Thu 17 Dec",
-     "url": "https://emergency.vic.gov.au/respond/"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-12-13T13:13:24.311986+00:00",
-    "history": [
-     "Extreme · 14 Dec 00:13"
-    ],
-    "key": "fdr:VIC:2026-12-17",
-    "lat": null,
-    "level": "Extreme",
-    "link": "https://emergency.vic.gov.au/respond/",
-    "lon": null,
-    "message_id": "1581660366557945998",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Extreme fire danger forecast — VIC, Thu 17 Dec",
-    "track_end": false
-   }
-  },
+  "Fire danger (VIC)": {},
   "GDACS": {
    "gdacs:TC:1001353": {
     "colour": 4431943,
@@ -1013,6 +976,24 @@
     "notify": false,
     "rank": 0,
     "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+    "track_end": false
+   },
+   "Guardian World:https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-14T05:15:16.085878+00:00",
+    "history": [
+     "Hazard news · 14 Dec 16:15"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "China earthquake kills at least 39 as rescuers race to find survivors in sub-zero temperatures",
     "track_end": false
    }
   },
