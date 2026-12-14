@@ -973,24 +973,6 @@
     "rank": 0,
     "title": "Tropical cyclone in Indian Ocean makes meteorological history",
     "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-10T11:20:33.636927+00:00",
-    "history": [
-     "Hazard news · 10 Dec 22:20"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Chileans turn on far-right president who took power after election landslide",
-    "track_end": false
    }
   },
   "NSW RFS": {},
