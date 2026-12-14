@@ -516,26 +516,7 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss"
  ],
  "sources": {
-  "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-14T03:14:47.665851+00:00",
-    "history": [
-     "Hazard news · 14 Dec 14:14"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Magnitude-5.8 earthquake kills at least 61 people in China",
-    "track_end": false
-   }
-  },
+  "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
