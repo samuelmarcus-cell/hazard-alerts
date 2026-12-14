@@ -902,7 +902,7 @@
   },
   "Concurrent events": {},
   "Fire danger (NSW)": {
-   "fdr:NSW:2026-12-15": {
+   "fdr:NSW:2026-12-16": {
     "attachment_id": null,
     "colour": 16088064,
     "embed": {
@@ -918,25 +918,25 @@
      "footer": {
       "text": "Fire danger (NSW)"
      },
-     "timestamp": "2026-12-13T19:44:37.770299+00:00",
-     "title": "🔥 Extreme fire danger forecast — NSW, Tue 15 Dec",
+     "timestamp": "2026-12-14T13:01:05.897575+00:00",
+     "title": "🔥 Extreme fire danger forecast — NSW, Wed 16 Dec",
      "url": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans"
     },
     "emoji": "🔥",
-    "first_seen": "2026-12-13T19:44:22.357062+00:00",
+    "first_seen": "2026-12-14T13:00:50.852674+00:00",
     "history": [
-     "Extreme · 14 Dec 06:44"
+     "Extreme · 15 Dec 00:00"
     ],
-    "key": "fdr:NSW:2026-12-15",
+    "key": "fdr:NSW:2026-12-16",
     "lat": null,
     "level": "Extreme",
     "link": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans",
     "lon": null,
-    "message_id": "1581758767731839147",
+    "message_id": "1582019603809435760",
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "Extreme fire danger forecast — NSW, Tue 15 Dec",
+    "title": "Extreme fire danger forecast — NSW, Wed 16 Dec",
     "track_end": false
    }
   },
