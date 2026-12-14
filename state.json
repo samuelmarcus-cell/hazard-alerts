@@ -532,7 +532,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "At least 39 people killed by magnitude-5.8 earthquake in China",
+    "title": "Magnitude-5.8 earthquake kills at least 61 people in China",
     "track_end": false
    }
   },
@@ -668,7 +668,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Detailed Severe Thunderstorm Warning for parts of Maitland/Cessnock, Greater Newcastle and Sydney areas.",
+    "title": "Detailed Severe Thunderstorm Warning for parts of Greater Newcastle, Sydney and Maitland/Cessnock areas.",
     "track_end": true
    }
   },
@@ -1030,7 +1030,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "China earthquake kills at least 39 as rescuers race to find survivors in sub-zero temperatures",
+    "title": "China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures",
     "track_end": false
    }
   },
