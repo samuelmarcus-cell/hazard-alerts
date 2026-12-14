@@ -513,7 +513,8 @@
   "https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062",
   "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
   "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
+  "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss"
  ],
  "sources": {
   "ABC News": {},
@@ -592,6 +593,24 @@
     "notify": false,
     "rank": 0,
     "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "track_end": false
+   },
+   "BBC Asia:https://www.bbc.co.uk/news/videos/c98r7638km4eo#0": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-14T09:45:15.641910+00:00",
+    "history": [
+     "Hazard news · 14 Dec 20:45"
+    ],
+    "key": "BBC Asia:https://www.bbc.co.uk/news/videos/c98r7638km4eo#0",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Scores killed as earthquake strikes mountainous Chinese region",
     "track_end": false
    }
   },
