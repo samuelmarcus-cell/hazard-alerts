@@ -512,7 +512,8 @@
   "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
   "https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062",
   "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-  "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+  "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -554,6 +555,24 @@
     "notify": false,
     "rank": 0,
     "title": "Earthquake in northwest China kills at least 39",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1797225215": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-14T05:30:16.292287+00:00",
+    "history": [
+     "Hazard news · 14 Dec 16:30"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1797225215",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Death tolls rises after earthquake hits northwest China",
     "track_end": false
    }
   },
@@ -598,6 +617,24 @@
    }
   },
   "BoM NSW/ACT": {
+   "bom:http://reg.bom.gov.au/nsw/warnings/fire.shtml": {
+    "colour": 16088064,
+    "emoji": "🔥",
+    "first_seen": "2026-12-14T05:30:16.292287+00:00",
+    "history": [
+     "Warning · 14 Dec 16:30"
+    ],
+    "key": "bom:http://reg.bom.gov.au/nsw/warnings/fire.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/nsw/warnings/fire.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Fire Weather Warning for Southern Slopes fire weather district",
+    "track_end": true
+   },
    "bom:http://reg.bom.gov.au/products/IDN21033.shtml": {
     "colour": 16088064,
     "emoji": "⛈️",
@@ -613,7 +650,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Mid North Coast, Hunter, Metropolitan, Central Tablelands and Central West Slopes and Plains Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Hunter, Metropolitan, Central Tablelands and Central West Slopes and Plains Forecast Districts.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/products/IDN21035.shtml": {
@@ -631,7 +668,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Detailed Severe Thunderstorm Warning for parts of Maitland/Cessnock, Greater Newcastle, Gosford/Wyong and Blue Mountains/Hawkesbury areas.",
+    "title": "Detailed Severe Thunderstorm Warning for parts of Maitland/Cessnock, Greater Newcastle and Sydney areas.",
     "track_end": true
    }
   },
