@@ -554,7 +554,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Earthquake in northwest China kills at least 61",
+    "title": "Earthquake in northwest China kills at least 61 people",
     "track_end": false
    },
    "Al Jazeera:https://www.aljazeera.com/?t=1797225215": {
@@ -949,10 +949,10 @@
      "Green · 4 Dec 20:35"
     ],
     "key": "gdacs:TC:1001353",
-    "lat": -15.27,
+    "lat": -16.05,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-    "lon": 67.67,
+    "lon": 67.53,
     "news": false,
     "notify": false,
     "rank": 0,
