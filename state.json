@@ -508,7 +508,8 @@
   "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
   "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
   "https://www.abc.net.au/news/2026-12-14/queensland-heatwave-conditions-continue-until-wednesday/107493886",
-  "https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238"
+  "https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238",
+  "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
  ],
  "sources": {
   "ABC News": {
@@ -573,6 +574,24 @@
    }
   },
   "BBC World": {
+   "BBC World:https://www.bbc.co.uk/news/articles/c6p9d30727jro#0": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-14T02:29:47.581842+00:00",
+    "history": [
+     "Hazard news · 14 Dec 13:29"
+    ],
+    "key": "BBC World:https://www.bbc.co.uk/news/articles/c6p9d30727jro#0",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "16 dead in earthquake in north-west China - state media",
+    "track_end": false
+   },
    "BBC World:https://www.bbc.co.uk/news/videos/cq39gmk09wk7o#0": {
     "colour": 2001125,
     "emoji": "📰",
