@@ -633,6 +633,24 @@
     "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
     "track_end": false
    },
+   "BBC World:https://www.bbc.co.uk/news/videos/c98r7638km4eo#2": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-14T10:00:15.865353+00:00",
+    "history": [
+     "Hazard news · 14 Dec 21:00"
+    ],
+    "key": "BBC World:https://www.bbc.co.uk/news/videos/c98r7638km4eo#2",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Scores killed as earthquake strikes mountainous Chinese region",
+    "track_end": false
+   },
    "BBC World:https://www.bbc.co.uk/news/videos/cq39gmk09wk7o#2": {
     "colour": 2001125,
     "emoji": "📰",
