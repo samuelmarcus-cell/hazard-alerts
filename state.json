@@ -902,7 +902,7 @@
   },
   "Concurrent events": {},
   "Fire danger (NSW)": {
-   "fdr:NSW:2026-12-16": {
+   "fdr:NSW:2026-12-15": {
     "attachment_id": null,
     "colour": 16088064,
     "embed": {
@@ -918,25 +918,25 @@
      "footer": {
       "text": "Fire danger (NSW)"
      },
-     "timestamp": "2026-12-14T13:01:05.897575+00:00",
-     "title": "🔥 Extreme fire danger forecast — NSW, Wed 16 Dec",
+     "timestamp": "2026-12-14T13:16:06.445892+00:00",
+     "title": "🔥 Extreme fire danger forecast — NSW, Tue 15 Dec",
      "url": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans"
     },
     "emoji": "🔥",
-    "first_seen": "2026-12-14T13:00:50.852674+00:00",
+    "first_seen": "2026-12-14T13:15:51.220697+00:00",
     "history": [
-     "Extreme · 15 Dec 00:00"
+     "Extreme · 15 Dec 00:15"
     ],
-    "key": "fdr:NSW:2026-12-16",
+    "key": "fdr:NSW:2026-12-15",
     "lat": null,
     "level": "Extreme",
     "link": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans",
     "lon": null,
-    "message_id": "1582019603809435760",
+    "message_id": "1582023380838785130",
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "Extreme fire danger forecast — NSW, Wed 16 Dec",
+    "title": "Extreme fire danger forecast — NSW, Tue 15 Dec",
     "track_end": false
    }
   },
@@ -950,10 +950,10 @@
      "Green · 4 Dec 20:35"
     ],
     "key": "gdacs:TC:1001353",
-    "lat": -16.05,
+    "lat": -17.05,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-    "lon": 67.53,
+    "lon": 67.55,
     "news": false,
     "notify": false,
     "rank": 0,
