@@ -575,14 +575,14 @@
    }
   },
   "BBC Asia": {
-   "BBC Asia:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0": {
+   "BBC Asia:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#1": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-11T04:22:01.609798+00:00",
+    "first_seen": "2026-12-14T03:29:48.249116+00:00",
     "history": [
-     "Hazard news · 11 Dec 15:22"
+     "Hazard news · 14 Dec 14:29"
     ],
-    "key": "BBC Asia:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0",
+    "key": "BBC Asia:https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#1",
     "lat": null,
     "level": "Hazard news",
     "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
@@ -630,7 +630,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Hunter and Central Tablelands Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Mid North Coast, Hunter, Central Tablelands and Central West Slopes and Plains Forecast Districts.",
     "track_end": true
    },
    "bom:http://reg.bom.gov.au/products/IDN21035.shtml": {
