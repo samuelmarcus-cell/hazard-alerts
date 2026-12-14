@@ -522,26 +522,7 @@
   "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1797232022": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-14T10:15:15.603654+00:00",
-    "history": [
-     "Hazard news · 14 Dec 21:15"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1797232022",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {
    "BBC Asia:https://www.bbc.co.uk/news/articles/c6p9d30727jro#0": {
     "colour": 2001125,
