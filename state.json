@@ -652,42 +652,6 @@
     "rank": 0,
     "title": "Fire Weather Warning for Southern Slopes fire weather district",
     "track_end": true
-   },
-   "bom:http://reg.bom.gov.au/products/IDN21033.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-12-14T02:44:47.398946+00:00",
-    "history": [
-     "Warning · 14 Dec 13:44"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDN21033.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDN21033.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Hunter, Metropolitan, Central Tablelands and Central West Slopes and Plains Forecast Districts.",
-    "track_end": true
-   },
-   "bom:http://reg.bom.gov.au/products/IDN21035.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-12-14T02:59:47.751192+00:00",
-    "history": [
-     "Warning · 14 Dec 13:59"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDN21035.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDN21035.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Detailed Severe Thunderstorm Warning for parts of Greater Newcastle, Sydney and Maitland/Cessnock areas.",
-    "track_end": true
    }
   },
   "BoM NT": {},
@@ -1048,7 +1012,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures",
+    "title": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
     "track_end": false
    }
   },
