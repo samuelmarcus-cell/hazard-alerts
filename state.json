@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1582352264503500830",
-  "map_hash": "1a22cf050b98",
+  "attachment_id": "1582511063948066858",
+  "map_hash": "36b2c9144b94",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -1029,55 +1029,7 @@
    }
   },
   "VicEmergency": {},
-  "WA DFES": {
-   "WA DFES:Chemical|There is a HAZMAT Fire at the Seven Mile Waste Facility in GAP RIDGE in the CITY\nOF KARRATHA.": {
-    "attachment_id": "1582397677541400637",
-    "colour": 13840175,
-    "embed": {
-     "color": 13840175,
-     "description": "There is a HAZMAT Fire at the Seven Mile Waste Facility in GAP RIDGE in the CITY OF KARRATHA.",
-     "fields": [
-      {
-       "inline": false,
-       "name": "Area",
-       "value": "There is a HAZMAT Fire at the Seven Mile Waste Facility in GAP RIDGE in the CITY\nOF KARRATHA."
-      },
-      {
-       "inline": true,
-       "name": "Type",
-       "value": "Chemical"
-      },
-      {
-       "inline": false,
-       "name": "Map",
-       "value": "[Open map](https://www.openstreetmap.org/?mlat=-20.7801&mlon=116.7737#map=8/-20.7801/116.7737)"
-      }
-     ],
-     "footer": {
-      "text": "WA DFES"
-     },
-     "timestamp": "2026-12-15T14:03:25.327256+00:00",
-     "title": "⚠️ EMERGENCY WARNING: Hazmat General Warning HAZMAT FIRE IN KARRATHA",
-     "url": "https://emergency.wa.gov.au/warnings/6b211ab168004c3755cc44a7"
-    },
-    "emoji": "⚠️",
-    "first_seen": "2026-12-15T14:03:10.869359+00:00",
-    "history": [
-     "Emergency Warning · 16 Dec 01:03"
-    ],
-    "key": "WA DFES:Chemical|There is a HAZMAT Fire at the Seven Mile Waste Facility in GAP RIDGE in the CITY\nOF KARRATHA.",
-    "lat": -20.780089450432648,
-    "level": "Emergency Warning",
-    "link": "https://emergency.wa.gov.au/warnings/6b211ab168004c3755cc44a7",
-    "lon": 116.77373426872495,
-    "message_id": "1582397677335748650",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "EMERGENCY WARNING: Hazmat General Warning HAZMAT FIRE IN KARRATHA",
-    "track_end": true
-   }
-  }
+  "WA DFES": {}
  },
  "version": 2
 }
