@@ -604,26 +604,7 @@
    }
   },
   "BBC World": {},
-  "BoM NSW/ACT": {
-   "bom:http://reg.bom.gov.au/nsw/warnings/fire.shtml": {
-    "colour": 16088064,
-    "emoji": "🔥",
-    "first_seen": "2026-12-14T05:30:16.292287+00:00",
-    "history": [
-     "Warning · 14 Dec 16:30"
-    ],
-    "key": "bom:http://reg.bom.gov.au/nsw/warnings/fire.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/nsw/warnings/fire.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Fire Weather Warning for Southern Slopes fire weather district",
-    "track_end": true
-   }
-  },
+  "BoM NSW/ACT": {},
   "BoM NT": {},
   "BoM QLD": {},
   "BoM SA": {},
