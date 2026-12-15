@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1581085530194579566",
-  "map_hash": "36b2c9144b94",
+  "attachment_id": "1582265349884084326",
+  "map_hash": "c58bd359856e",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -978,7 +978,82 @@
     "track_end": false
    }
   },
-  "Fire danger (VIC)": {},
+  "Fire danger (VIC)": {
+   "fdr:VIC:2026-12-17": {
+    "attachment_id": null,
+    "colour": 16088064,
+    "embed": {
+     "color": 16088064,
+     "description": "3 district(s) forecast Extreme or higher.",
+     "fields": [
+      {
+       "inline": true,
+       "name": "Extreme",
+       "value": "Mallee, Northern Country, Wimmera"
+      }
+     ],
+     "footer": {
+      "text": "Fire danger (VIC)"
+     },
+     "timestamp": "2026-12-15T05:17:32.326972+00:00",
+     "title": "🔥 Extreme fire danger forecast — VIC, Thu 17 Dec",
+     "url": "https://emergency.vic.gov.au/respond/"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-12-15T05:17:14.792206+00:00",
+    "history": [
+     "Extreme · 15 Dec 16:17"
+    ],
+    "key": "fdr:VIC:2026-12-17",
+    "lat": null,
+    "level": "Extreme",
+    "link": "https://emergency.vic.gov.au/respond/",
+    "lon": null,
+    "message_id": "1582265333027442709",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "Extreme fire danger forecast — VIC, Thu 17 Dec",
+    "track_end": false
+   },
+   "fdr:VIC:2026-12-18": {
+    "attachment_id": null,
+    "colour": 16088064,
+    "embed": {
+     "color": 16088064,
+     "description": "1 district(s) forecast Extreme or higher.",
+     "fields": [
+      {
+       "inline": true,
+       "name": "Extreme",
+       "value": "Mallee"
+      }
+     ],
+     "footer": {
+      "text": "Fire danger (VIC)"
+     },
+     "timestamp": "2026-12-15T05:17:33.538870+00:00",
+     "title": "🔥 Extreme fire danger forecast — VIC, Fri 18 Dec",
+     "url": "https://emergency.vic.gov.au/respond/"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-12-15T05:17:14.792206+00:00",
+    "history": [
+     "Extreme · 15 Dec 16:17"
+    ],
+    "key": "fdr:VIC:2026-12-18",
+    "lat": null,
+    "level": "Extreme",
+    "link": "https://emergency.vic.gov.au/respond/",
+    "lon": null,
+    "message_id": "1582265338551341188",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "Extreme fire danger forecast — VIC, Fri 18 Dec",
+    "track_end": false
+   }
+  },
   "GDACS": {
    "gdacs:TC:1001353": {
     "colour": 4431943,
@@ -1075,21 +1150,71 @@
   },
   "NSW RFS": {
    "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/690212": {
-    "colour": 16361509,
+    "attachment_id": "1582265326568214678",
+    "colour": 13840175,
+    "embed": {
+     "color": 13840175,
+     "description": "NSW RFS: Emergency Warning current.",
+     "fields": [
+      {
+       "inline": true,
+       "name": "Location",
+       "value": "LITTLE RIVER RD, LITTLE RIVER 2720"
+      },
+      {
+       "inline": true,
+       "name": "Council Area",
+       "value": "Snowy Valleys"
+      },
+      {
+       "inline": false,
+       "name": "Status",
+       "value": "Not yet controlled"
+      },
+      {
+       "inline": true,
+       "name": "Type",
+       "value": "Grass Fire"
+      },
+      {
+       "inline": true,
+       "name": "Size",
+       "value": "33 ha"
+      },
+      {
+       "inline": false,
+       "name": "History",
+       "value": "Watch and Act · 15 Dec 15:17\nEmergency Warning · 15 Dec 16:17"
+      },
+      {
+       "inline": false,
+       "name": "Map",
+       "value": "[Open map](https://www.openstreetmap.org/?mlat=-35.3439&mlon=148.3453#map=8/-35.3439/148.3453)"
+      }
+     ],
+     "footer": {
+      "text": "NSW RFS"
+     },
+     "timestamp": "2026-12-15T05:17:30.271956+00:00",
+     "title": "🔥 EMERGENCY WARNING: LITTLE RIVER RD, LITTLE RIVER",
+     "url": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates"
+    },
     "emoji": "🔥",
     "first_seen": "2026-12-15T04:17:15.283746+00:00",
     "history": [
-     "Watch and Act · 15 Dec 15:17"
+     "Watch and Act · 15 Dec 15:17",
+     "Emergency Warning · 15 Dec 16:17"
     ],
     "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/690212",
     "lat": -35.343905090999954,
-    "level": "Watch and Act",
+    "level": "Emergency Warning",
     "link": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates",
     "lon": 148.34526443700008,
+    "message_id": "1582265326324686933",
     "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: LITTLE RIVER RD, LITTLE RIVER",
+    "notify": true,
+    "rank": 1,
+    "title": "EMERGENCY WARNING: LITTLE RIVER RD, LITTLE RIVER",
     "track_end": true
    },
    "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/690214": {
