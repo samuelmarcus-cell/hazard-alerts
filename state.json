@@ -524,26 +524,7 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss"
  ],
  "sources": {
-  "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-15T08:47:43.037474+00:00",
-    "history": [
-     "Hazard news · 15 Dec 19:47"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Coroner finds SES failed to manage risks of flood evacuation that killed woman",
-    "track_end": false
-   }
-  },
+  "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
