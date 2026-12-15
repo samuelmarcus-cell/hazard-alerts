@@ -581,14 +581,14 @@
    }
   },
   "BBC World": {
-   "BBC World:https://www.bbc.co.uk/news/articles/c6p9d30727jro#0": {
+   "BBC World:https://www.bbc.co.uk/news/articles/c6p9d30727jro#1": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-14T07:00:16.021765+00:00",
+    "first_seen": "2026-12-15T03:17:14.608468+00:00",
     "history": [
-     "Hazard news · 14 Dec 18:00"
+     "Hazard news · 15 Dec 14:17"
     ],
-    "key": "BBC World:https://www.bbc.co.uk/news/articles/c6p9d30727jro#0",
+    "key": "BBC World:https://www.bbc.co.uk/news/articles/c6p9d30727jro#1",
     "lat": null,
     "level": "Hazard news",
     "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
@@ -1028,7 +1028,7 @@
     "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/690214",
     "lat": -32.06783567999997,
     "level": "Watch and Act",
-    "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+    "link": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates",
     "lon": 149.0159107080001,
     "news": false,
     "notify": false,
