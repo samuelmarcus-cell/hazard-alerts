@@ -545,26 +545,7 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1797321950": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-15T09:32:42.891117+00:00",
-    "history": [
-     "Hazard news · 15 Dec 20:32"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1797321950",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Thousands displaced by earthquake in northwest China face extreme cold",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {
    "BBC Asia:https://www.bbc.co.uk/news/articles/c6p9d30727jro#1": {
     "colour": 2001125,
