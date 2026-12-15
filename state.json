@@ -1078,14 +1078,14 @@
    }
   },
   "VicEmergency": {
-   "VicEmergency:44017": {
+   "VicEmergency:44018": {
     "colour": 16361509,
     "emoji": "🔥",
-    "first_seen": "2026-12-15T01:31:50.134513+00:00",
+    "first_seen": "2026-12-15T02:17:14.832630+00:00",
     "history": [
-     "Watch and Act · 15 Dec 12:31"
+     "Watch and Act · 15 Dec 13:17"
     ],
-    "key": "VicEmergency:44017",
+    "key": "VicEmergency:44018",
     "lat": -36.06869837137714,
     "level": "Watch and Act",
     "link": "",
@@ -1093,7 +1093,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Watch and Act: Watch & Act",
+    "title": "Watch and Act: Advice",
     "track_end": true
    }
   },
