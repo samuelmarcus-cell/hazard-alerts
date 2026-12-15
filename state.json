@@ -1084,7 +1084,7 @@
     "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/690212",
     "lat": -35.343905090999954,
     "level": "Watch and Act",
-    "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+    "link": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates",
     "lon": 148.34526443700008,
     "news": false,
     "notify": false,
