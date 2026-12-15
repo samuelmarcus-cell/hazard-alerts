@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1582265349884084326",
-  "map_hash": "c58bd359856e",
+  "attachment_id": "1582329630306607164",
+  "map_hash": "36b2c9144b94",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -519,7 +519,8 @@
   "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
   "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
   "https://www.abc.net.au/news/2026-12-15/mango-growers-fruitless-season-in-gascoyne-wa-heatwaves-cyclones/107471544",
-  "https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834"
+  "https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834",
+  "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {
@@ -544,7 +545,26 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {},
+  "Al Jazeera": {
+   "Al Jazeera:https://www.aljazeera.com/?t=1797321950": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-15T09:32:42.891117+00:00",
+    "history": [
+     "Hazard news · 15 Dec 20:32"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1797321950",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Thousands displaced by earthquake in northwest China face extreme cold",
+    "track_end": false
+   }
+  },
   "BBC Asia": {
    "BBC Asia:https://www.bbc.co.uk/news/articles/c6p9d30727jro#1": {
     "colour": 2001125,
@@ -1077,76 +1097,7 @@
     "track_end": false
    }
   },
-  "NSW RFS": {
-   "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/690212": {
-    "attachment_id": "1582265326568214678",
-    "colour": 13840175,
-    "embed": {
-     "color": 13840175,
-     "description": "NSW RFS: Emergency Warning current.",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Location",
-       "value": "LITTLE RIVER RD, LITTLE RIVER 2720"
-      },
-      {
-       "inline": true,
-       "name": "Council Area",
-       "value": "Snowy Valleys"
-      },
-      {
-       "inline": false,
-       "name": "Status",
-       "value": "Not yet controlled"
-      },
-      {
-       "inline": true,
-       "name": "Type",
-       "value": "Grass Fire"
-      },
-      {
-       "inline": true,
-       "name": "Size",
-       "value": "33 ha"
-      },
-      {
-       "inline": false,
-       "name": "History",
-       "value": "Watch and Act · 15 Dec 15:17\nEmergency Warning · 15 Dec 16:17"
-      },
-      {
-       "inline": false,
-       "name": "Map",
-       "value": "[Open map](https://www.openstreetmap.org/?mlat=-35.3439&mlon=148.3453#map=8/-35.3439/148.3453)"
-      }
-     ],
-     "footer": {
-      "text": "NSW RFS"
-     },
-     "timestamp": "2026-12-15T05:17:30.271956+00:00",
-     "title": "🔥 EMERGENCY WARNING: LITTLE RIVER RD, LITTLE RIVER",
-     "url": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-12-15T04:17:15.283746+00:00",
-    "history": [
-     "Watch and Act · 15 Dec 15:17",
-     "Emergency Warning · 15 Dec 16:17"
-    ],
-    "key": "NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/690212",
-    "lat": -35.343905090999954,
-    "level": "Emergency Warning",
-    "link": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates",
-    "lon": 148.34526443700008,
-    "message_id": "1582265326324686933",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Watch and Act: LITTLE RIVER RD, LITTLE RIVER",
-    "track_end": true
-   }
-  },
+  "NSW RFS": {},
   "QLD Fire": {},
   "SA CFS": {},
   "TasALERT": {
