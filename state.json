@@ -525,26 +525,7 @@
   "https://www.abc.net.au/news/2026-12-16/heatwave-warning-northern-parts-of-sa/107501048"
  ],
  "sources": {
-  "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-16/heatwave-warning-northern-parts-of-sa/107501048": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-15T20:33:41.019327+00:00",
-    "history": [
-     "Hazard news · 16 Dec 07:33"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-16/heatwave-warning-northern-parts-of-sa/107501048",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-16/heatwave-warning-northern-parts-of-sa/107501048",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Parts of SA continue to sizzle in severe heatwave",
-    "track_end": false
-   }
-  },
+  "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
