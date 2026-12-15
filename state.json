@@ -564,14 +564,14 @@
     "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
     "track_end": false
    },
-   "BBC Asia:https://www.bbc.co.uk/news/articles/cw7823kyn30xo#0": {
+   "BBC Asia:https://www.bbc.co.uk/news/articles/cw7823kyn30xo#1": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-14T22:31:50.121985+00:00",
+    "first_seen": "2026-12-15T09:02:42.332337+00:00",
     "history": [
-     "Hazard news · 15 Dec 09:31"
+     "Hazard news · 15 Dec 20:02"
     ],
-    "key": "BBC Asia:https://www.bbc.co.uk/news/articles/cw7823kyn30xo#0",
+    "key": "BBC Asia:https://www.bbc.co.uk/news/articles/cw7823kyn30xo#1",
     "lat": null,
     "level": "Hazard news",
     "link": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
@@ -1207,7 +1207,26 @@
    }
   },
   "VicEmergency": {},
-  "WA DFES": {}
+  "WA DFES": {
+   "WA DFES:835595": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-15T09:02:42.332337+00:00",
+    "history": [
+     "Watch and Act · 15 Dec 20:02"
+    ],
+    "key": "WA DFES:835595",
+    "lat": -33.76092813902753,
+    "level": "Watch and Act",
+    "link": "https://emergency.wa.gov.au/warnings/6b20fe9d1beb93829f1a09ce",
+    "lon": 118.35448666216539,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act PREPARE TO LEAVE - MINDARABIN, NYABING AND PINGRUP",
+    "track_end": true
+   }
+  }
  },
  "version": 2
 }
