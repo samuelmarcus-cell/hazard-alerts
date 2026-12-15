@@ -2379,3 +2379,5 @@ prepared for extreme heat.",Watch and Act,"Watch and Act: Heatwave Watch and Act
 2026-12-15T05:17:14Z,escalated,NSW RFS,NSW RFS:https://incidents.rfs.nsw.gov.au/api/v1/incidents/690212,Emergency Warning,"EMERGENCY WARNING: LITTLE RIVER RD, LITTLE RIVER",-35.343905090999954,148.34526443700008,https://www.rfs.nsw.gov.au/fire-information/major-fire-updates,yes
 2026-12-15T05:17:14Z,new,Fire danger (VIC),fdr:VIC:2026-12-17,Extreme,"Extreme fire danger forecast — VIC, Thu 17 Dec",,,https://emergency.vic.gov.au/respond/,yes
 2026-12-15T05:17:14Z,new,Fire danger (VIC),fdr:VIC:2026-12-18,Extreme,"Extreme fire danger forecast — VIC, Fri 18 Dec",,,https://emergency.vic.gov.au/respond/,yes
+2026-12-15T06:32:14Z,ended,BoM NSW/ACT,bom:http://reg.bom.gov.au/products/IDN21033.shtml,Warning,Severe Thunderstorm Warning for parts of Metropolitan and Hunter Forecast Districts.,,,http://reg.bom.gov.au/products/IDN21033.shtml,no
+2026-12-15T06:32:14Z,ended,BoM NSW/ACT,bom:http://reg.bom.gov.au/products/IDN21035.shtml,Warning,Detailed Severe Thunderstorm Warning for parts of Gosford/Wyong and Sydney areas.,,,http://reg.bom.gov.au/products/IDN21035.shtml,no

@@ -692,42 +692,6 @@
     "rank": 0,
     "title": "Fire Weather Warning for Southern Slopes fire weather district",
     "track_end": true
-   },
-   "bom:http://reg.bom.gov.au/products/IDN21033.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-12-15T04:17:15.283746+00:00",
-    "history": [
-     "Warning · 15 Dec 15:17"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDN21033.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDN21033.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Metropolitan and Hunter Forecast Districts.",
-    "track_end": true
-   },
-   "bom:http://reg.bom.gov.au/products/IDN21035.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-12-15T04:17:15.283746+00:00",
-    "history": [
-     "Warning · 15 Dec 15:17"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDN21035.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDN21035.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Detailed Severe Thunderstorm Warning for parts of Gosford/Wyong and Sydney areas.",
-    "track_end": true
    }
   },
   "BoM NT": {},
