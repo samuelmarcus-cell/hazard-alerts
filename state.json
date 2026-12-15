@@ -833,45 +833,7 @@
    }
   },
   "Concurrent events": {},
-  "Fire danger (NSW)": {
-   "fdr:NSW:2026-12-16": {
-    "attachment_id": null,
-    "colour": 16088064,
-    "embed": {
-     "color": 16088064,
-     "description": "1 district(s) forecast Extreme or higher.",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Extreme",
-       "value": "Southern Slopes"
-      }
-     ],
-     "footer": {
-      "text": "Fire danger (NSW)"
-     },
-     "timestamp": "2026-12-15T13:03:25.547167+00:00",
-     "title": "🔥 Extreme fire danger forecast — NSW, Wed 16 Dec",
-     "url": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-12-15T13:03:11.382971+00:00",
-    "history": [
-     "Extreme · 16 Dec 00:03"
-    ],
-    "key": "fdr:NSW:2026-12-16",
-    "lat": null,
-    "level": "Extreme",
-    "link": "https://www.rfs.nsw.gov.au/fire-information/fdr-and-tobans",
-    "lon": null,
-    "message_id": "1582382577287823471",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Extreme fire danger forecast — NSW, Wed 16 Dec",
-    "track_end": false
-   }
-  },
+  "Fire danger (NSW)": {},
   "Fire danger (VIC)": {
    "fdr:VIC:2026-12-17": {
     "attachment_id": null,
@@ -957,10 +919,10 @@
      "Green · 4 Dec 20:35"
     ],
     "key": "gdacs:TC:1001353",
-    "lat": -19.9,
+    "lat": -20.69,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-    "lon": 67.63,
+    "lon": 67.73,
     "news": false,
     "notify": false,
     "rank": 0,
