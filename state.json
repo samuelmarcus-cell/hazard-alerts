@@ -518,26 +518,27 @@
   "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
   "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
   "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
-  "https://www.abc.net.au/news/2026-12-15/mango-growers-fruitless-season-in-gascoyne-wa-heatwaves-cyclones/107471544"
+  "https://www.abc.net.au/news/2026-12-15/mango-growers-fruitless-season-in-gascoyne-wa-heatwaves-cyclones/107471544",
+  "https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834"
  ],
  "sources": {
   "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-15/mango-growers-fruitless-season-in-gascoyne-wa-heatwaves-cyclones/107471544": {
+   "abc:https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834": {
     "colour": 2001125,
     "emoji": "📰",
-    "first_seen": "2026-12-15T04:02:15.166989+00:00",
+    "first_seen": "2026-12-15T08:47:43.037474+00:00",
     "history": [
-     "Hazard news · 15 Dec 15:02"
+     "Hazard news · 15 Dec 19:47"
     ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-15/mango-growers-fruitless-season-in-gascoyne-wa-heatwaves-cyclones/107471544",
+    "key": "abc:https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834",
     "lat": null,
     "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-15/mango-growers-fruitless-season-in-gascoyne-wa-heatwaves-cyclones/107471544",
+    "link": "https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834",
     "lon": null,
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Mangoes 'having a year off' as growers have no fruit to send to market",
+    "title": "Coroner finds SES failed to manage risks of flood evacuation that killed woman",
     "track_end": false
    }
   },
