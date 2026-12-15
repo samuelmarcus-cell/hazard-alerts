@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1582329630306607164",
-  "map_hash": "36b2c9144b94",
+  "attachment_id": "1582352264503500830",
+  "map_hash": "1a22cf050b98",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -603,26 +603,7 @@
     "track_end": false
    }
   },
-  "BBC World": {
-   "BBC World:https://www.bbc.co.uk/news/articles/c6p9d30727jro#1": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-15T03:17:14.608468+00:00",
-    "history": [
-     "Hazard news · 15 Dec 14:17"
-    ],
-    "key": "BBC World:https://www.bbc.co.uk/news/articles/c6p9d30727jro#1",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-    "track_end": false
-   }
-  },
+  "BBC World": {},
   "BoM NSW/ACT": {
    "bom:http://reg.bom.gov.au/nsw/warnings/fire.shtml": {
     "colour": 16088064,
@@ -1122,7 +1103,55 @@
    }
   },
   "VicEmergency": {},
-  "WA DFES": {}
+  "WA DFES": {
+   "WA DFES:835606": {
+    "attachment_id": "1582352253170352228",
+    "colour": 13840175,
+    "embed": {
+     "color": 13840175,
+     "description": "There is a HAZMAT Fire at the Seven Mile Waste Facility in GAP RIDGE in the CITY OF KARRATHA.",
+     "fields": [
+      {
+       "inline": false,
+       "name": "Area",
+       "value": "There is a HAZMAT Fire at the Seven Mile Waste Facility in GAP RIDGE in the CITY\nOF KARRATHA."
+      },
+      {
+       "inline": true,
+       "name": "Type",
+       "value": "Chemical"
+      },
+      {
+       "inline": false,
+       "name": "Map",
+       "value": "[Open map](https://www.openstreetmap.org/?mlat=-20.7801&mlon=116.7737#map=8/-20.7801/116.7737)"
+      }
+     ],
+     "footer": {
+      "text": "WA DFES"
+     },
+     "timestamp": "2026-12-15T11:02:55.517719+00:00",
+     "title": "⚠️ EMERGENCY WARNING: Hazmat General Warning HAZMAT FIRE IN KARRATHA",
+     "url": "https://emergency.wa.gov.au/warnings/6b211ab168004c3755cc44a7"
+    },
+    "emoji": "⚠️",
+    "first_seen": "2026-12-15T11:02:42.859934+00:00",
+    "history": [
+     "Emergency Warning · 15 Dec 22:02"
+    ],
+    "key": "WA DFES:835606",
+    "lat": -20.780089450432648,
+    "level": "Emergency Warning",
+    "link": "https://emergency.wa.gov.au/warnings/6b211ab168004c3755cc44a7",
+    "lon": 116.77373426872495,
+    "message_id": "1582352253006909547",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "EMERGENCY WARNING: Hazmat General Warning HAZMAT FIRE IN KARRATHA",
+    "track_end": true
+   }
+  }
  },
  "version": 2
 }
