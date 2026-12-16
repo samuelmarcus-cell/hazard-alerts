@@ -522,10 +522,30 @@
   "https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834",
   "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss",
-  "https://www.abc.net.au/news/2026-12-16/heatwave-warning-northern-parts-of-sa/107501048"
+  "https://www.abc.net.au/news/2026-12-16/heatwave-warning-northern-parts-of-sa/107501048",
+  "https://www.abc.net.au/news/2026-12-16/tas-flinders-island-bushfire-under-control/107505120"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-16/tas-flinders-island-bushfire-under-control/107505120": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-16T01:04:10.874927+00:00",
+    "history": [
+     "Hazard news · 16 Dec 12:04"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-16/tas-flinders-island-bushfire-under-control/107505120",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-16/tas-flinders-island-bushfire-under-control/107505120",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Flinders Island bushfire under control after burning for weeks",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
