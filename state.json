@@ -608,7 +608,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Ipswich, Brisbane City, Moreton Bay and Somerset Council Areas.",
+    "title": "Severe Thunderstorm Warning - Southeast Queensland for parts of Somerset, Brisbane City and Moreton Bay Council Areas.",
     "track_end": true
    }
   },
@@ -980,10 +980,10 @@
      "Green · 4 Dec 20:35"
     ],
     "key": "gdacs:TC:1001353",
-    "lat": -21.58,
+    "lat": -21.4,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-    "lon": 67.65,
+    "lon": 67.92,
     "news": false,
     "notify": false,
     "rank": 0,
