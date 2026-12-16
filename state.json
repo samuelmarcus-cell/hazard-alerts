@@ -527,26 +527,7 @@
   "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk"
  ],
  "sources": {
-  "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-16/tas-flinders-island-bushfire-under-control/107505120": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-16T01:04:10.874927+00:00",
-    "history": [
-     "Hazard news · 16 Dec 12:04"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-16/tas-flinders-island-bushfire-under-control/107505120",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-16/tas-flinders-island-bushfire-under-control/107505120",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Flinders Island bushfire under control after burning for weeks",
-    "track_end": false
-   }
-  },
+  "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
@@ -587,7 +568,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Northern Rivers, Northern Tablelands, Mid North Coast and North West Slopes and Plains Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Northern Rivers and Northern Tablelands Forecast Districts.",
     "track_end": true
    }
   },
