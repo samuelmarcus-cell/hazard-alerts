@@ -526,7 +526,8 @@
   "https://www.abc.net.au/news/2026-12-16/tas-flinders-island-bushfire-under-control/107505120",
   "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
   "https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856",
-  "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {},
@@ -549,6 +550,24 @@
     "notify": false,
     "rank": 0,
     "title": "Tribal protesters demanding land and jobs storm India state parliament",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1797422672": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-16T12:20:07.104757+00:00",
+    "history": [
+     "Hazard news · 16 Dec 23:20"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1797422672",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Indigenous protesters storm Indian state parliament",
     "track_end": false
    }
   },
