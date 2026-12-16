@@ -529,7 +529,8 @@
   "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss",
   "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {},
@@ -552,6 +553,24 @@
     "notify": false,
     "rank": 0,
     "title": "Gaza families struggle to survive winter as rain floods displacement tents",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1797445319": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-16T19:05:39.208433+00:00",
+    "history": [
+     "Hazard news · 17 Dec 06:05"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1797445319",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
     "track_end": false
    }
   },
