@@ -538,24 +538,6 @@
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1797434592": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-16T15:50:38.915051+00:00",
-    "history": [
-     "Hazard news · 17 Dec 02:50"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1797434592",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Gaza families struggle to survive winter as rain floods displacement tents",
-    "track_end": false
-   },
    "Al Jazeera:https://www.aljazeera.com/?t=1797445319": {
     "colour": 2001125,
     "emoji": "📰",
