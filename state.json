@@ -896,24 +896,6 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-11T09:52:29.630390+00:00",
-    "history": [
-     "Hazard news · 11 Dec 20:52"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures": {
     "colour": 2001125,
     "emoji": "📰",
