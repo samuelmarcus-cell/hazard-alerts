@@ -635,6 +635,24 @@
     "rank": 0,
     "title": "Severe Thunderstorm Warning for parts of Pilbara and Gascoyne districts.",
     "track_end": true
+   },
+   "bom:http://reg.bom.gov.au/products/IDW21034.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-16T11:20:06.691258+00:00",
+    "history": [
+     "Warning · 16 Dec 22:20"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDW21034.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDW21034.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Goldfields district.",
+    "track_end": true
    }
   },
   "Canada fires": {
