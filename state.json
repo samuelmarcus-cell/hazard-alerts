@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1582756799894003734",
-  "map_hash": "d1b29f9eeac5",
+  "attachment_id": "1582787115551432765",
+  "map_hash": "36b2c9144b94",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -528,7 +528,8 @@
   "https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856",
   "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss",
-  "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study"
+  "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {},
@@ -569,6 +570,24 @@
     "notify": false,
     "rank": 0,
     "title": "Indigenous protesters storm Indian state parliament",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1797434592": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-16T15:50:38.915051+00:00",
+    "history": [
+     "Hazard news · 17 Dec 02:50"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1797434592",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Gaza families struggle to survive winter as rain floods displacement tents",
     "track_end": false
    }
   },
@@ -1073,55 +1092,7 @@
    }
   },
   "VicEmergency": {},
-  "WA DFES": {
-   "WA DFES:835726": {
-    "attachment_id": "1582756786077696010",
-    "colour": 13840175,
-    "embed": {
-     "color": 13840175,
-     "description": "There is a HAZMAT Fire in Laverton near the intersection of Mt Weld Road and Merolia Road in LAVERTON in the SHIRE OF LAVERTON.",
-     "fields": [
-      {
-       "inline": false,
-       "name": "Area",
-       "value": "There is a HAZMAT Fire in Laverton near the intersection of Mt Weld Road and\nMerolia Road in LAVERTON in the SHIRE OF LAVERTON."
-      },
-      {
-       "inline": true,
-       "name": "Type",
-       "value": "Chemical"
-      },
-      {
-       "inline": false,
-       "name": "Map",
-       "value": "[Open map](https://www.openstreetmap.org/?mlat=-28.6393&mlon=122.4042#map=8/-28.6393/122.4042)"
-      }
-     ],
-     "footer": {
-      "text": "WA DFES"
-     },
-     "timestamp": "2026-12-16T13:50:23.569043+00:00",
-     "title": "⚠️ EMERGENCY WARNING: Hazmat General Warning HAZMAT FIRE IN LAVERTON",
-     "url": "https://emergency.wa.gov.au/warnings/6b229237149a0aa7ee8fc582"
-    },
-    "emoji": "⚠️",
-    "first_seen": "2026-12-16T13:50:07.614578+00:00",
-    "history": [
-     "Emergency Warning · 17 Dec 00:50"
-    ],
-    "key": "WA DFES:835726",
-    "lat": -28.639334990851246,
-    "level": "Emergency Warning",
-    "link": "https://emergency.wa.gov.au/warnings/6b229237149a0aa7ee8fc582",
-    "lon": 122.40422320568277,
-    "message_id": "1582756785926705286",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "EMERGENCY WARNING: Hazmat General Warning HAZMAT FIRE IN LAVERTON",
-    "track_end": true
-   }
-  }
+  "WA DFES": {}
  },
  "version": 2
 }
