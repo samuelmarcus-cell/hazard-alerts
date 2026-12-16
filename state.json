@@ -527,7 +527,8 @@
   "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
   "https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856",
   "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss",
+  "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study"
  ],
  "sources": {
   "ABC News": {},
@@ -974,6 +975,24 @@
    }
   },
   "Guardian World": {
+   "Guardian World:https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-16T15:05:39.229688+00:00",
+    "history": [
+     "Hazard news · 17 Dec 02:05"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
+    "track_end": false
+   },
    "Guardian World:https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures": {
     "colour": 2001125,
     "emoji": "📰",
