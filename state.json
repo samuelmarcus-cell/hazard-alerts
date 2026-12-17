@@ -558,7 +558,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of North West Slopes and Plains Forecast District.",
+    "title": "Severe Thunderstorm Warning for parts of North West Slopes and Plains, Hunter and Central Tablelands Forecast Districts.",
     "track_end": true
    }
   },
@@ -1186,7 +1186,26 @@
    }
   },
   "VicEmergency": {},
-  "WA DFES": {}
+  "WA DFES": {
+   "WA DFES:835677": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-17T05:51:26.449109+00:00",
+    "history": [
+     "Watch and Act · 17 Dec 16:51"
+    ],
+    "key": "WA DFES:835677",
+    "lat": -22.998039484523247,
+    "level": "Watch and Act",
+    "link": "https://emergency.wa.gov.au/warnings/6b23713dc0fc8fe25311e905",
+    "lon": 119.31211019981671,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - NEWMAN",
+    "track_end": true
+   }
+  }
  },
  "version": 2
 }
