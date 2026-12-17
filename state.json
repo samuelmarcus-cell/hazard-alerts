@@ -558,7 +558,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of North West Slopes and Plains Forecast District.",
+    "title": "Severe Thunderstorm Warning for parts of North West Slopes and Plains, Upper Western, Central West Slopes and Plains and Northern Tablelands Forecast Districts.",
     "track_end": true
    }
   },
@@ -621,7 +621,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Central West and Central Wheat Belt districts.",
+    "title": "Severe Thunderstorm Warning for parts of Lower West, Central Wheat Belt and Central West districts.",
     "track_end": true
    }
   },
