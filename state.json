@@ -1016,24 +1016,6 @@
     "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
     "track_end": false
    },
-   "Guardian World:https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-14T05:15:16.085878+00:00",
-    "history": [
-     "Hazard news · 14 Dec 16:15"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company": {
     "colour": 2001125,
     "emoji": "📰",
