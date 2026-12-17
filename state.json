@@ -641,7 +641,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Lower West, Central Wheat Belt and Central West districts.",
+    "title": "Severe Thunderstorm Warning for parts of Great Southern, Central Wheat Belt and Lower West districts.",
     "track_end": true
    }
   },
@@ -970,10 +970,10 @@
      "Green · 17 Dec 16:21"
     ],
     "key": "gdacs:FL:1104253",
-    "lat": 2.1923519,
+    "lat": -7.3032412,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "lon": 99.3812201,
+    "lon": 110.0044145,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1042,10 +1042,10 @@
      "Green · 17 Dec 16:21"
     ],
     "key": "gdacs:FL:1104323",
-    "lat": -24.25,
+    "lat": -26.833333,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104323",
-    "lon": -56.5,
+    "lon": -55.833333,
     "news": false,
     "notify": false,
     "rank": 0,
