@@ -601,7 +601,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Fire Weather Warning for Riverland and Upper South East fire weather districts",
+    "title": "Fire Weather Warning for Upper South East fire weather district",
     "track_end": true
    }
   },
@@ -622,7 +622,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Fire Weather Warning for Mallee, Northern Country and Wimmera fire weather districts",
+    "title": "Fire Weather Warning for Mallee and Wimmera fire weather districts",
     "track_end": true
    }
   },
