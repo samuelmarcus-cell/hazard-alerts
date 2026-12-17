@@ -59,7 +59,7 @@
    "warned": false
   },
   "Canada fires": {
-   "failing_since": null,
+   "failing_since": "2026-12-17T13:07:25.479818+00:00",
    "warned": false
   },
   "Fire danger (NSW)": {
@@ -564,7 +564,26 @@
    }
   },
   "BoM NT": {},
-  "BoM QLD": {},
+  "BoM QLD": {
+   "bom:http://reg.bom.gov.au/products/IDQ21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-17T13:07:25.479818+00:00",
+    "history": [
+     "Warning · 18 Dec 00:07"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDQ21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Maranoa and Warrego and Darling Downs and Granite Belt Forecast Districts.",
+    "track_end": true
+   }
+  },
   "BoM SA": {
    "bom:http://reg.bom.gov.au/sa/warnings/fire.shtml": {
     "colour": 16088064,
@@ -622,7 +641,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Great Southern, South Coastal and Central Wheat Belt districts.",
+    "title": "Severe Thunderstorm Warning for parts of Great Southern and Central Wheat Belt districts.",
     "track_end": true
    }
   },
@@ -831,43 +850,6 @@
   "Concurrent events": {},
   "Fire danger (NSW)": {},
   "Fire danger (VIC)": {
-   "fdr:VIC:2026-12-17": {
-    "attachment_id": null,
-    "colour": 16088064,
-    "embed": {
-     "color": 16088064,
-     "description": "3 district(s) forecast Extreme or higher.",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Extreme",
-       "value": "Mallee, Northern Country, Wimmera"
-      }
-     ],
-     "footer": {
-      "text": "Fire danger (VIC)"
-     },
-     "timestamp": "2026-12-15T05:17:32.326972+00:00",
-     "title": "🔥 Extreme fire danger forecast — VIC, Thu 17 Dec",
-     "url": "https://emergency.vic.gov.au/respond/"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-12-15T05:17:14.792206+00:00",
-    "history": [
-     "Extreme · 15 Dec 16:17"
-    ],
-    "key": "fdr:VIC:2026-12-17",
-    "lat": null,
-    "level": "Extreme",
-    "link": "https://emergency.vic.gov.au/respond/",
-    "lon": null,
-    "message_id": "1582265333027442709",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Extreme fire danger forecast — VIC, Thu 17 Dec",
-    "track_end": false
-   },
    "fdr:VIC:2026-12-18": {
     "attachment_id": null,
     "colour": 16088064,
