@@ -557,26 +557,7 @@
   },
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {
-   "Al Jazeera:https://www.aljazeera.com/?t=1797445319": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-16T19:05:39.208433+00:00",
-    "history": [
-     "Hazard news · 17 Dec 06:05"
-    ],
-    "key": "Al Jazeera:https://www.aljazeera.com/?t=1797445319",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
-    "track_end": false
-   }
-  },
+  "Al Jazeera": {},
   "BBC Asia": {},
   "BBC World": {},
   "BoM NSW/ACT": {},
@@ -995,7 +976,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal",
+    "title": "Australia cyber-attack live updates: ANZ reveals bank fended off hacking surge as chairman says businesses ‘can never relax’",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures": {
