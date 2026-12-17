@@ -531,10 +531,30 @@
   "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
   "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
-  "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb"
+  "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+  "https://www.abc.net.au/news/2026-12-17/residents-evacuated-after-shots-fired-in-south-burnett/107510800"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-17/residents-evacuated-after-shots-fired-in-south-burnett/107510800": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-17T00:36:00.959860+00:00",
+    "history": [
+     "Hazard news · 17 Dec 11:36"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-17/residents-evacuated-after-shots-fired-in-south-burnett/107510800",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-17/residents-evacuated-after-shots-fired-in-south-burnett/107510800",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Breaking: Residents evacuated in South Burnett town after shots fired",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {
