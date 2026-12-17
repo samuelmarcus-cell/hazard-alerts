@@ -534,13 +534,52 @@
   "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
   "https://www.abc.net.au/news/2026-12-17/residents-evacuated-after-shots-fired-in-south-burnett/107510800",
   "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-  "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss"
+  "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss"
  ],
  "sources": {
   "ABC News": {},
   "ACT ESA": {},
   "ASMC haze": {},
-  "Al Jazeera": {},
+  "Al Jazeera": {
+   "Al Jazeera:https://www.aljazeera.com/?t=1797519953": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-17T17:07:26.250535+00:00",
+    "history": [
+     "Hazard news · 18 Dec 04:07"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1797519953",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Landslide in Peru’s Andean region kills at least 13",
+    "track_end": false
+   },
+   "Al Jazeera:https://www.aljazeera.com/?t=1797525280": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-17T17:07:26.250535+00:00",
+    "history": [
+     "Hazard news · 18 Dec 04:07"
+    ],
+    "key": "Al Jazeera:https://www.aljazeera.com/?t=1797525280",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+    "track_end": false
+   }
+  },
   "BBC Asia": {},
   "BBC World": {},
   "BoM NSW/ACT": {},
