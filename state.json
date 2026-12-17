@@ -71,7 +71,7 @@
    "warned": false
   },
   "GDACS": {
-   "failing_since": "2026-12-17T05:06:26.777756+00:00",
+   "failing_since": null,
    "warned": false
   },
   "Guardian World": {
@@ -532,7 +532,8 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
   "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-  "https://www.abc.net.au/news/2026-12-17/residents-evacuated-after-shots-fired-in-south-burnett/107510800"
+  "https://www.abc.net.au/news/2026-12-17/residents-evacuated-after-shots-fired-in-south-burnett/107510800",
+  "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company"
  ],
  "sources": {
   "ABC News": {},
@@ -886,6 +887,132 @@
    }
   },
   "GDACS": {
+   "gdacs:FL:1104167": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-17T05:21:26.495689+00:00",
+    "history": [
+     "Green · 17 Dec 16:21"
+    ],
+    "key": "gdacs:FL:1104167",
+    "lat": -2.1954593,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
+    "lon": -80.5669167,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Ecuador",
+    "track_end": true
+   },
+   "gdacs:FL:1104216": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-17T05:21:26.495689+00:00",
+    "history": [
+     "Green · 17 Dec 16:21"
+    ],
+    "key": "gdacs:FL:1104216",
+    "lat": -24.0031216,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
+    "lon": -53.148113,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Brazil",
+    "track_end": true
+   },
+   "gdacs:FL:1104253": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-17T05:21:26.495689+00:00",
+    "history": [
+     "Green · 17 Dec 16:21"
+    ],
+    "key": "gdacs:FL:1104253",
+    "lat": 2.1923519,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
+    "lon": 99.3812201,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Indonesia",
+    "track_end": true
+   },
+   "gdacs:FL:1104290": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-17T05:21:26.495689+00:00",
+    "history": [
+     "Green · 17 Dec 16:21"
+    ],
+    "key": "gdacs:FL:1104290",
+    "lat": 28.785203,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
+    "lon": -82.1325817,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — United States",
+    "track_end": true
+   },
+   "gdacs:FL:1104292": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-17T05:21:26.495689+00:00",
+    "history": [
+     "Green · 17 Dec 16:21"
+    ],
+    "key": "gdacs:FL:1104292",
+    "lat": 36.8328277,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104292",
+    "lon": 33.9685895,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Türkiye",
+    "track_end": true
+   },
+   "gdacs:FL:1104305": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-17T05:21:26.495689+00:00",
+    "history": [
+     "Green · 17 Dec 16:21"
+    ],
+    "key": "gdacs:FL:1104305",
+    "lat": -26.737224,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
+    "lon": -54.4315257,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Argentina",
+    "track_end": true
+   },
+   "gdacs:FL:1104323": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-17T05:21:26.495689+00:00",
+    "history": [
+     "Green · 17 Dec 16:21"
+    ],
+    "key": "gdacs:FL:1104323",
+    "lat": -24.25,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104323",
+    "lon": -56.5,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Paraguay",
+    "track_end": true
+   },
    "gdacs:TC:1001353": {
     "colour": 4431943,
     "emoji": "🌀",
@@ -958,6 +1085,24 @@
     "notify": false,
     "rank": 0,
     "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+    "track_end": false
+   },
+   "Guardian World:https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-17T05:21:26.495689+00:00",
+    "history": [
+     "Hazard news · 17 Dec 16:21"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
     "track_end": false
    }
   },
