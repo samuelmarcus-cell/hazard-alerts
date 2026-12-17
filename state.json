@@ -59,7 +59,7 @@
    "warned": false
   },
   "Canada fires": {
-   "failing_since": "2026-12-17T14:07:26.308886+00:00",
+   "failing_since": null,
    "warned": false
   },
   "Fire danger (NSW)": {
@@ -559,7 +559,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of North West Slopes and Plains and Northern Tablelands Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Northern Tablelands and North West Slopes and Plains Forecast Districts.",
     "track_end": true
    }
   },
