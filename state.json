@@ -605,7 +605,26 @@
     "track_end": true
    }
   },
-  "BoM WA": {},
+  "BoM WA": {
+   "bom:http://reg.bom.gov.au/products/IDW21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-17T05:36:26.906357+00:00",
+    "history": [
+     "Warning · 17 Dec 16:36"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDW21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDW21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Central Wheat Belt district.",
+    "track_end": true
+   }
+  },
   "Canada fires": {
    "ca:2026_BC_2026-C40983": {
     "emoji": "🔥",
@@ -895,10 +914,10 @@
      "Green · 17 Dec 16:21"
     ],
     "key": "gdacs:FL:1104167",
-    "lat": -2.1954593,
+    "lat": -4.0042008,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
-    "lon": -80.5669167,
+    "lon": -78.9577754,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -913,10 +932,10 @@
      "Green · 17 Dec 16:21"
     ],
     "key": "gdacs:FL:1104216",
-    "lat": -24.0031216,
+    "lat": -22.0702705,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
-    "lon": -53.148113,
+    "lon": -48.4333875,
     "news": false,
     "notify": false,
     "rank": 0,
