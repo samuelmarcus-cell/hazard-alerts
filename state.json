@@ -71,7 +71,7 @@
    "warned": false
   },
   "GDACS": {
-   "failing_since": null,
+   "failing_since": "2026-12-17T05:06:26.777756+00:00",
    "warned": false
   },
   "Guardian World": {
@@ -883,43 +883,6 @@
     "rank": 1,
     "title": "Extreme fire danger forecast — VIC, Fri 18 Dec",
     "track_end": false
-   },
-   "fdr:VIC:2026-12-19": {
-    "attachment_id": null,
-    "colour": 16088064,
-    "embed": {
-     "color": 16088064,
-     "description": "1 district(s) forecast Extreme or higher.",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Extreme",
-       "value": "Wimmera"
-      }
-     ],
-     "footer": {
-      "text": "Fire danger (VIC)"
-     },
-     "timestamp": "2026-12-16T05:04:51.230612+00:00",
-     "title": "🔥 Extreme fire danger forecast — VIC, Sat 19 Dec",
-     "url": "https://emergency.vic.gov.au/respond/"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-12-16T05:04:33.057481+00:00",
-    "history": [
-     "Extreme · 16 Dec 16:04"
-    ],
-    "key": "fdr:VIC:2026-12-19",
-    "lat": null,
-    "level": "Extreme",
-    "link": "https://emergency.vic.gov.au/respond/",
-    "lon": null,
-    "message_id": "1582624528503275541",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Extreme fire danger forecast — VIC, Sat 19 Dec",
-    "track_end": false
    }
   },
   "GDACS": {
@@ -976,7 +939,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Australia cyber-attack live updates: ANZ reveals bank fended off hacking surge as chairman says businesses ‘can never relax’",
+    "title": "Cyber-attack live updates: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages",
     "track_end": false
    },
    "Guardian World:https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures": {
