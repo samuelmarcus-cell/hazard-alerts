@@ -891,43 +891,6 @@
   "Concurrent events": {},
   "Fire danger (NSW)": {},
   "Fire danger (VIC)": {
-   "fdr:VIC:2026-12-18": {
-    "attachment_id": null,
-    "colour": 16088064,
-    "embed": {
-     "color": 16088064,
-     "description": "1 district(s) forecast Extreme or higher.",
-     "fields": [
-      {
-       "inline": true,
-       "name": "Extreme",
-       "value": "Mallee"
-      }
-     ],
-     "footer": {
-      "text": "Fire danger (VIC)"
-     },
-     "timestamp": "2026-12-15T05:17:33.538870+00:00",
-     "title": "🔥 Extreme fire danger forecast — VIC, Fri 18 Dec",
-     "url": "https://emergency.vic.gov.au/respond/"
-    },
-    "emoji": "🔥",
-    "first_seen": "2026-12-15T05:17:14.792206+00:00",
-    "history": [
-     "Extreme · 15 Dec 16:17"
-    ],
-    "key": "fdr:VIC:2026-12-18",
-    "lat": null,
-    "level": "Extreme",
-    "link": "https://emergency.vic.gov.au/respond/",
-    "lon": null,
-    "message_id": "1582265338551341188",
-    "news": false,
-    "notify": true,
-    "rank": 1,
-    "title": "Extreme fire danger forecast — VIC, Fri 18 Dec",
-    "track_end": false
-   },
    "fdr:VIC:2026-12-19": {
     "attachment_id": null,
     "colour": 16088064,
@@ -963,6 +926,43 @@
     "notify": true,
     "rank": 1,
     "title": "Extreme fire danger forecast — VIC, Sat 19 Dec",
+    "track_end": false
+   },
+   "fdr:VIC:2026-12-22": {
+    "attachment_id": null,
+    "colour": 16088064,
+    "embed": {
+     "color": 16088064,
+     "description": "2 district(s) forecast Extreme or higher.",
+     "fields": [
+      {
+       "inline": true,
+       "name": "Extreme",
+       "value": "Mallee, Wimmera"
+      }
+     ],
+     "footer": {
+      "text": "Fire danger (VIC)"
+     },
+     "timestamp": "2026-12-18T13:10:32.952468+00:00",
+     "title": "🔥 Extreme fire danger forecast — VIC, Tue 22 Dec",
+     "url": "https://emergency.vic.gov.au/respond/"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-12-18T13:10:19.875600+00:00",
+    "history": [
+     "Extreme · 19 Dec 00:10"
+    ],
+    "key": "fdr:VIC:2026-12-22",
+    "lat": null,
+    "level": "Extreme",
+    "link": "https://emergency.vic.gov.au/respond/",
+    "lon": null,
+    "message_id": "1583471533219905611",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "Extreme fire danger forecast — VIC, Tue 22 Dec",
     "track_end": false
    }
   },
