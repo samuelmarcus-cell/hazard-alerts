@@ -15,7 +15,7 @@
    "warned": false
   },
   "ASMC haze": {
-   "failing_since": "2026-12-17T22:23:53.161766+00:00",
+   "failing_since": null,
    "warned": false
   },
   "Al Jazeera": {
@@ -71,7 +71,7 @@
    "warned": false
   },
   "GDACS": {
-   "failing_since": "2026-12-17T22:23:53.161766+00:00",
+   "failing_since": null,
    "warned": false
   },
   "Guardian World": {
