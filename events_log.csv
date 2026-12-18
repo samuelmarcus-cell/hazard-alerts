@@ -2478,3 +2478,5 @@ OF KARRATHA.",Emergency Warning,EMERGENCY WARNING: Hazmat General Warning HAZMAT
 2026-12-18T13:10:19Z,new,Fire danger (VIC),fdr:VIC:2026-12-22,Extreme,"Extreme fire danger forecast — VIC, Tue 22 Dec",,,https://emergency.vic.gov.au/respond/,yes
 2026-12-18T13:40:19Z,ended,BoM SA,bom:http://reg.bom.gov.au/sa/warnings/fire.shtml,Warning,Fire Weather Warning for Upper South East fire weather district,,,http://reg.bom.gov.au/sa/warnings/fire.shtml,no
 2026-12-18T13:40:19Z,ended,BoM VIC,bom:http://reg.bom.gov.au/vic/warnings/fire.shtml,Warning,Fire Weather Warning for Mallee and Wimmera fire weather districts,,,http://reg.bom.gov.au/vic/warnings/fire.shtml,no
+2026-12-18T14:10:19Z,ended,BoM WA,bom:http://reg.bom.gov.au/products/IDW21033.shtml,Warning,"Severe Thunderstorm Warning for parts of Pilbara, Gascoyne, North Interior, South Interior and Central West districts.",,,http://reg.bom.gov.au/products/IDW21033.shtml,no
+2026-12-18T14:10:19Z,escalated,WA DFES,WA DFES:836007,Emergency Warning,EMERGENCY WARNING: Bushfire Emergency Warning TOO LATE TO LEAVE - CHEYNES,-34.8854777488614,118.4008658710361,https://emergency.wa.gov.au/warnings/6b253967e5c162a7d9f28b8a,yes

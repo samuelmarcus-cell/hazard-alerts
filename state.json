@@ -630,26 +630,7 @@
     "track_end": true
    }
   },
-  "BoM WA": {
-   "bom:http://reg.bom.gov.au/products/IDW21033.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-12-18T06:54:45.337701+00:00",
-    "history": [
-     "Warning · 18 Dec 17:54"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDW21033.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDW21033.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Pilbara, Gascoyne, North Interior, South Interior and Central West districts.",
-    "track_end": true
-   }
-  },
+  "BoM WA": {},
   "Canada fires": {
    "ca:2026_BC_2026-C40983": {
     "emoji": "🔥",
@@ -975,10 +956,10 @@
      "Green · 17 Dec 16:21"
     ],
     "key": "gdacs:FL:1104253",
-    "lat": -7.3032412,
+    "lat": -1.7069965,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "lon": 110.0044145,
+    "lon": 102.7140041,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1101,10 +1082,10 @@
      "Green · 18 Dec 22:55"
     ],
     "key": "gdacs:FL:1104325",
-    "lat": -2.1900572,
+    "lat": -6.2459838,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
-    "lon": -79.8868669,
+    "lon": 106.9941648,
     "news": false,
     "notify": false,
     "rank": 0,
