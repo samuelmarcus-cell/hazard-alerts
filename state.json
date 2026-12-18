@@ -602,7 +602,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Central West, Channel Country and Maranoa and Warrego Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Central West, Channel Country, Maranoa and Warrego, Darling Downs and Granite Belt and Southeast Coast Forecast Districts.",
     "track_end": true
    }
   },
@@ -1132,7 +1132,26 @@
   },
   "NSW RFS": {},
   "QLD Fire": {},
-  "SA CFS": {},
+  "SA CFS": {
+   "SA CFS:Grass Fire|Karoonda Highway, Maples Road, Wormald Road, Doeckes Road and Veitch Road, 34km south west of Loxton, in the Murraylands of South Australia": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-18T05:54:44.395211+00:00",
+    "history": [
+     "Watch and Act · 18 Dec 16:54"
+    ],
+    "key": "SA CFS:Grass Fire|Karoonda Highway, Maples Road, Wormald Road, Doeckes Road and Veitch Road, 34km south west of Loxton, in the Murraylands of South Australia",
+    "lat": -34.6758546995501,
+    "level": "Watch and Act",
+    "link": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Watch-and-Act-Prepare-to-Leave-Alawoona-20261218160706.html",
+    "lon": 140.457427818392,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Watch and Act:Bushfire ALAWOONA - Prepare to Leave",
+    "track_end": true
+   }
+  },
   "TasALERT": {},
   "US fires": {
    "us:2026-COCUX-001160": {
