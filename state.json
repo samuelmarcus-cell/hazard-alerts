@@ -71,7 +71,7 @@
    "warned": false
   },
   "GDACS": {
-   "failing_since": null,
+   "failing_since": "2026-12-18T11:10:20.389111+00:00",
    "warned": false
   },
   "Guardian World": {
@@ -95,7 +95,7 @@
    "warned": false
   },
   "US fires": {
-   "failing_since": "2026-12-18T10:55:19.819391+00:00",
+   "failing_since": null,
    "warned": false
   },
   "VicEmergency": {
@@ -661,7 +661,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for Central West and parts of Pilbara, Gascoyne, Lower West, South West, South Coastal, Great Southern, Central Wheat Belt, Goldfields and South Interior districts.",
+    "title": "Severe Thunderstorm Warning for parts of Pilbara, Gascoyne, Central West, Lower West, South West, South Coastal, Great Southern and Central Wheat Belt districts.",
     "track_end": true
    }
   },
