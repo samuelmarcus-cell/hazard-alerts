@@ -563,7 +563,7 @@
     "news": true,
     "notify": false,
     "rank": 0,
-    "title": "Eight people die as floods hit Tanzanian capital",
+    "title": "Eight people die as floods hit Tanzania's main city",
     "track_end": false
    }
   },
@@ -583,31 +583,13 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Northern Rivers, Hunter, North West Slopes and Plains, Mid North Coast, Central Tablelands and Central West Slopes and Plains Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Northern Rivers, Mid North Coast, Hunter, North West Slopes and Plains and Northern Tablelands Forecast Districts.",
     "track_end": true
    }
   },
   "BoM NT": {},
   "BoM QLD": {},
   "BoM SA": {
-   "bom:http://reg.bom.gov.au/sa/warnings/fire.shtml": {
-    "colour": 16088064,
-    "emoji": "🔥",
-    "first_seen": "2026-12-16T05:49:32.406251+00:00",
-    "history": [
-     "Warning · 16 Dec 16:49"
-    ],
-    "key": "bom:http://reg.bom.gov.au/sa/warnings/fire.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/sa/warnings/fire.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Fire Weather Warning for Upper South East fire weather district",
-    "track_end": true
-   },
    "bom:http://reg.bom.gov.au/sa/warnings/fire2.shtml": {
     "colour": 16088064,
     "emoji": "🔥",
@@ -629,24 +611,6 @@
   },
   "BoM TAS": {},
   "BoM VIC": {
-   "bom:http://reg.bom.gov.au/vic/warnings/fire.shtml": {
-    "colour": 16088064,
-    "emoji": "🔥",
-    "first_seen": "2026-12-16T05:19:32.703461+00:00",
-    "history": [
-     "Warning · 16 Dec 16:19"
-    ],
-    "key": "bom:http://reg.bom.gov.au/vic/warnings/fire.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/vic/warnings/fire.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Fire Weather Warning for Mallee and Wimmera fire weather districts",
-    "track_end": true
-   },
    "bom:http://reg.bom.gov.au/vic/warnings/fire2.shtml": {
     "colour": 16088064,
     "emoji": "🔥",
@@ -682,7 +646,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Pilbara, Gascoyne, Central West, Lower West, South West, South Coastal, Great Southern and Central Wheat Belt districts.",
+    "title": "Severe Thunderstorm Warning for parts of Pilbara, Gascoyne, North Interior, South Interior and Central West districts.",
     "track_end": true
    }
   },
