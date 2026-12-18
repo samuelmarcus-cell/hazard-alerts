@@ -1280,24 +1280,6 @@
     "rank": 0,
     "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - CHEYNES",
     "track_end": true
-   },
-   "WA DFES:836025": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-18T12:25:20.057553+00:00",
-    "history": [
-     "Watch and Act · 18 Dec 23:25"
-    ],
-    "key": "WA DFES:836025",
-    "lat": -31.78846137072505,
-    "level": "Watch and Act",
-    "link": "https://emergency.wa.gov.au/warnings/6b2522297b72bc30aedc1c89",
-    "lon": 115.85286017013513,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act BE AWARE OF EMBER ATTACK - GNANGARA",
-    "track_end": true
    }
   }
  },
