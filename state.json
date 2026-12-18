@@ -539,10 +539,30 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
   "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-  "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+  "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050"
  ],
  "sources": {
-  "ABC News": {},
+  "ABC News": {
+   "abc:https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-18T18:10:54.356244+00:00",
+    "history": [
+     "Hazard news · 19 Dec 05:10"
+    ],
+    "key": "abc:https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe heatwave brewing for southern Australia before Christmas",
+    "track_end": false
+   }
+  },
   "ACT ESA": {},
   "ASMC haze": {},
   "Al Jazeera": {},
