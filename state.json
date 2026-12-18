@@ -1209,26 +1209,7 @@
    }
   },
   "VicEmergency": {},
-  "WA DFES": {
-   "WA DFES:835938": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-18T05:09:44.613826+00:00",
-    "history": [
-     "Watch and Act · 18 Dec 16:09"
-    ],
-    "key": "WA DFES:835938",
-    "lat": -31.947322939573862,
-    "level": "Watch and Act",
-    "link": "https://emergency.wa.gov.au/warnings/6b24bcd67cd6cb5676c4ebcb",
-    "lon": 115.77100309605046,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - CITY BEACH, MOUNT CLAREMONT AND SWANBOURNE",
-    "track_end": true
-   }
-  }
+  "WA DFES": {}
  },
  "version": 2
 }
