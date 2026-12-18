@@ -538,7 +538,8 @@
   "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
-  "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake"
+  "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+  "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss"
  ],
  "sources": {
   "ABC News": {},
@@ -546,7 +547,26 @@
   "ASMC haze": {},
   "Al Jazeera": {},
   "BBC Asia": {},
-  "BBC World": {},
+  "BBC World": {
+   "BBC World:https://www.bbc.co.uk/news/articles/ck053336011zo#1": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-18T12:55:19.958092+00:00",
+    "history": [
+     "Hazard news · 18 Dec 23:55"
+    ],
+    "key": "BBC World:https://www.bbc.co.uk/news/articles/ck053336011zo#1",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Eight people die as floods hit Tanzanian capital",
+    "track_end": false
+   }
+  },
   "BoM NSW/ACT": {
    "bom:http://reg.bom.gov.au/products/IDN21033.shtml": {
     "colour": 16088064,
