@@ -541,7 +541,8 @@
   "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
   "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
   "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
-  "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
+  "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+  "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
  ],
  "sources": {
   "ABC News": {
@@ -1168,6 +1169,24 @@
    }
   },
   "Guardian World": {
+   "Guardian World:https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america": {
+    "colour": 2001125,
+    "emoji": "📰",
+    "first_seen": "2026-12-18T19:41:32.122492+00:00",
+    "history": [
+     "Hazard news · 19 Dec 06:41"
+    ],
+    "key": "Guardian World:https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+    "lat": null,
+    "level": "Hazard news",
+    "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+    "lon": null,
+    "news": true,
+    "notify": false,
+    "rank": 0,
+    "title": "Landslide kills 20 in Peru as El Niño continues to devastate Latin America",
+    "track_end": false
+   },
    "Guardian World:https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake": {
     "colour": 2001125,
     "emoji": "📰",
