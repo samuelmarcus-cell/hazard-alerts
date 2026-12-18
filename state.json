@@ -602,7 +602,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Channel Country and Maranoa and Warrego Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Central West, Channel Country and Maranoa and Warrego Forecast Districts.",
     "track_end": true
    }
   },
@@ -907,6 +907,43 @@
     "rank": 1,
     "title": "Extreme fire danger forecast — VIC, Fri 18 Dec",
     "track_end": false
+   },
+   "fdr:VIC:2026-12-19": {
+    "attachment_id": null,
+    "colour": 16088064,
+    "embed": {
+     "color": 16088064,
+     "description": "2 district(s) forecast Extreme or higher.",
+     "fields": [
+      {
+       "inline": true,
+       "name": "Extreme",
+       "value": "Mallee, Wimmera"
+      }
+     ],
+     "footer": {
+      "text": "Fire danger (VIC)"
+     },
+     "timestamp": "2026-12-18T05:10:00.887327+00:00",
+     "title": "🔥 Extreme fire danger forecast — VIC, Sat 19 Dec",
+     "url": "https://emergency.vic.gov.au/respond/"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-12-18T05:09:44.613826+00:00",
+    "history": [
+     "Extreme · 18 Dec 16:09"
+    ],
+    "key": "fdr:VIC:2026-12-19",
+    "lat": null,
+    "level": "Extreme",
+    "link": "https://emergency.vic.gov.au/respond/",
+    "lon": null,
+    "message_id": "1583350602799390754",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "Extreme fire danger forecast — VIC, Sat 19 Dec",
+    "track_end": false
    }
   },
   "GDACS": {
@@ -1135,7 +1172,26 @@
    }
   },
   "VicEmergency": {},
-  "WA DFES": {}
+  "WA DFES": {
+   "WA DFES:835938": {
+    "colour": 16361509,
+    "emoji": "🔥",
+    "first_seen": "2026-12-18T05:09:44.613826+00:00",
+    "history": [
+     "Watch and Act · 18 Dec 16:09"
+    ],
+    "key": "WA DFES:835938",
+    "lat": -31.947322939573862,
+    "level": "Watch and Act",
+    "link": "https://emergency.wa.gov.au/warnings/6b24bcd67cd6cb5676c4ebcb",
+    "lon": 115.77100309605046,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Watch and Act: Bushfire Watch and Act MONITOR CONDITIONS - CITY BEACH, MOUNT CLAREMONT AND SWANBOURNE",
+    "track_end": true
+   }
+  }
  },
  "version": 2
 }
