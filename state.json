@@ -955,10 +955,10 @@
      "Green · 17 Dec 16:21"
     ],
     "key": "gdacs:FL:1104167",
-    "lat": -4.0042008,
+    "lat": -1.4941273,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
-    "lon": -78.9577754,
+    "lon": -79.5542485,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1107,6 +1107,42 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Bolivia",
+    "track_end": true
+   },
+   "gdacs:FL:1104325": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-18T11:55:19.775258+00:00",
+    "history": [
+     "Green · 18 Dec 22:55"
+    ],
+    "key": "gdacs:FL:1104325",
+    "lat": -2.1900572,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
+    "lon": -79.8868669,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Ecuador, Indonesia",
+    "track_end": true
+   },
+   "gdacs:FL:1104326": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-18T11:55:19.775258+00:00",
+    "history": [
+     "Green · 18 Dec 22:55"
+    ],
+    "key": "gdacs:FL:1104326",
+    "lat": -13.0,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+    "lon": -75.0,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Peru",
     "track_end": true
    },
    "gdacs:TC:1001353": {
