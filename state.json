@@ -589,7 +589,26 @@
     "track_end": false
    }
   },
-  "BoM NSW/ACT": {},
+  "BoM NSW/ACT": {
+   "bom:http://reg.bom.gov.au/products/IDN21033.shtml": {
+    "colour": 16088064,
+    "emoji": "⛈️",
+    "first_seen": "2026-12-18T19:56:32.180727+00:00",
+    "history": [
+     "Warning · 19 Dec 06:56"
+    ],
+    "key": "bom:http://reg.bom.gov.au/products/IDN21033.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/products/IDN21033.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Severe Thunderstorm Warning for parts of Mid North Coast Forecast District.",
+    "track_end": true
+   }
+  },
   "BoM NT": {},
   "BoM QLD": {},
   "BoM SA": {
@@ -1203,24 +1222,6 @@
     "notify": false,
     "rank": 0,
     "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-    "track_end": false
-   },
-   "Guardian World:https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-18T18:40:55.291615+00:00",
-    "history": [
-     "Hazard news · 19 Dec 05:40"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Glasgow indoor carnival evacuated after people injured on ride",
     "track_end": false
    }
   },
