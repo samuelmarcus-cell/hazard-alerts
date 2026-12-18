@@ -973,10 +973,10 @@
      "Green · 17 Dec 16:21"
     ],
     "key": "gdacs:FL:1104216",
-    "lat": -22.0702705,
+    "lat": -15.5587854,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
-    "lon": -48.4333875,
+    "lon": -56.2921698,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1055,6 +1055,24 @@
     "title": "Flood — Argentina",
     "track_end": true
    },
+   "gdacs:FL:1104311": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-18T11:40:19.930256+00:00",
+    "history": [
+     "Green · 18 Dec 22:40"
+    ],
+    "key": "gdacs:FL:1104311",
+    "lat": -26.4740118,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
+    "lon": -57.1097489,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Paraguay",
+    "track_end": true
+   },
    "gdacs:FL:1104323": {
     "colour": 4431943,
     "emoji": "🌊",
@@ -1071,6 +1089,24 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Paraguay",
+    "track_end": true
+   },
+   "gdacs:FL:1104324": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-18T11:40:19.930256+00:00",
+    "history": [
+     "Green · 18 Dec 22:40"
+    ],
+    "key": "gdacs:FL:1104324",
+    "lat": -14.0,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
+    "lon": -65.0,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Bolivia",
     "track_end": true
    },
    "gdacs:TC:1001353": {
