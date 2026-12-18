@@ -956,10 +956,10 @@
      "Green · 17 Dec 16:21"
     ],
     "key": "gdacs:FL:1104253",
-    "lat": -1.7069965,
+    "lat": -0.5827529,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "lon": 102.7140041,
+    "lon": 100.6133379,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1082,10 +1082,10 @@
      "Green · 18 Dec 22:55"
     ],
     "key": "gdacs:FL:1104325",
-    "lat": -6.2459838,
+    "lat": 2.1923519,
     "level": "Green",
     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
-    "lon": 106.9941648,
+    "lon": 99.3812201,
     "news": false,
     "notify": false,
     "rank": 0,
@@ -1108,6 +1108,24 @@
     "notify": false,
     "rank": 0,
     "title": "Flood — Peru",
+    "track_end": true
+   },
+   "gdacs:FL:1104327": {
+    "colour": 4431943,
+    "emoji": "🌊",
+    "first_seen": "2026-12-18T15:25:55.204635+00:00",
+    "history": [
+     "Green · 19 Dec 02:25"
+    ],
+    "key": "gdacs:FL:1104327",
+    "lat": 31.673851,
+    "level": "Green",
+    "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104327",
+    "lon": 34.5752428,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Flood — Israel",
     "track_end": true
    },
    "gdacs:TC:1001353": {
