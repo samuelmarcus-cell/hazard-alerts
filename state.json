@@ -95,7 +95,7 @@
    "warned": false
   },
   "US fires": {
-   "failing_since": null,
+   "failing_since": "2026-12-18T10:55:19.819391+00:00",
    "warned": false
   },
   "VicEmergency": {
@@ -562,7 +562,7 @@
     "news": false,
     "notify": false,
     "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Hunter, Central Tablelands, North West Slopes and Plains, Central West Slopes and Plains and Upper Western Forecast Districts.",
+    "title": "Severe Thunderstorm Warning for parts of Northern Rivers, Hunter, North West Slopes and Plains, Central West Slopes and Plains, Central Tablelands and Upper Western Forecast Districts.",
     "track_end": true
    }
   },
