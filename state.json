@@ -998,24 +998,6 @@
    }
   },
   "Guardian World": {
-   "Guardian World:https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-16T22:06:00.402830+00:00",
-    "history": [
-     "Hazard news · 17 Dec 09:06"
-    ],
-    "key": "Guardian World:https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
-    "track_end": false
-   },
    "Guardian World:https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company": {
     "colour": 2001125,
     "emoji": "📰",
