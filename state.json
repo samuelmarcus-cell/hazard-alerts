@@ -547,24 +547,6 @@
  ],
  "sources": {
   "ABC News": {
-   "abc:https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050": {
-    "colour": 2001125,
-    "emoji": "📰",
-    "first_seen": "2026-12-18T18:10:54.356244+00:00",
-    "history": [
-     "Hazard news · 19 Dec 05:10"
-    ],
-    "key": "abc:https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
-    "lat": null,
-    "level": "Hazard news",
-    "link": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
-    "lon": null,
-    "news": true,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe heatwave brewing for southern Australia before Christmas",
-    "track_end": false
-   },
    "abc:https://www.abc.net.au/news/2026-12-19/showers-storms-qld-this-weekend-low-chance-tropical-low/107516994": {
     "colour": 2001125,
     "emoji": "📰",
