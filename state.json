@@ -612,47 +612,10 @@
     "rank": 0,
     "title": "Fire Weather Warning for Yorke Peninsula fire weather district",
     "track_end": true
-   },
-   "bom:http://reg.bom.gov.au/sa/warnings/fire2.shtml": {
-    "colour": 16088064,
-    "emoji": "🔥",
-    "first_seen": "2026-12-18T06:09:44.781756+00:00",
-    "history": [
-     "Warning · 18 Dec 17:09"
-    ],
-    "key": "bom:http://reg.bom.gov.au/sa/warnings/fire2.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/sa/warnings/fire2.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Fire Weather Warning for West Coast, Eastern Eyre Peninsula, Mid North, Mount Lofty Ranges, Yorke Peninsula and Upper South East fire weather districts",
-    "track_end": true
    }
   },
   "BoM TAS": {},
-  "BoM VIC": {
-   "bom:http://reg.bom.gov.au/vic/warnings/fire2.shtml": {
-    "colour": 16088064,
-    "emoji": "🔥",
-    "first_seen": "2026-12-18T04:54:45.019661+00:00",
-    "history": [
-     "Warning · 18 Dec 15:54"
-    ],
-    "key": "bom:http://reg.bom.gov.au/vic/warnings/fire2.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/vic/warnings/fire2.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Fire Weather Warning for Mallee and Wimmera fire weather districts",
-    "track_end": true
-   }
-  },
+  "BoM VIC": {},
   "BoM WA": {
    "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
     "colour": 16088064,
