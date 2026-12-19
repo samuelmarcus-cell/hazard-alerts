@@ -1,7 +1,7 @@
 {
  "dashboard": {
-  "attachment_id": "1582787115551432765",
-  "map_hash": "36b2c9144b94",
+  "attachment_id": "1583713566198988980",
+  "map_hash": "489903b308de",
   "message_id": "1561600365747507283"
  },
  "filters_version": 4,
@@ -1229,7 +1229,44 @@
     "track_end": true
    }
   },
-  "VicEmergency": {},
+  "VicEmergency": {
+   "VicEmergency:44040": {
+    "attachment_id": "1583713550839316560",
+    "colour": 13840175,
+    "embed": {
+     "color": 13840175,
+     "description": "VicEmergency: Emergency Warning current.",
+     "fields": [
+      {
+       "inline": false,
+       "name": "Map",
+       "value": "[Open map](https://www.openstreetmap.org/?mlat=-37.2957&mlon=141.9964#map=8/-37.2957/141.9964)"
+      }
+     ],
+     "footer": {
+      "text": "VicEmergency"
+     },
+     "timestamp": "2026-12-19T05:12:14.001074+00:00",
+     "title": "🔥 EMERGENCY WARNING: Emergency Warning"
+    },
+    "emoji": "🔥",
+    "first_seen": "2026-12-19T05:12:02.084418+00:00",
+    "history": [
+     "Emergency Warning · 19 Dec 16:12"
+    ],
+    "key": "VicEmergency:44040",
+    "lat": -37.29567287312996,
+    "level": "Emergency Warning",
+    "link": "",
+    "lon": 141.99643737547962,
+    "message_id": "1583713552206790667",
+    "news": false,
+    "notify": true,
+    "rank": 1,
+    "title": "EMERGENCY WARNING: Emergency Warning",
+    "track_end": true
+   }
+  },
   "WA DFES": {
    "WA DFES:836007": {
     "colour": 16361509,
