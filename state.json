@@ -633,7 +633,26 @@
     "track_end": true
    }
   },
-  "BoM WA": {},
+  "BoM WA": {
+   "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml": {
+    "colour": 16088064,
+    "emoji": "🔥",
+    "first_seen": "2026-12-19T07:42:40.449067+00:00",
+    "history": [
+     "Warning · 19 Dec 18:42"
+    ],
+    "key": "bom:http://reg.bom.gov.au/wa/warnings/fire.shtml",
+    "lat": null,
+    "level": "Warning",
+    "link": "http://reg.bom.gov.au/wa/warnings/fire.shtml",
+    "lon": null,
+    "news": false,
+    "notify": false,
+    "rank": 0,
+    "title": "Fire Weather Warning for Exmouth Gulf Coast fire weather district",
+    "track_end": true
+   }
+  },
   "Canada fires": {
    "ca:2026_BC_2026-C40983": {
     "emoji": "🔥",
