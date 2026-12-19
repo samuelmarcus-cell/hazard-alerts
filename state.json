@@ -573,26 +573,7 @@
     "track_end": true
    }
   },
-  "BoM QLD": {
-   "bom:http://reg.bom.gov.au/products/IDQ21033.shtml": {
-    "colour": 16088064,
-    "emoji": "⛈️",
-    "first_seen": "2026-12-19T04:12:01.859652+00:00",
-    "history": [
-     "Warning · 19 Dec 15:12"
-    ],
-    "key": "bom:http://reg.bom.gov.au/products/IDQ21033.shtml",
-    "lat": null,
-    "level": "Warning",
-    "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
-    "lon": null,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Severe Thunderstorm Warning for parts of Central West, Maranoa and Warrego and Darling Downs and Granite Belt Forecast Districts.",
-    "track_end": true
-   }
-  },
+  "BoM QLD": {},
   "BoM SA": {
    "bom:http://reg.bom.gov.au/sa/warnings/fire.shtml": {
     "colour": 16088064,
@@ -1227,26 +1208,7 @@
   },
   "NSW RFS": {},
   "QLD Fire": {},
-  "SA CFS": {
-   "SA CFS:Grass Fire|Eckert Road, Bob Morton Road, Emu Flat Road and Dark Island Well Road, 15kms east of Keith , in the Upper South East of South Australia": {
-    "colour": 16361509,
-    "emoji": "🔥",
-    "first_seen": "2026-12-19T05:27:02.190933+00:00",
-    "history": [
-     "Watch and Act · 19 Dec 16:27"
-    ],
-    "key": "SA CFS:Grass Fire|Eckert Road, Bob Morton Road, Emu Flat Road and Dark Island Well Road, 15kms east of Keith , in the Upper South East of South Australia",
-    "lat": -36.1053739067843,
-    "level": "Watch and Act",
-    "link": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Watch-and-Act-Leave-now-if-not-prepared-Brimbago-20261219154622.html",
-    "lon": 140.483842208144,
-    "news": false,
-    "notify": false,
-    "rank": 0,
-    "title": "Watch and Act: Watch and Act:Bushfire BRIMBAGO - Leave now if not prepared",
-    "track_end": true
-   }
-  },
+  "SA CFS": {},
   "TasALERT": {},
   "US fires": {
    "us:2026-COCUX-001160": {
