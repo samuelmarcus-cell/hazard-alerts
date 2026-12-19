@@ -1267,8 +1267,8 @@
    }
   },
   "VicEmergency": {
-   "VicEmergency:44045": {
-    "attachment_id": "1583724883291144192",
+   "VicEmergency:44047": {
+    "attachment_id": "1583736369375744120",
     "colour": 13840175,
     "embed": {
      "color": 13840175,
@@ -1283,24 +1283,24 @@
      "footer": {
       "text": "VicEmergency"
      },
-     "timestamp": "2026-12-19T05:57:15.846125+00:00",
-     "title": "🔥 EMERGENCY WARNING: Emergency Warning"
+     "timestamp": "2026-12-19T06:42:54.327535+00:00",
+     "title": "🔥 EMERGENCY WARNING: Watch & Act"
     },
     "emoji": "🔥",
-    "first_seen": "2026-12-19T05:57:01.829753+00:00",
+    "first_seen": "2026-12-19T06:42:40.347306+00:00",
     "history": [
-     "Emergency Warning · 19 Dec 16:57"
+     "Emergency Warning · 19 Dec 17:42"
     ],
-    "key": "VicEmergency:44045",
+    "key": "VicEmergency:44047",
     "lat": -37.314801032444564,
     "level": "Emergency Warning",
     "link": "",
     "lon": 142.00763828031924,
-    "message_id": "1583724883156930732",
+    "message_id": "1583736369757294713",
     "news": false,
     "notify": true,
     "rank": 1,
-    "title": "EMERGENCY WARNING: Emergency Warning",
+    "title": "EMERGENCY WARNING: Watch & Act",
     "track_end": true
    }
   },
